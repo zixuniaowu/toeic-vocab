@@ -9305,6 +9305,342 @@
      "src": "site+ep29"
     }
    ]
+  },
+  "57": {
+   "date": "2026-11-29",
+   "focus_zh": "考后轻复习：Part 5 复习 8 题 + Part 7 两篇（Test 3 / Test 2）",
+   "focus_ja": "試験後の軽い復習：Part 5 復習8問＋Part 7 の2題（Test 3 / Test 2）",
+   "grammar": [
+    {
+     "id": "T3-Q128",
+     "label": "Test 3 · Q128",
+     "test": 3,
+     "no": 128,
+     "part": 5,
+     "q": "Landscape artist Valerie Samson says the ------- for her paintings was a Mediterranean coastal village.",
+     "options": [
+      "accessory",
+      "inspiration",
+      "hospitality",
+      "submission"
+     ],
+     "answer": "B",
+     "topic_zh": "词汇",
+     "topic_ja": "語彙",
+     "tip_zh": "inspiration for …“……的灵感来源”",
+     "tip_ja": "inspiration for …「…のインスピレーション」",
+     "src": "ep55",
+     "exp_zh": "“她画作的灵感来源是地中海沿岸的一个村庄”，选 (B) inspiration。",
+     "exp_ja": "「絵のインスピレーション（着想の源）は地中海沿岸の村だった」で (B)。",
+     "vocab_zh": [
+      "inspiration 灵感"
+     ],
+     "vocab_ja": [
+      "inspiration ひらめき、着想"
+     ]
+    },
+    {
+     "id": "T3-Q130",
+     "label": "Test 3 · Q130",
+     "test": 3,
+     "no": 130,
+     "part": 5,
+     "q": "Grandeur Tractors' quarterly profits were disappointing, and -------, the company had to sell off much of its inventory.",
+     "options": [
+      "otherwise",
+      "comparatively",
+      "on the contrary",
+      "as a result"
+     ],
+     "answer": "D",
+     "topic_zh": "综合：介词 · 副词 · 连接",
+     "topic_ja": "総まとめ：前置詞 · 副詞 · つなぎ",
+     "tip_zh": "as a result“因此、结果”表示因果",
+     "tip_ja": "as a result「その結果」で因果関係",
+     "src": "ep57",
+     "exp_zh": "利润令人失望，“因此”不得不抛售库存，因果关系，选 (D) as a result。",
+     "exp_ja": "利益が期待外れで、「その結果」在庫を売却せざるを得なかった。因果関係なので (D)。",
+     "vocab_zh": [
+      "inventory 库存",
+      "sell off 廉价出清"
+     ],
+     "vocab_ja": [
+      "inventory 在庫",
+      "sell off 売り払う"
+     ]
+    },
+    {
+     "id": "T1-Q110",
+     "label": "Test 1 · Q110",
+     "test": 1,
+     "no": 110,
+     "part": 5,
+     "q": "Bestform Stationery now sells quality paper goods through the mail, online, and in retail -------.",
+     "options": [
+      "store",
+      "stored",
+      "storing",
+      "stores"
+     ],
+     "answer": "D",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "retail stores：可数名词无冠词 → 复数",
+     "tip_ja": "retail stores：可算名詞に冠詞なし → 複数形",
+     "src": "ep51",
+     "exp_zh": "in retail ___ 需要名词，retail stores“零售店”；retail store 是可数名词，前面没有冠词，必须用复数 stores，D正确。store 单数缺冠词，stored/storing 是动词形式。",
+     "exp_ja": "in retail ___ には名詞が必要で、retail stores「小売店」となる。retail store は可算名詞で前に冠詞がないため、複数形 stores にする必要がある。Dが正解。単数の store は冠詞が欠け、stored/storing は動詞の形。",
+     "vocab_zh": "stationery 文具；quality 优质的；retail 零售",
+     "vocab_ja": "stationery 文房具；quality 上質な；retail 小売"
+    },
+    {
+     "id": "T1-Q121",
+     "label": "Test 1 · Q121",
+     "test": 1,
+     "no": 121,
+     "part": 5,
+     "q": "The marketing team made a ------- decision to keep conducting customer surveys.",
+     "options": [
+      "collect",
+      "collects",
+      "collective",
+      "collectively"
+     ],
+     "answer": "C",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "a + 形容词 + 名词 decision → collective",
+     "tip_ja": "a + 形容詞 + 名詞 decision → collective",
+     "src": "ep51",
+     "exp_zh": "冠词 a 与名词 decision 之间需要形容词，collective“集体的、共同的”，C正确。collect/collects 是动词，collectively 是副词，不能修饰名词。",
+     "exp_ja": "冠詞 a と名詞 decision の間には形容詞が必要。collective「集団の、共同の」が正解でC。collect/collects は動詞、collectively は副詞で、名詞を修飾できない。",
+     "vocab_zh": "collective decision 集体决定；conduct a survey 进行调查",
+     "vocab_ja": "collective decision 総意による決定；conduct a survey 調査を行う"
+    },
+    {
+     "id": "T2-Q107",
+     "label": "Test 2 · Q107",
+     "test": 2,
+     "no": 107,
+     "part": 5,
+     "q": "Residents are ------- asked to keep noise levels low when using the outdoor common areas.",
+     "options": [
+      "respect",
+      "respectful",
+      "respective",
+      "respectfully"
+     ],
+     "answer": "D",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "are + 副词 + asked（被动）→ respectfully",
+     "tip_ja": "are + 副詞 + asked（受動態）→ respectfully",
+     "src": "ep51",
+     "exp_zh": "Test 2 第107题，同样的结构，换成了被动语态。空格在 are 和过去分词 asked 中间，要副词，选D respectfully，“恭敬地、礼貌地”。are respectfully asked to 是告示里常见的客气说法，“敬请”。意思是：敬请住户在使用户外公共区域时保持低音量。B respectful 是形容词“有礼貌的”，C respective 是形容词“各自的”，A respect 是名词或动词。respectful 和 respective 长得很像，意思完全不同，要分清。",
+     "exp_ja": "Test 2 第107問は同じ形で、受動態になっています。空所は are と過去分詞 asked の間なので副詞が必要で、正解はD respectfully「謹んで、丁寧に」です。are respectfully asked to は掲示によく出る丁寧な言い方で「…していただくようお願いします」です。意味は「屋外の共用スペースを使うときは、音量を抑えていただくよう居住者の皆様にお願いします」。B respectful は形容詞「礼儀正しい」、C respective は形容詞「それぞれの」、A respect は名詞または動詞です。respectful と respective は形が似ていますが意味はまったく違うので、区別しましょう。"
+    },
+    {
+     "id": "T2-Q116",
+     "label": "Test 2 · Q116",
+     "test": 2,
+     "no": 116,
+     "part": 5,
+     "q": "The Wristly smartwatch ------- heart rate accurately but must be recharged every 48 hours.",
+     "options": [
+      "will be tracked",
+      "tracks",
+      "tracking",
+      "to track"
+     ],
+     "answer": "B",
+     "topic_zh": "时态 · 语态",
+     "topic_ja": "時制 · 態",
+     "tip_zh": "缺谓语 + 后有宾语 heart rate → 主动；单数主语、一般现在时 → tracks",
+     "tip_ja": "述語がない + 目的語 heart rate がある → 能動態；単数主語・現在形 → tracks",
+     "src": "ep52",
+     "exp_zh": "第一组，先判断主动还是被动。Test 2 第116题。第一步，找谓语：主语是 The Wristly smartwatch，“Wristly 智能手表”，空格后面是 heart rate，“心率”，再往后 but must be recharged，but 后面那个 must be recharged 是第二个谓语，前半句还没有谓语，所以空格要填谓语动词。C tracking 和D to track 是非谓语，不能单独做谓语，先排除。第二步，主动还是被动：空格后面有宾语 heart rate，手表“追踪”心率，是主语自己做的动作，要主动语态。A will be tracked 是被动，被动后面一般不能再直接跟宾语，排除。第三步，时态和单复数：说的是手表的功能，一直如此，用一般现在时，主语单数加 s，选B tracks。整句意思是：Wristly 智能手表能准确追踪心率，但每四十八小时必须充一次电。口诀：空格后面有宾语，多半用主动。",
+     "exp_ja": "最初のグループは、まず能動態か受動態かを判断します。Test 2 第116問。第1ステップは述語を探すことです。主語は The Wristly smartwatch「Wristly のスマートウォッチ」、空所の後ろは heart rate「心拍数」、さらに but must be recharged と続きます。but の後の must be recharged は2つ目の述語で、前半にはまだ述語がないので、空所には述語動詞が入ります。C tracking と D to track は述語になれない形なので、まず消去します。第2ステップは能動か受動かです。空所の後ろに目的語 heart rate があり、時計が心拍数を「記録する」のは主語自身の動作なので、能動態が必要です。A will be tracked は受動態で、受動態の後ろには普通、目的語を直接続けられないので消去します。第3ステップは時制と単数・複数です。時計の機能、つまりいつもそうであることを言っているので現在形で、主語が単数なので s を付けます。正解はB tracks です。文全体の意味は「Wristly のスマートウォッチは心拍数を正確に記録するが、48時間ごとに充電しなければならない」です。合言葉です。空所の後ろに目的語があれば、たいてい能動態です。"
+    },
+    {
+     "id": "T2-Q122",
+     "label": "Test 2 · Q122",
+     "test": 2,
+     "no": 122,
+     "part": 5,
+     "q": "The concert hall's acoustical design ------- to give audiences the best possible experience.",
+     "options": [
+      "adjustment",
+      "were adjusting",
+      "adjuster",
+      "is being adjusted"
+     ],
+     "answer": "D",
+     "topic_zh": "时态 · 语态",
+     "topic_ja": "時制 · 態",
+     "tip_zh": "设计“被调整” + 现在正在进行 → is being adjusted",
+     "tip_ja": "設計は「調整される」+ 現在進行中 → is being adjusted",
+     "src": "ep52",
+     "exp_zh": "第二组，时态和语态一起考。Test 2 第122题。主语是 The concert hall's acoustical design，“音乐厅的声学设计”，后面空格，再后面是 to give audiences the best possible experience，“为了给观众最好的体验”，这是表示目的的不定式，不是宾语。句子缺谓语，A adjustment“调整”和C adjuster“调节器”是名词，先排除。剩下B were adjusting 和D is being adjusted。设计是“被调整”的，要被动；主语 design 是单数，不能用 were。所以选D is being adjusted，这是现在进行时的被动，结构是 be 加 being 加过去分词，意思是“正在被调整”。整句意思是：音乐厅的声学设计正在调整，以便给观众最好的体验。B were adjusting 错两次：复数，又是主动。",
+     "exp_ja": "2つ目のグループは、時制と態を一緒に問う問題です。Test 2 第122問。主語は The concert hall's acoustical design「コンサートホールの音響設計」、その後ろが空所、さらに to give audiences the best possible experience「観客に最高の体験を提供するために」が続きます。これは目的を表す不定詞で、目的語ではありません。文には述語がないので、A adjustment「調整」と C adjuster「調整装置」は名詞なのでまず消去します。残るのは B were adjusting と D is being adjusted です。設計は「調整される」ものなので受動態が必要で、主語 design は単数なので were は使えません。正解はD is being adjusted です。これは現在進行形の受動態で、形は be 動詞と being と過去分詞、意味は「調整されているところだ」です。文全体の意味は「コンサートホールの音響設計は、観客に最高の体験を提供するため調整中だ」です。B were adjusting は、複数形で、しかも能動態という2つの点で間違いです。"
+    },
+    {
+     "id": "T3-Q102",
+     "label": "Test 3 · Q102",
+     "test": 3,
+     "no": 102,
+     "part": 5,
+     "q": "Fashiontrack Athleticwear ------- thousands of workers at its retail locations worldwide.",
+     "options": [
+      "employs",
+      "employer",
+      "employable",
+      "employing"
+     ],
+     "answer": "A",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "主语后缺谓语 → 动词 employs",
+     "tip_ja": "主語の後に述語がない → 動詞 employs",
+     "src": "ep51",
+     "exp_zh": "【解析册 p.181】主语 Fashiontrack Athleticwear 后面没有谓语动词，空格是谓语位置，选动词 (A) employs（雇用）。B 是名词，C 是形容词，D 是现在分词/动名词，不能单独作谓语。",
+     "exp_ja": "【解説冊子 p.181】主語の後に述語動詞がないので空所には動詞が入る。(A) employs が正解。B は名詞、C は形容詞、D は現在分詞／動名詞で述語になれない。",
+     "vocab_zh": [
+      "retail location 零售店"
+     ],
+     "vocab_ja": [
+      "retail location 小売店舗"
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "id": "T3-Q156-157",
+     "label": "Test 3 · Q156–157",
+     "test": 3,
+     "part": 7,
+     "intro": "Questions 156-157 refer to the following online chat discussion.",
+     "docs": [
+      [
+       {
+        "t": "msg",
+        "who": "Miguel Canales",
+        "time": "10:02 A.M.",
+        "x": "I ran the numbers again. The budget is still not balanced."
+       },
+       {
+        "t": "msg",
+        "who": "Joy Min",
+        "time": "10:06 A.M.",
+        "x": "That's unfortunate. What do you suggest we do?"
+       },
+       {
+        "t": "msg",
+        "who": "Miguel Canales",
+        "time": "10:15 A.M.",
+        "x": "Because of the discrepancy, I would like to request an audit of last year's revenues and expenditures. I just wanted to let you know in advance."
+       },
+       {
+        "t": "msg",
+        "who": "Joy Min",
+        "time": "10:17 A.M.",
+        "x": "I support that idea. Draw up the paperwork, and I will sign the approval. Let's start with an internal audit. We'll see what happens. If we need to, we can then hire an independent external auditing company."
+       },
+       {
+        "t": "msg",
+        "who": "Miguel Canales",
+        "time": "10:18 A.M.",
+        "x": "Will do. Thanks."
+       }
+      ]
+     ],
+     "questions": [
+      {
+       "no": 156,
+       "label": "Test 3 · Q156",
+       "q": "What is the main topic of the discussion?",
+       "options": [
+        "Budget cuts",
+        "A bookkeeping issue",
+        "Unnecessary paperwork",
+        "Employee feedback"
+       ],
+       "answer": "B",
+       "exp_zh": "两人讨论预算对不上账(the budget is still not balanced)、要对去年的收支进行审计，主题是账务问题，选 (B)。",
+       "exp_ja": "予算の帳尻が合わず、昨年の収支を監査するという話なので、帳簿（経理）の問題。(B)。"
+      },
+      {
+       "no": 157,
+       "label": "Test 3 · Q157",
+       "q": "At 10:17 A.M., what does Ms. Min most likely mean when she writes, \"We'll see what happens\"?",
+       "options": [
+        "She thinks Mr. Canales' clients will arrive soon.",
+        "She will approve Mr. Canales' request.",
+        "She will wait for some results before acting.",
+        "She doubts that costs will increase."
+       ],
+       "answer": "C",
+       "exp_zh": "Min 女士说先做内部审计，“看看结果如何”，必要时再请外部审计公司，即先等结果再决定下一步，选 (C)。批准请求是她前面已经说的内容，不是这句话的意思。",
+       "exp_ja": "まず内部監査を行い「様子を見る」、必要なら外部監査会社を雇うと言っているので、結果を待ってから行動するという意味。(C)。"
+      }
+     ],
+     "src": "site+ep30"
+    },
+    {
+     "id": "T2-Q158-160",
+     "label": "Test 2 · Q158–160",
+     "test": 2,
+     "part": 7,
+     "intro": "Questions 158-160 refer to the following notice.",
+     "text_docs": [
+      "Two-Bedroom Apartment Available\n\n3034 Jackson Avenue in Billings, Montana\n\nThis charming two-bedroom, one-bath unit with 110 square meters of living space is on the third floor of a twelve-unit apartment community. — [1] —. It features a remodeled kitchen with a brand-new dishwasher, oven, and refrigerator. Each bedroom has a large walk-in closet. — [2] —.\n\nLocated at the intersection of Jackson and Pullman Avenues in the heart of the city of Billings, the building is within walking distance of the Trident Nightlife District and Karsten College. — [3] —. Convenient public transit throughout the city is available via bus lines 8 and 15.\n\nThe monthly rent is $1,300. — [4] —. The lease term is twelve months, and payment of a security deposit equal to the first and last month's rent is required. To schedule an in-person showing, contact property manager Joan Wright at 406-555-0122."
+     ],
+     "questions": [
+      {
+       "no": 158,
+       "label": "Test 2 · Q158",
+       "q": "What is indicated about the apartment?",
+       "options": [
+        "It is in the central part of the city.",
+        "It was once used for student housing.",
+        "It comes with free parking for residents.",
+        "It is on the twelfth floor of a building."
+       ],
+       "answer": "A",
+       "exp_zh": "第158题问关于这套公寓，文中表明了什么。第二段说大楼位于 Billings 市中心(in the heart of the city of Billings)，in the heart of 是“在…的中心”，选A It is in the central part of the city。B曾做学生宿舍是陷阱：文中只说步行可到 Karsten 学院；D在十二楼也错，它在三楼，twelve-unit 是指这栋楼一共有十二户。charming 是“迷人的、漂亮的”，unit 是“（公寓的）一户、一套”，within walking distance 是“步行可到”。",
+       "exp_ja": "第158問はこの部屋について何が示されているかを問います。第2段落に、建物は Billings の中心部(in the heart of the city of Billings)にあるとあり、in the heart of は「…の中心に」なので、正解はA It is in the central part of the city。B の以前は学生寮だったはひっかけで、本文には Karsten College まで歩いて行けるとあるだけです。D の12階も誤りで、部屋は3階にあり、twelve-unit はこの建物全体で12戸という意味です。charming は「すてきな」、unit は「（集合住宅の）1戸」、within walking distance は「歩いて行ける距離に」です。"
+      },
+      {
+       "no": 159,
+       "label": "Test 2 · Q159",
+       "q": "What is a stated requirement for renters?",
+       "options": [
+        "Providing references",
+        "Signing a 24-month lease",
+        "Paying two months' rent as deposit",
+        "Showing proof of current employment"
+       ],
+       "answer": "C",
+       "exp_zh": "第159题问租客必须满足的条件。最后一段说：需要支付一笔押金，金额等于第一个月加最后一个月的房租(a security deposit equal to the first and last month's rent)，也就是两个月的房租，选C Paying two months' rent as deposit。B签二十四个月租约是陷阱，原文租期是十二个月(twelve months)；A推荐信和D在职证明都没提。security deposit 是“押金”，showing 在这里是“看房”。",
+       "exp_ja": "第159問は借り手に求められる条件を問います。最後の段落に、最初の月と最後の月の家賃に相当する敷金(a security deposit equal to the first and last month's rent)の支払いが必要とあり、つまり家賃2か月分なので、正解はC Paying two months' rent as deposit。B の24か月の契約はひっかけで、本文の契約期間は12か月(twelve months)です。A の推薦状と D の在職証明は出てきません。security deposit は「敷金、保証金」、showing はここでは「内見」です。"
+      },
+      {
+       "no": 160,
+       "label": "Test 2 · Q160",
+       "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"A grocery store and a weekend farmers market are also nearby.\"",
+       "options": [
+        "[1]",
+        "[2]",
+        "[3]",
+        "[4]"
+       ],
+       "answer": "C",
+       "exp_zh": "第160题是句子插入题：“一家杂货店和一个周末农夫市集也在附近。”句中的 also nearby“也在附近”，说明前面刚列举过附近有什么。[3] 前面一句说大楼步行就能到 Trident 夜生活区和 Karsten 学院，接上“杂货店和农夫市集也在附近”最自然，后面一句再讲公共交通，都是在说周边环境，选C [3]。[1][2] 在讲房子内部，[4] 在讲房租，都接不上。transit 是“公共交通”。",
+       "exp_ja": "第160問は文挿入問題で、「食料品店と週末のファーマーズマーケットも近くにある」という文です。also nearby「…も近くに」から、直前で近くにあるものが挙げられているとわかります。[3] の前の文は、建物から Trident の繁華街と Karsten College に歩いて行けるという内容で、そこに「食料品店とファーマーズマーケットも近い」と続けるのが最も自然です。後ろの文も公共交通の話で、どれも周辺環境の説明なので、正解はC [3]。[1] と [2] は部屋の中の話、[4] は家賃の話で、つながりません。transit は「公共交通機関」です。"
+      }
+     ],
+     "src": "ep22"
+    }
+   ]
   }
  },
  "warmup": {

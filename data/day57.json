@@ -1,0 +1,2437 @@
+{
+ "day": 57,
+ "date": "2026-11-29",
+ "title_zh": "四大词根 + 绩效考核与员工表彰 + 软件上线与系统升级",
+ "title_ja": "4つの語根＋人事評価と社員表彰＋ソフトウェア導入とシステム更新",
+ "intro_zh": "今天的词根是 -orig-（起源）、-fail-（出错）、-integr-（完整）、-bat-（打）；主题是绩效考核与员工表彰，以及软件上线与系统升级。",
+ "intro_ja": "今日の語根は -orig-（起源）、-fail-（誤る）、-integr-（完全）、-bat-（打つ）。テーマは人事評価と社員表彰、ソフトウェア導入とシステム更新。",
+ "voice": "en-US-AriaNeural",
+ "roots": [
+  {
+   "root": "-orig- / -ori-",
+   "origin": "Latin oriri, origo",
+   "zh": "升起；起源",
+   "ja": "昇る；起源",
+   "exp_zh": "来自拉丁语 oriri（升起、出现）和 origo（起源）。起点 → origin；最初的 → original；发起 → originate；东方（日出处）→ orient，引申为“定位、熟悉环境”。",
+   "exp_ja": "ラテン語 oriri（昇る・生じる）と origo（起源）から。起点 → origin；最初の → original；始める → originate；東（日の出）→ orient、そこから「方向づける・慣れさせる」。",
+   "examples": [
+    "origin",
+    "original",
+    "originally",
+    "originate",
+    "originator",
+    "originality",
+    "orient",
+    "oriented",
+    "reorient",
+    "disoriented"
+   ]
+  },
+  {
+   "root": "-fail- / -fall- / -fault-",
+   "origin": "Latin fallere",
+   "zh": "欺骗；使失望；出错",
+   "ja": "欺く；失望させる；誤る",
+   "exp_zh": "来自拉丁语 fallere（欺骗、使人落空），经古法语 faillir / faute。落空 → fail / failure；过错 → fault；会出错 → fallible；谬误 → fallacy。⚠️ fall（落下）是另一个来源，不是此词根。",
+   "exp_ja": "ラテン語 fallere（欺く・当てを外す）から。古フランス語 faillir / faute を経由。失敗 → fail / failure；過失 → fault；誤りうる → fallible；誤り → fallacy。⚠️ fall（落ちる）は別源。",
+   "examples": [
+    "fail",
+    "failure",
+    "fault",
+    "faultless",
+    "fallible",
+    "infallible",
+    "fallacy",
+    "unfailing"
+   ]
+  },
+  {
+   "root": "-integr-",
+   "origin": "Latin integer",
+   "zh": "完整；未被触碰",
+   "ja": "完全；手つかず",
+   "exp_zh": "来自拉丁语 integer（完整的，字面“未被触碰”）。整体 → integral；合成整体 → integrate / integration；拆散 → disintegrate；entire 也经古法语来自 integer。",
+   "exp_ja": "ラテン語 integer（完全な、字義は「手つかず」）から。全体 → integral；一つにまとめる → integrate / integration；ばらばらになる → disintegrate；entire も古フランス語経由で integer 由来。",
+   "examples": [
+    "integral",
+    "integration",
+    "integrated",
+    "disintegrate",
+    "reintegrate",
+    "reintegration",
+    "integer",
+    "entirety"
+   ]
+  },
+  {
+   "root": "-bat-",
+   "origin": "Latin battuere",
+   "zh": "击打；搏斗",
+   "ja": "打つ；戦う",
+   "exp_zh": "来自拉丁语 battuere（击打）。互相打 → combat；打下去、减弱 → abate；战斗 → battle；debate（辩论）也是 de- + battre。⚠️ battery 来自同源，但本站已讲过。",
+   "exp_ja": "ラテン語 battuere（打つ）から。打ち合う → combat；打ち下ろして弱める → abate；戦い → battle；debate（討論）も de- + battre。",
+   "examples": [
+    "abate",
+    "abatement",
+    "combat",
+    "combatant",
+    "battle",
+    "debatable",
+    "debatably"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "orig",
+   "title_zh": "词根 -orig- / -ori-：升起；起源",
+   "title_ja": "語根 -orig- / -ori-：昇る・起源",
+   "words": [
+    {
+     "w": "origin",
+     "pos": "n.",
+     "ipa": "/ˈɔrɪdʒɪn/",
+     "zh": "起源；出身；原产地",
+     "ja": "起源；出身；原産地",
+     "ex": "The origin of the defect was traced to a faulty supplier.",
+     "ex_zh": "缺陷的来源被追溯到一家有问题的供应商。",
+     "ex_ja": "欠陥の原因は問題のある供給元にたどり着いた。",
+     "parts": [
+      [
+       "orig",
+       "升起；开始",
+       "生じる"
+      ],
+      [
+       "-in",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "country of origin",
+       "原产国",
+       "原産国"
+      ],
+      [
+       "origin of the problem",
+       "问题的根源",
+       "問題の根源"
+      ]
+     ],
+     "note": {
+      "zh": "orig 来自拉丁语 oriri（升起、出现），origin 指“出现的起点”。",
+      "ja": "orig はラテン語 oriri（昇る・生じる）から。origin は「現れ出る起点」。"
+     }
+    },
+    {
+     "w": "original",
+     "pos": "adj.",
+     "ipa": "/əˈrɪdʒənəl/",
+     "zh": "最初的；原版的；独创的",
+     "ja": "最初の；原本の；独創的",
+     "ex": "Please bring the original receipt when you return an item.",
+     "ex_zh": "退货时请带上原始收据。",
+     "ex_ja": "返品の際は元のレシートをお持ちください。",
+     "parts": [
+      [
+       "orig",
+       "升起；开始",
+       "生じる"
+      ],
+      [
+       "-inal",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "original receipt",
+       "原始收据",
+       "元のレシート"
+      ],
+      [
+       "original (n.)",
+       "原件",
+       "原本"
+      ]
+     ],
+     "note": {
+      "zh": "origin（起源）+ -al → 起源处的、最初的。",
+      "ja": "origin（起源）+ -al → 起源の、最初の。"
+     }
+    },
+    {
+     "w": "originally",
+     "pos": "adv.",
+     "ipa": "/əˈrɪdʒənəli/",
+     "zh": "最初；原本",
+     "ja": "もともと；当初は",
+     "ex": "The seminar was originally scheduled for Monday.",
+     "ex_zh": "研讨会原定于周一举行。",
+     "ex_ja": "セミナーは当初月曜日に予定されていた。",
+     "parts": [
+      [
+       "orig",
+       "升起；开始",
+       "生じる"
+      ],
+      [
+       "-inal",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ly",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "originally planned",
+       "原计划",
+       "当初の計画"
+      ],
+      [
+       "originally from",
+       "原籍……",
+       "もともと〜出身"
+      ]
+     ],
+     "note": {
+      "zh": "original + -ly → 最初地。",
+      "ja": "original + -ly → もともと。"
+     }
+    },
+    {
+     "w": "originate",
+     "pos": "v.",
+     "ipa": "/əˈrɪdʒəneɪt/",
+     "zh": "起源于；发起",
+     "ja": "始まる；生じる",
+     "ex": "The idea for the new product originated in the design team.",
+     "ex_zh": "新产品的创意源自设计团队。",
+     "ex_ja": "新製品のアイデアはデザインチームから生まれた。",
+     "parts": [
+      [
+       "orig",
+       "升起；开始",
+       "生じる"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "originate from",
+       "源自",
+       "〜に由来する"
+      ],
+      [
+       "originate in",
+       "起源于",
+       "〜で始まる"
+      ]
+     ],
+     "note": {
+      "zh": "orig（开始）+ -ate → 使开始 / 起源于。",
+      "ja": "orig（生じる）+ -ate → 生じる・始める。"
+     }
+    },
+    {
+     "w": "originator",
+     "pos": "n.",
+     "ipa": "/əˈrɪdʒəneɪtɚ/",
+     "zh": "创始人；发起人",
+     "ja": "創始者；考案者",
+     "ex": "The originator of the proposal will present it at the meeting.",
+     "ex_zh": "提案的发起人将在会上做介绍。",
+     "ex_ja": "提案の発案者が会議で説明する。",
+     "parts": [
+      [
+       "orig",
+       "升起；开始",
+       "生じる"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ],
+      [
+       "-or",
+       "表示人",
+       "人を表す語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "originator of",
+       "……的创始人",
+       "〜の発案者"
+      ],
+      [
+       "originate (v.)",
+       "起源于",
+       "生じる"
+      ]
+     ],
+     "note": {
+      "zh": "originate + -or → 发起的人。",
+      "ja": "originate + -or → 始めた人。"
+     }
+    },
+    {
+     "w": "originality",
+     "pos": "n.",
+     "ipa": "/əˌrɪdʒəˈnælɪti/",
+     "zh": "独创性；新颖",
+     "ja": "独創性；斬新さ",
+     "ex": "The judges praised the originality of her design.",
+     "ex_zh": "评委称赞了她设计的独创性。",
+     "ex_ja": "審査員は彼女のデザインの独創性を称賛した。",
+     "parts": [
+      [
+       "orig",
+       "升起；开始",
+       "生じる"
+      ],
+      [
+       "-inal",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "lack originality",
+       "缺乏独创性",
+       "独創性に欠ける"
+      ],
+      [
+       "original (adj.)",
+       "独创的",
+       "独創的な"
+      ]
+     ],
+     "note": {
+      "zh": "original + -ity → 独创的性质。",
+      "ja": "original + -ity → 独創的であること。"
+     }
+    },
+    {
+     "w": "orient",
+     "pos": "v.",
+     "ipa": "/ˈɔriɛnt/",
+     "zh": "使熟悉；使适应；定位",
+     "ja": "慣れさせる；方向づける",
+     "ex": "We will orient new employees to the company's safety rules.",
+     "ex_zh": "我们会让新员工熟悉公司的安全规定。",
+     "ex_ja": "新入社員に会社の安全規則を説明して慣れさせる。",
+     "parts": [
+      [
+       "ori",
+       "升起（东方，日出处）",
+       "昇る"
+      ],
+      [
+       "-ent",
+       "现在分词词尾",
+       "語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "orient oneself",
+       "熟悉环境",
+       "状況に慣れる"
+      ],
+      [
+       "orientation (n.)",
+       "入职培训",
+       "オリエンテーション"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 oriens 意为“升起的（太阳）”，指东方；教堂朝东定位，引申为“定位、使熟悉方向”。",
+      "ja": "ラテン語 oriens は「昇る（太陽）」で東方を指す。方角を定める → 慣れさせる、へ意味が広がった。"
+     }
+    },
+    {
+     "w": "oriented",
+     "pos": "adj.",
+     "ipa": "/ˈɔriɛntɪd/",
+     "zh": "以……为导向的；面向……的",
+     "ja": "〜志向の；〜重視の",
+     "ex": "Our company is a customer-oriented business.",
+     "ex_zh": "我们公司是以客户为导向的企业。",
+     "ex_ja": "当社は顧客志向の企業である。",
+     "parts": [
+      [
+       "ori",
+       "升起（东方，日出处）",
+       "昇る"
+      ],
+      [
+       "-ent",
+       "现在分词词尾",
+       "語尾"
+      ],
+      [
+       "-ed",
+       "过去分词词尾",
+       "語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "customer-oriented",
+       "以客户为导向",
+       "顧客志向の"
+      ],
+      [
+       "goal-oriented",
+       "目标导向",
+       "目標志向の"
+      ]
+     ],
+     "note": {
+      "zh": "orient 的过去分词形容词，“朝向……的”。",
+      "ja": "orient の過去分詞形容詞で「〜に向いた」。"
+     }
+    },
+    {
+     "w": "reorient",
+     "pos": "v.",
+     "ipa": "/riˈɔriɛnt/",
+     "zh": "重新定位；调整方向",
+     "ja": "方向転換させる；再調整する",
+     "ex": "The firm plans to reorient its strategy toward online sales.",
+     "ex_zh": "公司计划把战略调整到线上销售。",
+     "ex_ja": "会社は戦略をオンライン販売へ転換する予定だ。",
+     "parts": [
+      [
+       "re-",
+       "再次",
+       "再び"
+      ],
+      [
+       "ori",
+       "升起（东方，日出处）",
+       "昇る"
+      ],
+      [
+       "-ent",
+       "词尾",
+       "語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "reorient toward",
+       "重新转向",
+       "〜へ方向転換する"
+      ],
+      [
+       "orient (v.)",
+       "定位",
+       "方向づける"
+      ]
+     ],
+     "note": {
+      "zh": "re-（再）+ orient（定位）→ 重新定位。",
+      "ja": "re-（再び）+ orient（方向づける）→ 方向を改める。"
+     }
+    },
+    {
+     "w": "disoriented",
+     "pos": "adj.",
+     "ipa": "/dɪsˈɔriɛntɪd/",
+     "zh": "迷失方向的；不知所措的",
+     "ja": "方向感覚を失った；混乱した",
+     "ex": "Some visitors felt disoriented in the large exhibition hall.",
+     "ex_zh": "一些参观者在巨大的展厅里迷失了方向。",
+     "ex_ja": "大きな展示ホールで道に迷ったと感じる来場者もいた。",
+     "parts": [
+      [
+       "dis-",
+       "相反；失去",
+       "否定"
+      ],
+      [
+       "ori",
+       "升起（东方，日出处）",
+       "昇る"
+      ],
+      [
+       "-ent",
+       "词尾",
+       "語尾"
+      ],
+      [
+       "-ed",
+       "过去分词词尾",
+       "語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "feel disoriented",
+       "感到茫然",
+       "混乱する"
+      ],
+      [
+       "disorient (v.)",
+       "使迷失方向",
+       "方向感覚を失わせる"
+      ]
+     ],
+     "note": {
+      "zh": "dis-（失去）+ orient（定位）+ -ed → 失去方位感的。",
+      "ja": "dis-（失う）+ orient（方向づける）+ -ed → 方向を見失った。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fail",
+   "title_zh": "词根 -fail- / -fall- / -fault-：欺骗；出错",
+   "title_ja": "語根 -fail- / -fall- / -fault-：欺く・誤る",
+   "words": [
+    {
+     "w": "fail",
+     "pos": "v.",
+     "ipa": "/feɪl/",
+     "zh": "失败；未能；故障",
+     "ja": "失敗する；〜しそこなう",
+     "ex": "The shipment failed to arrive before the deadline.",
+     "ex_zh": "货物没能在截止日期前到达。",
+     "ex_ja": "荷物は期限までに届かなかった。",
+     "parts": [
+      [
+       "fail",
+       "欺骗；使人失望",
+       "欺く・失望させる"
+      ]
+     ],
+     "forms": [
+      [
+       "fail to do",
+       "未能做某事",
+       "〜しそこなう"
+      ],
+      [
+       "without fail",
+       "务必",
+       "必ず"
+      ]
+     ],
+     "note": {
+      "zh": "fail 经古法语 faillir 来自拉丁语 fallere（欺骗、使失望）。",
+      "ja": "fail は古フランス語 faillir を経てラテン語 fallere（欺く・失望させる）から。"
+     }
+    },
+    {
+     "w": "failure",
+     "pos": "n.",
+     "ipa": "/ˈfeɪljɚ/",
+     "zh": "失败；故障；未能",
+     "ja": "失敗；故障；不履行",
+     "ex": "A power failure delayed the opening of the store.",
+     "ex_zh": "停电推迟了商店的开业。",
+     "ex_ja": "停電のため店の開店が遅れた。",
+     "parts": [
+      [
+       "fail",
+       "欺骗；使人失望",
+       "欺く・失望させる"
+      ],
+      [
+       "-ure",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "equipment failure",
+       "设备故障",
+       "機器の故障"
+      ],
+      [
+       "failure to comply",
+       "未遵守",
+       "不遵守"
+      ]
+     ],
+     "note": {
+      "zh": "fail + -ure → 失败这件事。",
+      "ja": "fail + -ure → 失敗という事柄。"
+     }
+    },
+    {
+     "w": "fault",
+     "pos": "n.",
+     "ipa": "/fɔlt/",
+     "zh": "过错；缺陷；故障",
+     "ja": "過失；欠陥；責任",
+     "ex": "The error was not the customer's fault.",
+     "ex_zh": "这个错误不是客户的责任。",
+     "ex_ja": "そのミスは顧客の責任ではなかった。",
+     "parts": [
+      [
+       "fail",
+       "欺骗；使人失望",
+       "欺く・失望させる"
+      ]
+     ],
+     "forms": [
+      [
+       "at fault",
+       "有责任",
+       "責任がある"
+      ],
+      [
+       "find fault with",
+       "挑剔",
+       "〜のあら探しをする"
+      ]
+     ],
+     "note": {
+      "zh": "fault 经古法语 faute 来自 fallere（失误、欠缺）。",
+      "ja": "fault は古フランス語 faute を経て fallere（誤る・欠ける）から。"
+     }
+    },
+    {
+     "w": "faultless",
+     "pos": "adj.",
+     "ipa": "/ˈfɔltləs/",
+     "zh": "无可挑剔的；无过失的",
+     "ja": "完璧な；落ち度のない",
+     "ex": "The team delivered a faultless presentation to the board.",
+     "ex_zh": "团队向董事会做了无可挑剔的演示。",
+     "ex_ja": "チームは取締役会に完璧なプレゼンを行った。",
+     "parts": [
+      [
+       "fail",
+       "欺骗；使人失望",
+       "欺く・失望させる"
+      ],
+      [
+       "-less",
+       "没有",
+       "〜のない"
+      ]
+     ],
+     "forms": [
+      [
+       "faultless service",
+       "无可挑剔的服务",
+       "完璧なサービス"
+      ],
+      [
+       "fault (n.)",
+       "过错",
+       "過失"
+      ]
+     ],
+     "note": {
+      "zh": "fault（过错）+ -less（没有）→ 毫无过错的。",
+      "ja": "fault（過失）+ -less（ない）→ 非の打ちどころのない。"
+     }
+    },
+    {
+     "w": "fallible",
+     "pos": "adj.",
+     "ipa": "/ˈfælɪbəl/",
+     "zh": "会犯错的；不完美的",
+     "ja": "誤りを犯しやすい",
+     "ex": "Even experienced auditors are fallible and may miss errors.",
+     "ex_zh": "即使经验丰富的审计员也会出错、漏掉错误。",
+     "ex_ja": "経験豊富な監査人でも誤りを犯し、見落とすことがある。",
+     "parts": [
+      [
+       "fall",
+       "欺骗；出错",
+       "欺く・誤る"
+      ],
+      [
+       "-ible",
+       "能够…的",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "fallible human",
+       "会出错的人",
+       "間違いうる人"
+      ],
+      [
+       "infallible (adj.)",
+       "绝对可靠的",
+       "絶対確実な"
+      ]
+     ],
+     "note": {
+      "zh": "fall（来自 fallere）+ -ible → 可能出错的。",
+      "ja": "fall（fallere 由来）+ -ible → 誤りうる。"
+     }
+    },
+    {
+     "w": "infallible",
+     "pos": "adj.",
+     "ipa": "/ɪnˈfæləbəl/",
+     "zh": "绝对可靠的；不会出错的",
+     "ja": "絶対確実な；誤りのない",
+     "ex": "No forecasting method is completely infallible.",
+     "ex_zh": "没有哪种预测方法是绝对可靠的。",
+     "ex_ja": "完全に確実な予測方法は存在しない。",
+     "parts": [
+      [
+       "in-",
+       "不",
+       "否定"
+      ],
+      [
+       "fall",
+       "欺骗；出错",
+       "欺く・誤る"
+      ],
+      [
+       "-ible",
+       "能够…的",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "infallible method",
+       "万无一失的方法",
+       "確実な方法"
+      ],
+      [
+       "fallible (adj.)",
+       "会出错的",
+       "誤りうる"
+      ]
+     ],
+     "note": {
+      "zh": "in-（不）+ fallible（会出错的）→ 不会出错的。",
+      "ja": "in-（否定）+ fallible（誤りうる）→ 誤りのない。"
+     }
+    },
+    {
+     "w": "fallacy",
+     "pos": "n.",
+     "ipa": "/ˈfæləsi/",
+     "zh": "谬误；错误观念",
+     "ja": "誤り；誤った考え",
+     "ex": "It is a fallacy that higher prices always mean better quality.",
+     "ex_zh": "价格越高质量越好是一种错误观念。",
+     "ex_ja": "価格が高いほど品質が良いというのは誤った考えだ。",
+     "parts": [
+      [
+       "fall",
+       "欺骗；出错",
+       "欺く・誤る"
+      ],
+      [
+       "-acy",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "common fallacy",
+       "常见谬误",
+       "よくある誤解"
+      ],
+      [
+       "logical fallacy",
+       "逻辑谬误",
+       "論理の誤り"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 fallacia（欺骗）来自 fallere，指“误导人的错误”。",
+      "ja": "ラテン語 fallacia（欺き）は fallere から。人を惑わす誤り。"
+     }
+    },
+    {
+     "w": "unfailing",
+     "pos": "adj.",
+     "ipa": "/ʌnˈfeɪlɪŋ/",
+     "zh": "始终如一的；不竭的",
+     "ja": "変わらぬ；尽きることのない",
+     "ex": "We thank our volunteers for their unfailing support.",
+     "ex_zh": "感谢志愿者们始终如一的支持。",
+     "ex_ja": "ボランティアの皆様の変わらぬご支援に感謝します。",
+     "parts": [
+      [
+       "un-",
+       "不",
+       "否定"
+      ],
+      [
+       "fail",
+       "欺骗；使人失望",
+       "欺く・失望させる"
+      ],
+      [
+       "-ing",
+       "形容词词尾",
+       "語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "unfailing support",
+       "始终如一的支持",
+       "変わらぬ支援"
+      ],
+      [
+       "unfailingly (adv.)",
+       "始终",
+       "常に"
+      ]
+     ],
+     "note": {
+      "zh": "un-（不）+ fail（落空）+ -ing → 从不落空的。",
+      "ja": "un-（否定）+ fail（失敗する）+ -ing → 決して途切れない。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "integr",
+   "title_zh": "词根 -integr-：完整",
+   "title_ja": "語根 -integr-：完全",
+   "words": [
+    {
+     "w": "integral",
+     "pos": "adj.",
+     "ipa": "/ˈɪntɪgrəl/",
+     "zh": "不可或缺的；构成整体的",
+     "ja": "不可欠な；構成要素の",
+     "ex": "Customer feedback is an integral part of our planning.",
+     "ex_zh": "客户反馈是我们规划中不可或缺的一部分。",
+     "ex_ja": "顧客のフィードバックは当社の計画に欠かせない一部だ。",
+     "parts": [
+      [
+       "integr",
+       "完整；未被触碰",
+       "完全な"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "integral part",
+       "不可或缺的部分",
+       "不可欠な部分"
+      ],
+      [
+       "integral to",
+       "对……至关重要",
+       "〜に不可欠な"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 integer（完整的，字面“未被触碰的”）+ -al → 构成整体所必需的。",
+      "ja": "ラテン語 integer（完全な、字義は「触れられていない」）+ -al → 全体に欠かせない。"
+     }
+    },
+    {
+     "w": "integration",
+     "pos": "n.",
+     "ipa": "/ˌɪntɪˈgreɪʃən/",
+     "zh": "整合；融合",
+     "ja": "統合；融合",
+     "ex": "The integration of the two databases will take three months.",
+     "ex_zh": "两个数据库的整合需要三个月。",
+     "ex_ja": "二つのデータベースの統合には3か月かかる。",
+     "parts": [
+      [
+       "integr",
+       "完整；未被触碰",
+       "完全な"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "system integration",
+       "系统整合",
+       "システム統合"
+      ],
+      [
+       "integrate (v.)",
+       "整合",
+       "統合する"
+      ]
+     ],
+     "note": {
+      "zh": "integrate + -ion → 整合这一过程。",
+      "ja": "integrate + -ion → 統合すること。"
+     }
+    },
+    {
+     "w": "integrated",
+     "pos": "adj.",
+     "ipa": "/ˈɪntɪgreɪtɪd/",
+     "zh": "综合的；一体化的",
+     "ja": "統合された；一体型の",
+     "ex": "The software offers an integrated billing and inventory system.",
+     "ex_zh": "该软件提供一体化的计费与库存系统。",
+     "ex_ja": "そのソフトは請求と在庫を統合したシステムを提供する。",
+     "parts": [
+      [
+       "integr",
+       "完整；未被触碰",
+       "完全な"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ],
+      [
+       "-ed",
+       "过去分词词尾",
+       "語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "integrated system",
+       "一体化系统",
+       "統合システム"
+      ],
+      [
+       "fully integrated",
+       "完全整合",
+       "完全に統合された"
+      ]
+     ],
+     "note": {
+      "zh": "integrate 的过去分词，“被整合成一体的”。",
+      "ja": "integrate の過去分詞で「一体化された」。"
+     }
+    },
+    {
+     "w": "disintegrate",
+     "pos": "v.",
+     "ipa": "/dɪsˈɪntɪgreɪt/",
+     "zh": "崩溃；瓦解；分解",
+     "ja": "崩壊する；ばらばらになる",
+     "ex": "The talks disintegrated when neither side would compromise.",
+     "ex_zh": "由于双方都不让步，谈判破裂了。",
+     "ex_ja": "どちらも譲歩せず、交渉は決裂した。",
+     "parts": [
+      [
+       "dis-",
+       "分开；解体",
+       "分離"
+      ],
+      [
+       "integr",
+       "完整；未被触碰",
+       "完全な"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "disintegrate into",
+       "分解成",
+       "〜に分解する"
+      ],
+      [
+       "disintegration (n.)",
+       "瓦解",
+       "崩壊"
+      ]
+     ],
+     "note": {
+      "zh": "dis-（解体）+ integr（完整）+ -ate → 失去整体性、碎裂。",
+      "ja": "dis-（解体）+ integr（完全）+ -ate → 一体性を失う。"
+     }
+    },
+    {
+     "w": "reintegrate",
+     "pos": "v.",
+     "ipa": "/riˈɪntɪgreɪt/",
+     "zh": "使重新融入；重新整合",
+     "ja": "再統合する；復帰させる",
+     "ex": "The program helps former employees reintegrate into the workforce.",
+     "ex_zh": "该项目帮助前员工重新回到职场。",
+     "ex_ja": "そのプログラムは元従業員の職場復帰を支援する。",
+     "parts": [
+      [
+       "re-",
+       "再次",
+       "再び"
+      ],
+      [
+       "integr",
+       "完整；未被触碰",
+       "完全な"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "reintegrate into",
+       "重新融入",
+       "〜に復帰させる"
+      ],
+      [
+       "reintegration (n.)",
+       "重新融入",
+       "再統合"
+      ]
+     ],
+     "note": {
+      "zh": "re-（再）+ integrate（整合）→ 重新融入。",
+      "ja": "re-（再び）+ integrate（統合する）→ 再び組み込む。"
+     }
+    },
+    {
+     "w": "reintegration",
+     "pos": "n.",
+     "ipa": "/riˌɪntɪˈgreɪʃən/",
+     "zh": "重新融入；重新整合",
+     "ja": "再統合；社会復帰",
+     "ex": "The company supports the reintegration of employees returning from leave.",
+     "ex_zh": "公司支持休假归来的员工重新融入工作。",
+     "ex_ja": "会社は休職から戻る社員の職場復帰を支援している。",
+     "parts": [
+      [
+       "re-",
+       "再次",
+       "再び"
+      ],
+      [
+       "integr",
+       "完整；未被触碰",
+       "完全な"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "reintegration plan",
+       "复职计划",
+       "復帰計画"
+      ],
+      [
+       "reintegrate (v.)",
+       "重新融入",
+       "復帰させる"
+      ]
+     ],
+     "note": {
+      "zh": "re- + integrate + -ion → 重新融入这件事。",
+      "ja": "re- + integrate + -ion → 再び組み込むこと。"
+     }
+    },
+    {
+     "w": "integer",
+     "pos": "n.",
+     "ipa": "/ˈɪntɪdʒɚ/",
+     "zh": "整数",
+     "ja": "整数",
+     "ex": "Enter a whole number, or integer, in the quantity field.",
+     "ex_zh": "请在数量栏输入整数。",
+     "ex_ja": "数量欄には整数を入力してください。",
+     "parts": [
+      [
+       "integr",
+       "完整；未被触碰",
+       "完全な"
+      ]
+     ],
+     "forms": [
+      [
+       "integer value",
+       "整数值",
+       "整数値"
+      ],
+      [
+       "whole number",
+       "整数",
+       "整数"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 integer（完整的）直接借入，指“完整的数”。",
+      "ja": "ラテン語 integer（完全な）をそのまま借用。「完全な数」。"
+     }
+    },
+    {
+     "w": "entirety",
+     "pos": "n.",
+     "ipa": "/ɛnˈtaɪɚti/",
+     "zh": "全部；整体",
+     "ja": "全体；全部",
+     "ex": "Please read the contract in its entirety before signing.",
+     "ex_zh": "签字前请通读整份合同。",
+     "ex_ja": "署名する前に契約書を全文お読みください。",
+     "parts": [
+      [
+       "entire",
+       "整个的（古法语 entier，源自拉丁语 integer）",
+       "全体の"
+      ],
+      [
+       "-ty",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "in its entirety",
+       "完整地",
+       "全体として"
+      ],
+      [
+       "entire (adj.)",
+       "整个的",
+       "全体の"
+      ]
+     ],
+     "note": {
+      "zh": "entire 经古法语 entier 来自拉丁语 integer（完整），+ -ty → 整体。",
+      "ja": "entire は古フランス語 entier を経てラテン語 integer（完全な）から。+ -ty → 全体。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bat",
+   "title_zh": "词根 -bat-：打；斗",
+   "title_ja": "語根 -bat-：打つ・戦う",
+   "words": [
+    {
+     "w": "abate",
+     "pos": "v.",
+     "ipa": "/əˈbeɪt/",
+     "zh": "减弱；减轻；平息",
+     "ja": "和らぐ；弱まる；減少する",
+     "ex": "Demand for heating oil usually abates in the spring.",
+     "ex_zh": "取暖油的需求通常在春季减弱。",
+     "ex_ja": "暖房用の油の需要は通常春に弱まる。",
+     "parts": [
+      [
+       "a-",
+       "向",
+       "〜へ"
+      ],
+      [
+       "bat",
+       "打",
+       "打つ"
+      ]
+     ],
+     "forms": [
+      [
+       "storm abates",
+       "风暴减弱",
+       "嵐が弱まる"
+      ],
+      [
+       "abatement (n.)",
+       "减轻",
+       "軽減"
+      ]
+     ],
+     "note": {
+      "zh": "经古法语 abattre 来自拉丁语 battuere（击打），原指“打下去”，引申为“减弱”。",
+      "ja": "古フランス語 abattre を経てラテン語 battuere（打つ）から。打ち下ろす → 弱める。"
+     }
+    },
+    {
+     "w": "abatement",
+     "pos": "n.",
+     "ipa": "/əˈbeɪtmənt/",
+     "zh": "减轻；减免",
+     "ja": "軽減；減免",
+     "ex": "The city offers a tax abatement to new businesses.",
+     "ex_zh": "该市对新企业提供税收减免。",
+     "ex_ja": "市は新規事業者に税の減免を行っている。",
+     "parts": [
+      [
+       "a-",
+       "向",
+       "〜へ"
+      ],
+      [
+       "bat",
+       "打",
+       "打つ"
+      ],
+      [
+       "-ment",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "tax abatement",
+       "税收减免",
+       "税の減免"
+      ],
+      [
+       "noise abatement",
+       "噪音治理",
+       "騒音対策"
+      ]
+     ],
+     "note": {
+      "zh": "abate + -ment → 减轻、减免。",
+      "ja": "abate + -ment → 軽減・減免。"
+     }
+    },
+    {
+     "w": "combat",
+     "pos": "v.",
+     "ipa": "/kəmˈbæt/",
+     "zh": "对抗；防治；打击",
+     "ja": "立ち向かう；防止する",
+     "ex": "The company launched a campaign to combat counterfeit goods.",
+     "ex_zh": "公司发起了一项打击假货的活动。",
+     "ex_ja": "会社は偽造品と闘うキャンペーンを開始した。",
+     "parts": [
+      [
+       "com-",
+       "一起；相互",
+       "共に"
+      ],
+      [
+       "bat",
+       "打",
+       "打つ"
+      ]
+     ],
+     "forms": [
+      [
+       "combat fraud",
+       "打击欺诈",
+       "不正と闘う"
+      ],
+      [
+       "combat (n.)",
+       "战斗",
+       "戦闘"
+      ]
+     ],
+     "note": {
+      "zh": "com-（相互）+ bat（打）→ 互相搏斗、对抗。",
+      "ja": "com-（互いに）+ bat（打つ）→ 戦う。"
+     }
+    },
+    {
+     "w": "combatant",
+     "pos": "n.",
+     "ipa": "/kəmˈbætənt/",
+     "zh": "战斗人员；交战方",
+     "ja": "戦闘員；争う当事者",
+     "ex": "Both combatants in the pricing dispute agreed to meet.",
+     "ex_zh": "定价纠纷的双方都同意会面。",
+     "ex_ja": "価格紛争の両当事者は会うことに同意した。",
+     "parts": [
+      [
+       "com-",
+       "一起；相互",
+       "共に"
+      ],
+      [
+       "bat",
+       "打",
+       "打つ"
+      ],
+      [
+       "-ant",
+       "表示人",
+       "人を表す語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "rival combatants",
+       "对立双方",
+       "対立する当事者"
+      ],
+      [
+       "combat (v.)",
+       "对抗",
+       "立ち向かう"
+      ]
+     ],
+     "note": {
+      "zh": "combat + -ant → 参与对抗的人。",
+      "ja": "combat + -ant → 戦う人。"
+     }
+    },
+    {
+     "w": "battle",
+     "pos": "n.",
+     "ipa": "/ˈbætəl/",
+     "zh": "战斗；斗争；竞争",
+     "ja": "戦い；闘い；競争",
+     "ex": "The two firms are in a fierce battle for market share.",
+     "ex_zh": "两家公司正为市场份额展开激烈竞争。",
+     "ex_ja": "両社は市場シェアをめぐって激しく争っている。",
+     "parts": [
+      [
+       "bat",
+       "打",
+       "打つ"
+      ]
+     ],
+     "forms": [
+      [
+       "battle for",
+       "为……而争",
+       "〜をめぐる争い"
+      ],
+      [
+       "legal battle",
+       "法律纠纷",
+       "法廷闘争"
+      ]
+     ],
+     "note": {
+      "zh": "经古法语 bataille 来自晚期拉丁语 battualia（击打、搏斗），同源于 battuere。",
+      "ja": "古フランス語 bataille を経て後期ラテン語 battualia（打ち合い）から。battuere と同源。"
+     }
+    },
+    {
+     "w": "debatable",
+     "pos": "adj.",
+     "ipa": "/dɪˈbeɪtəbəl/",
+     "zh": "有争议的；未定的",
+     "ja": "議論の余地がある",
+     "ex": "Whether the new policy saves money is debatable.",
+     "ex_zh": "新政策是否省钱还有争议。",
+     "ex_ja": "新しい方針がコストを節約するかは議論の余地がある。",
+     "parts": [
+      [
+       "de-",
+       "向下；彻底",
+       "下へ"
+      ],
+      [
+       "bat",
+       "打",
+       "打つ"
+      ],
+      [
+       "-able",
+       "能够…的",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "highly debatable",
+       "很有争议",
+       "大いに議論の余地がある"
+      ],
+      [
+       "debate (n./v.)",
+       "辩论",
+       "討論"
+      ]
+     ],
+     "note": {
+      "zh": "debate（辩论，来自 de- + battre“打”）+ -able → 可以争论的。",
+      "ja": "debate（de- + battre「打つ」）+ -able → 議論できる。"
+     }
+    },
+    {
+     "w": "debatably",
+     "pos": "adv.",
+     "ipa": "/dɪˈbeɪtəbli/",
+     "zh": "可以说；有争议地",
+     "ja": "議論の余地はあるが",
+     "ex": "The product is, debatably, the best in its category.",
+     "ex_zh": "这款产品可以说是同类中最好的，不过有争议。",
+     "ex_ja": "その製品は、異論はあろうが、同種で最高だと言える。",
+     "parts": [
+      [
+       "de-",
+       "向下；彻底",
+       "下へ"
+      ],
+      [
+       "bat",
+       "打",
+       "打つ"
+      ],
+      [
+       "-able",
+       "能够…的",
+       "〜できる"
+      ],
+      [
+       "-ly",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "debatably the best",
+       "可以说是最好的",
+       "おそらく最高の"
+      ],
+      [
+       "debatable (adj.)",
+       "有争议的",
+       "議論の余地がある"
+      ]
+     ],
+     "note": {
+      "zh": "debatable + -ly（-able→-ably）→ 有争议地。",
+      "ja": "debatable + -ly（-able→-ably）→ 議論の余地ありに。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "perf",
+   "title_zh": "主题：绩效考核与员工表彰",
+   "title_ja": "テーマ：人事評価と社員表彰",
+   "words": [
+    {
+     "w": "accolade",
+     "pos": "n.",
+     "ipa": "/ˈækəleɪd/",
+     "zh": "赞誉；荣誉；嘉奖",
+     "ja": "称賛；栄誉",
+     "ex": "The chef received an accolade from the national food association.",
+     "ex_zh": "这位主厨获得了全国餐饮协会的嘉奖。",
+     "ex_ja": "そのシェフは全国食品協会から栄誉を受けた。",
+     "parts": [],
+     "forms": [
+      [
+       "receive an accolade",
+       "获得嘉奖",
+       "称賛を受ける"
+      ],
+      [
+       "win accolades",
+       "赢得赞誉",
+       "称賛を得る"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；借自法语，原指授予骑士称号的拥抱仪式。",
+      "ja": "信頼できる語根分解はない。フランス語から借用され、騎士叙任の抱擁儀式に由来する。"
+     }
+    },
+    {
+     "w": "mentoring",
+     "pos": "n.",
+     "ipa": "/ˈmɛntɔrɪŋ/",
+     "zh": "指导；师徒辅导",
+     "ja": "指導；メンター制度",
+     "ex": "The mentoring program pairs new hires with senior staff.",
+     "ex_zh": "师徒辅导项目让新员工与资深员工结对。",
+     "ex_ja": "メンタープログラムは新入社員とベテラン社員を組ませる。",
+     "parts": [],
+     "forms": [
+      [
+       "mentoring program",
+       "师徒辅导项目",
+       "メンタリング制度"
+      ],
+      [
+       "mentor (n./v.)",
+       "导师；指导",
+       "指導者；指導する"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；来自 mentor（导师，源自希腊神话人物 Mentor）+ -ing。",
+      "ja": "信頼できる語根分解はない。mentor（ギリシャ神話の人物 Mentor 由来）+ -ing。"
+     }
+    },
+    {
+     "w": "underperform",
+     "pos": "v.",
+     "ipa": "/ˌʌndɚpɚˈfɔrm/",
+     "zh": "表现不佳；业绩低于预期",
+     "ja": "期待を下回る成績を出す",
+     "ex": "Several branches underperformed during the third quarter.",
+     "ex_zh": "几家分店在第三季度业绩不佳。",
+     "ex_ja": "いくつかの支店が第3四半期に不振だった。",
+     "parts": [
+      [
+       "under-",
+       "低于",
+       "下回って"
+      ],
+      [
+       "perform",
+       "执行；表现",
+       "行う・成果を出す"
+      ]
+     ],
+     "forms": [
+      [
+       "underperform the market",
+       "跑输大盘",
+       "市場を下回る"
+      ],
+      [
+       "underperformance (n.)",
+       "业绩不佳",
+       "不振"
+      ]
+     ],
+     "note": {
+      "zh": "under- + perform（表现）；perform 本身来自古法语，不再细分。",
+      "ja": "under- + perform（成果を出す）；perform 自体は古フランス語由来で細分しない。"
+     }
+    },
+    {
+     "w": "outperform",
+     "pos": "v.",
+     "ipa": "/ˌaʊtpɚˈfɔrm/",
+     "zh": "表现优于；超过",
+     "ja": "〜より優れた成績を出す",
+     "ex": "Our new model outperformed all of its competitors in testing.",
+     "ex_zh": "我们的新型号在测试中胜过所有竞争对手。",
+     "ex_ja": "新モデルはテストで競合すべてを上回った。",
+     "parts": [
+      [
+       "out-",
+       "超过",
+       "上回って"
+      ],
+      [
+       "perform",
+       "执行；表现",
+       "行う・成果を出す"
+      ]
+     ],
+     "forms": [
+      [
+       "outperform expectations",
+       "超出预期",
+       "期待を上回る"
+      ],
+      [
+       "outperformance (n.)",
+       "出色业绩",
+       "好成績"
+      ]
+     ],
+     "note": {
+      "zh": "out- + perform（表现）；perform 本身来自古法语，不再细分。",
+      "ja": "out- + perform（成果を出す）；perform 自体は古フランス語由来で細分しない。"
+     }
+    },
+    {
+     "w": "exemplary",
+     "pos": "adj.",
+     "ipa": "/ɪgˈzɛmplɛri/",
+     "zh": "模范的；堪称典范的",
+     "ja": "模範的な",
+     "ex": "She has an exemplary record of customer service.",
+     "ex_zh": "她在客户服务方面有模范的业绩。",
+     "ex_ja": "彼女は顧客サービスで模範的な実績がある。",
+     "parts": [
+      [
+       "exempl",
+       "例子；样本",
+       "見本"
+      ],
+      [
+       "-ary",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "exemplary performance",
+       "模范表现",
+       "模範的な成績"
+      ],
+      [
+       "set an example",
+       "树立榜样",
+       "手本を示す"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 exemplum（例子）来自 eximere“取出”；exemplary = 可作例子的。",
+      "ja": "ラテン語 exemplum（見本）は eximere「取り出す」から。exemplary = 見本になる。"
+     }
+    },
+    {
+     "w": "merit",
+     "pos": "n.",
+     "ipa": "/ˈmɛrɪt/",
+     "zh": "优点；功绩；价值",
+     "ja": "長所；功績；価値",
+     "ex": "Each proposal will be judged on its merits.",
+     "ex_zh": "每份提案都将按其价值进行评判。",
+     "ex_ja": "各提案はその長所に基づいて審査される。",
+     "parts": [],
+     "forms": [
+      [
+       "merit-based",
+       "基于绩效的",
+       "実績に基づく"
+      ],
+      [
+       "merit pay",
+       "绩效工资",
+       "能力給"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；来自拉丁语 meritum（应得的报酬），本站不再细分。",
+      "ja": "信頼できる語根分解はない。ラテン語 meritum（当然の報い）由来だが、ここでは細分しない。"
+     }
+    },
+    {
+     "w": "peer",
+     "pos": "n.",
+     "ipa": "/pɪr/",
+     "zh": "同事；同级者；同行",
+     "ja": "同僚；同等の人",
+     "ex": "Employees are encouraged to give feedback to their peers.",
+     "ex_zh": "公司鼓励员工向同事提供反馈。",
+     "ex_ja": "社員は同僚にフィードバックを与えるよう奨励されている。",
+     "parts": [],
+     "forms": [
+      [
+       "peer review",
+       "同行评审",
+       "ピアレビュー"
+      ],
+      [
+       "peer group",
+       "同龄群体",
+       "同僚グループ"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；来自拉丁语 par（相等），与 -par- 同源但本站不拆。",
+      "ja": "信頼できる語根分解はない。ラテン語 par（等しい）に由来するが、ここでは分解しない。"
+     }
+    },
+    {
+     "w": "criterion",
+     "pos": "n.",
+     "ipa": "/kraɪˈtɪriən/",
+     "zh": "标准；准则",
+     "ja": "基準；判断基準",
+     "ex": "Experience is the main criterion for this position.",
+     "ex_zh": "经验是这个职位的主要标准。",
+     "ex_ja": "経験がこの職務の主な基準である。",
+     "parts": [],
+     "forms": [
+      [
+       "selection criterion",
+       "选拔标准",
+       "選考基準"
+      ],
+      [
+       "meet the criteria",
+       "符合标准",
+       "基準を満たす"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；借自希腊语 kritērion（判断的标准）。复数为 criteria。",
+      "ja": "信頼できる語根分解はない。ギリシャ語 kritērion（判断基準）から借用。複数形は criteria。"
+     }
+    },
+    {
+     "w": "diligent",
+     "pos": "adj.",
+     "ipa": "/ˈdɪlɪdʒənt/",
+     "zh": "勤奋的；认真的",
+     "ja": "勤勉な；入念な",
+     "ex": "The diligent assistant checked every figure twice.",
+     "ex_zh": "这位认真的助理把每个数字都核对了两遍。",
+     "ex_ja": "その勤勉なアシスタントはすべての数字を二度確認した。",
+     "parts": [
+      [
+       "dilig",
+       "重视；选择",
+       "重んじる"
+      ],
+      [
+       "-ent",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "diligent worker",
+       "勤奋的员工",
+       "勤勉な社員"
+      ],
+      [
+       "diligence (n.)",
+       "勤奋",
+       "勤勉"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 diligere（重视、爱）的现在分词 diligens，“用心的”。",
+      "ja": "ラテン語 diligere（重んじる）の現在分詞 diligens。「入念な」。"
+     }
+    },
+    {
+     "w": "dedication",
+     "pos": "n.",
+     "ipa": "/ˌdɛdɪˈkeɪʃən/",
+     "zh": "奉献；敬业；投入",
+     "ja": "献身；熱意",
+     "ex": "The award recognizes her dedication to the company.",
+     "ex_zh": "该奖项表彰她对公司的奉献。",
+     "ex_ja": "その賞は彼女の会社への献身を称えるものだ。",
+     "parts": [
+      [
+       "de-",
+       "向下；完全",
+       "完全に"
+      ],
+      [
+       "dic",
+       "说；宣告",
+       "宣言する"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "dedication to",
+       "对……的投入",
+       "〜への献身"
+      ],
+      [
+       "dedicated (adj.)",
+       "专注的",
+       "熱心な"
+      ]
+     ],
+     "note": {
+      "zh": "dedicate（de- + dicare“宣告”）+ -ion → 郑重献出。",
+      "ja": "dedicate（de- + dicare「宣言する」）+ -ion → 捧げること。"
+     }
+    },
+    {
+     "w": "evaluator",
+     "pos": "n.",
+     "ipa": "/ɪˈvæljueɪtɚ/",
+     "zh": "评估人；考评者",
+     "ja": "評価者；審査員",
+     "ex": "An outside evaluator will review the department's progress.",
+     "ex_zh": "一位外部评估人将审查该部门的进展。",
+     "ex_ja": "外部の評価者が部署の進捗を確認する。",
+     "parts": [
+      [
+       "e-",
+       "出来",
+       "外へ"
+      ],
+      [
+       "val",
+       "价值",
+       "価値"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ],
+      [
+       "-or",
+       "表示人",
+       "人を表す語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "independent evaluator",
+       "独立评估人",
+       "独立した評価者"
+      ],
+      [
+       "evaluate (v.)",
+       "评估",
+       "評価する"
+      ]
+     ],
+     "note": {
+      "zh": "e-（引出）+ val（价值）+ -ate + -or → 判定价值的人。",
+      "ja": "e-（外へ）+ val（価値）+ -ate + -or → 価値を判断する人。"
+     }
+    },
+    {
+     "w": "rank",
+     "pos": "n./v.",
+     "ipa": "/ræŋk/",
+     "zh": "级别；排名；列为",
+     "ja": "階級；順位；ランク付けする",
+     "ex": "The firm ranks among the top five consulting companies.",
+     "ex_zh": "该公司跻身前五大咨询公司之列。",
+     "ex_ja": "その会社はコンサルティング会社の上位5社に入る。",
+     "parts": [],
+     "forms": [
+      [
+       "rank among",
+       "跻身……之列",
+       "〜の一つに数えられる"
+      ],
+      [
+       "rank and file",
+       "普通员工",
+       "一般社員"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；来自古法语 ranc（行列），本族化的借词。",
+      "ja": "信頼できる語根分解はない。古フランス語 ranc（列）由来の借用語。"
+     }
+    },
+    {
+     "w": "target",
+     "pos": "n./v.",
+     "ipa": "/ˈtɑrgɪt/",
+     "zh": "目标；指标；以……为目标",
+     "ja": "目標；ターゲット；狙う",
+     "ex": "We missed our sales target by only two percent.",
+     "ex_zh": "我们只差百分之二就完成了销售目标。",
+     "ex_ja": "売上目標をわずか2パーセント差で逃した。",
+     "parts": [],
+     "forms": [
+      [
+       "meet a target",
+       "达到目标",
+       "目標を達成する"
+      ],
+      [
+       "target audience",
+       "目标受众",
+       "ターゲット層"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；来自古法语 targette（小盾牌）。",
+      "ja": "信頼できる語根分解はない。古フランス語 targette（小さな盾）由来。"
+     }
+    },
+    {
+     "w": "standing",
+     "pos": "n.",
+     "ipa": "/ˈstændɪŋ/",
+     "zh": "地位；排名；信誉",
+     "ja": "地位；順位；評判",
+     "ex": "The company's standing in the industry has improved.",
+     "ex_zh": "公司在行业中的地位有所提高。",
+     "ex_ja": "その会社の業界での地位は向上した。",
+     "parts": [
+      [
+       "stand",
+       "站立",
+       "立つ"
+      ],
+      [
+       "-ing",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "good standing",
+       "信誉良好",
+       "良好な状態"
+      ],
+      [
+       "in good standing",
+       "资格有效",
+       "有効な資格"
+      ]
+     ],
+     "note": {
+      "zh": "stand（站）+ -ing → 所处的位置、地位。",
+      "ja": "stand（立つ）+ -ing → 立場・地位。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sw",
+   "title_zh": "主题：软件上线与系统升级",
+   "title_ja": "テーマ：ソフトウェア導入とシステム更新",
+   "words": [
+    {
+     "w": "deployment",
+     "pos": "n.",
+     "ipa": "/dɪˈplɔɪmənt/",
+     "zh": "部署；调配；上线",
+     "ja": "配備；展開；導入",
+     "ex": "The deployment of the new software begins next Monday.",
+     "ex_zh": "新软件的部署下周一开始。",
+     "ex_ja": "新しいソフトウェアの展開は来週月曜日に始まる。",
+     "parts": [
+      [
+       "de-",
+       "解开",
+       "解く"
+      ],
+      [
+       "ploy",
+       "折叠",
+       "折る"
+      ],
+      [
+       "-ment",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "software deployment",
+       "软件部署",
+       "ソフト展開"
+      ],
+      [
+       "deploy (v.)",
+       "部署",
+       "配備する"
+      ]
+     ],
+     "note": {
+      "zh": "deploy 经法语 déployer 来自拉丁语 displicare（展开，与 plicare“折”相关）+ -ment。",
+      "ja": "deploy はフランス語 déployer を経てラテン語 displicare（広げる、plicare「折る」に関連）+ -ment。"
+     }
+    },
+    {
+     "w": "bug",
+     "pos": "n.",
+     "ipa": "/bʌg/",
+     "zh": "漏洞；程序错误；小虫",
+     "ja": "不具合；バグ；虫",
+     "ex": "Engineers found a bug that caused the app to crash.",
+     "ex_zh": "工程师发现了导致应用崩溃的程序错误。",
+     "ex_ja": "エンジニアはアプリが落ちる原因となるバグを見つけた。",
+     "parts": [],
+     "forms": [
+      [
+       "fix a bug",
+       "修复漏洞",
+       "バグを直す"
+      ],
+      [
+       "bug report",
+       "缺陷报告",
+       "バグ報告"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；词源不确定，本站不作推测。",
+      "ja": "信頼できる語根分解はない。語源は不確かなので推測しない。"
+     }
+    },
+    {
+     "w": "configuration",
+     "pos": "n.",
+     "ipa": "/kənˌfɪgjəˈreɪʃən/",
+     "zh": "配置；设置；构造",
+     "ja": "設定；構成",
+     "ex": "Check the network configuration before you install the printer.",
+     "ex_zh": "安装打印机前请检查网络配置。",
+     "ex_ja": "プリンターを設置する前にネットワーク設定を確認してください。",
+     "parts": [
+      [
+       "con-",
+       "一起",
+       "共に"
+      ],
+      [
+       "figur",
+       "形状；塑造",
+       "形づくる"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "system configuration",
+       "系统配置",
+       "システム構成"
+      ],
+      [
+       "configure (v.)",
+       "配置",
+       "設定する"
+      ]
+     ],
+     "note": {
+      "zh": "con-（一起）+ figur（形）+ -ation → 各部分组成的形态，即“配置”。",
+      "ja": "con-（共に）+ figur（形）+ -ation → 組み合わせた形、つまり「構成」。"
+     }
+    },
+    {
+     "w": "restore",
+     "pos": "v.",
+     "ipa": "/rɪˈstɔr/",
+     "zh": "恢复；修复；归还",
+     "ja": "復元する；回復する",
+     "ex": "Technicians restored service to all customers by noon.",
+     "ex_zh": "技术人员在中午前恢复了所有客户的服务。",
+     "ex_ja": "技術者は正午までにすべての顧客のサービスを復旧させた。",
+     "parts": [
+      [
+       "re-",
+       "再次",
+       "再び"
+      ],
+      [
+       "stor",
+       "建立；重建",
+       "築く"
+      ]
+     ],
+     "forms": [
+      [
+       "restore power",
+       "恢复供电",
+       "電力を復旧する"
+      ],
+      [
+       "restoration (n.)",
+       "恢复",
+       "復旧"
+      ]
+     ],
+     "note": {
+      "zh": "re-（再）+ -store（来自拉丁语 staurare“建立”）→ 重新建立、恢复。",
+      "ja": "re-（再び）+ -store（ラテン語 staurare「築く」）→ 元に戻す。"
+     }
+    },
+    {
+     "w": "rollback",
+     "pos": "n.",
+     "ipa": "/ˈroʊlbæk/",
+     "zh": "回退；撤销更新；降价",
+     "ja": "ロールバック；元に戻すこと",
+     "ex": "The team ordered a rollback after the update caused errors.",
+     "ex_zh": "更新引起错误后，团队下令回退。",
+     "ex_ja": "更新でエラーが出たため、チームはロールバックを指示した。",
+     "parts": [
+      [
+       "roll",
+       "滚动",
+       "転がす"
+      ],
+      [
+       "back",
+       "往回",
+       "戻す"
+      ]
+     ],
+     "forms": [
+      [
+       "roll back",
+       "回退",
+       "元に戻す"
+      ],
+      [
+       "rollback plan",
+       "回退方案",
+       "ロールバック計画"
+      ]
+     ],
+     "note": {
+      "zh": "roll（滚）+ back（回）→ 倒回之前的状态（复合词）。",
+      "ja": "roll（転がす）+ back（戻る）→ 前の状態へ戻す（複合語）。"
+     }
+    },
+    {
+     "w": "hotfix",
+     "pos": "n.",
+     "ipa": "/ˈhɑtfɪks/",
+     "zh": "紧急修补程序",
+     "ja": "緊急修正パッチ",
+     "ex": "A hotfix was released within hours of the security warning.",
+     "ex_zh": "安全警告发出几小时内就发布了紧急修补程序。",
+     "ex_ja": "セキュリティ警告の数時間以内に緊急修正が公開された。",
+     "parts": [],
+     "forms": [
+      [
+       "release a hotfix",
+       "发布紧急补丁",
+       "緊急修正を公開する"
+      ],
+      [
+       "fix (v.)",
+       "修复",
+       "修正する"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；hot + fix 构成的复合词。",
+      "ja": "信頼できる語根分解はない。hot + fix の複合語。"
+     }
+    },
+    {
+     "w": "obsolete",
+     "pos": "adj.",
+     "ipa": "/ˌɑbsəˈlit/",
+     "zh": "过时的；淘汰的",
+     "ja": "時代遅れの；廃れた",
+     "ex": "The old accounting software has become obsolete.",
+     "ex_zh": "旧的会计软件已经过时。",
+     "ex_ja": "古い会計ソフトは時代遅れになった。",
+     "parts": [],
+     "forms": [
+      [
+       "become obsolete",
+       "变得过时",
+       "時代遅れになる"
+      ],
+      [
+       "planned obsolescence",
+       "计划性淘汰",
+       "計画的陳腐化"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；来自拉丁语 obsolescere（逐渐废弃），本站不细分。",
+      "ja": "信頼できる語根分解はない。ラテン語 obsolescere（廃れる）由来だが細分しない。"
+     }
+    },
+    {
+     "w": "scalability",
+     "pos": "n.",
+     "ipa": "/ˌskeɪləˈbɪlɪti/",
+     "zh": "可扩展性；扩容能力",
+     "ja": "拡張性",
+     "ex": "Scalability is key when the customer base grows quickly.",
+     "ex_zh": "客户群快速增长时，可扩展性至关重要。",
+     "ex_ja": "顧客基盤が急速に増えるとき、拡張性が重要だ。",
+     "parts": [
+      [
+       "scal",
+       "梯子；攀登",
+       "はしご・登る"
+      ],
+      [
+       "-able",
+       "能够…的",
+       "〜できる"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "ensure scalability",
+       "确保可扩展性",
+       "拡張性を確保する"
+      ],
+      [
+       "scalable (adj.)",
+       "可扩展的",
+       "拡張可能な"
+      ]
+     ],
+     "note": {
+      "zh": "scale（规模，拉丁语 scala“梯子”）+ -able + -ity → 可按规模扩展的性质。",
+      "ja": "scale（規模、ラテン語 scala「はしご」）+ -able + -ity → 規模を広げられる性質。"
+     }
+    },
+    {
+     "w": "provisioning",
+     "pos": "n.",
+     "ipa": "/prəˈvɪʒənɪŋ/",
+     "zh": "配置；资源供给",
+     "ja": "プロビジョニング；供給",
+     "ex": "Automatic provisioning saves time when new staff join.",
+     "ex_zh": "新员工加入时，自动配置可以节省时间。",
+     "ex_ja": "新入社員が入るとき、自動プロビジョニングは時間を節約する。",
+     "parts": [
+      [
+       "pro-",
+       "向前",
+       "前もって"
+      ],
+      [
+       "vis",
+       "看",
+       "見る"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-ing",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "account provisioning",
+       "账户开通",
+       "アカウント発行"
+      ],
+      [
+       "provide (v.)",
+       "提供",
+       "供給する"
+      ]
+     ],
+     "note": {
+      "zh": "provision（pro- 预先 + vis 看 → 预见、预备）+ -ing → 预先备好资源。",
+      "ja": "provision（pro- 前もって + vis 見る → 備える）+ -ing → 前もって用意すること。"
+     }
+    },
+    {
+     "w": "decommission",
+     "pos": "v.",
+     "ipa": "/ˌdikəˈmɪʃən/",
+     "zh": "停用；使退役",
+     "ja": "廃止する；退役させる",
+     "ex": "The IT department will decommission the old servers in May.",
+     "ex_zh": "IT 部门将在五月停用旧服务器。",
+     "ex_ja": "IT部門は5月に旧サーバーを廃止する。",
+     "parts": [
+      [
+       "de-",
+       "取消",
+       "取り消す"
+      ],
+      [
+       "com-",
+       "一起",
+       "共に"
+      ],
+      [
+       "miss",
+       "送出",
+       "送る"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "decommission equipment",
+       "停用设备",
+       "機器を廃止する"
+      ],
+      [
+       "commission (n./v.)",
+       "委托；佣金",
+       "委託；手数料"
+      ]
+     ],
+     "note": {
+      "zh": "de-（取消）+ commission（委托、任用）→ 取消其任用，即停用。",
+      "ja": "de-（取り消す）+ commission（任命）→ 任務を解く、廃止する。"
+     }
+    },
+    {
+     "w": "implementation",
+     "pos": "n.",
+     "ipa": "/ˌɪmpləmɛnˈteɪʃən/",
+     "zh": "实施；执行；落实",
+     "ja": "実施；導入；履行",
+     "ex": "The implementation of the plan was completed ahead of schedule.",
+     "ex_zh": "该计划的实施提前完成了。",
+     "ex_ja": "計画の実施は予定より早く完了した。",
+     "parts": [
+      [
+       "im-",
+       "在内",
+       "中に"
+      ],
+      [
+       "ple",
+       "充满",
+       "満たす"
+      ],
+      [
+       "-ment",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "implementation plan",
+       "实施计划",
+       "実施計画"
+      ],
+      [
+       "implement (v.)",
+       "实施",
+       "実施する"
+      ]
+     ],
+     "note": {
+      "zh": "implement（im- + ple“充满”→ 填满、完成）+ -ation → 落实。",
+      "ja": "implement（im- + ple「満たす」→ 完遂する）+ -ation → 実施。"
+     }
+    },
+    {
+     "w": "iteration",
+     "pos": "n.",
+     "ipa": "/ˌɪtəˈreɪʃən/",
+     "zh": "迭代；重复；版本",
+     "ja": "反復；繰り返し；改版",
+     "ex": "The latest iteration of the app includes a faster search tool.",
+     "ex_zh": "该应用的最新版本包含更快的搜索工具。",
+     "ex_ja": "アプリの最新版にはより高速な検索機能がある。",
+     "parts": [
+      [
+       "iter",
+       "再次",
+       "再び"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "latest iteration",
+       "最新版本",
+       "最新版"
+      ],
+      [
+       "iterate (v.)",
+       "迭代",
+       "繰り返す"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 iterum（再次）→ iterate（重复）+ -ion。",
+      "ja": "ラテン語 iterum（再び）→ iterate（繰り返す）+ -ion。"
+     }
+    },
+    {
+     "w": "enhance",
+     "pos": "v.",
+     "ipa": "/ɪnˈhæns/",
+     "zh": "提高；增强；改善",
+     "ja": "高める；強化する",
+     "ex": "The upgrade will enhance the speed of our network.",
+     "ex_zh": "这次升级将提高我们网络的速度。",
+     "ex_ja": "アップグレードによってネットワークの速度が向上する。",
+     "parts": [],
+     "forms": [
+      [
+       "enhance performance",
+       "提升性能",
+       "性能を高める"
+      ],
+      [
+       "enhancement (n.)",
+       "增强",
+       "強化"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分；来自古法语 enhauncer，不再细分。",
+      "ja": "信頼できる語根分解はない。古フランス語 enhauncer 由来で細分しない。"
+     }
+    }
+   ]
+  }
+ ]
+}
