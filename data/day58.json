@@ -1,0 +1,2365 @@
+{
+ "day": 58,
+ "date": "2026-11-30",
+ "title_zh": "四大词根 + 职场能力与性格特质 + 风险、计划与可行性",
+ "title_ja": "4つの語根＋職場での能力と人柄＋リスク・計画・実現可能性",
+ "intro_zh": "今天的词根是 -voc-（呼叫）、ambi-（周围）、-dict-（说）、-fer-（携带）；主题是职场能力与性格特质，以及风险、计划与可行性。",
+ "intro_ja": "今日の語根は -voc-（呼ぶ）、ambi-（周囲）、-dict-（言う）、-fer-（運ぶ）。テーマは職場での能力と人柄、リスク・計画・実現可能性。",
+ "voice": "en-US-AriaNeural",
+ "roots": [
+  {
+   "root": "-voc- / -vok-",
+   "origin": "Latin vocare, vox",
+   "zh": "呼叫；声音",
+   "ja": "呼ぶ；声",
+   "exp_zh": "来自拉丁语 vocare（呼唤）和 vox（声音）。内心的召唤 → vocation；召集 → convoke；唤起 → evoke；撤回 → revoke；挑动 → provoke；说法模棱两可 → equivocal。",
+   "exp_ja": "ラテン語 vocare（呼ぶ）と vox（声）から。天職 → vocation；招集する → convoke；呼び起こす → evoke；取り消す → revoke；挑発する → provoke；どちらとも取れる → equivocal。",
+   "examples": [
+    "vocation",
+    "avocation",
+    "vocalist",
+    "convoke",
+    "convocation",
+    "evoke",
+    "evocative",
+    "invocation",
+    "revocation",
+    "provocation",
+    "provocative",
+    "equivocal"
+   ]
+  },
+  {
+   "root": "ambi- / amb-",
+   "origin": "Latin ambi-, ambire",
+   "zh": "周围；两边；绕行",
+   "ja": "周囲；両側；巡る",
+   "exp_zh": "来自拉丁语 ambi-（周围、两边）。环绕的 → ambient；意思往两边摇 → ambiguous；两种感情拉扯 → ambivalent；四处拉票求职位 → ambition。⚠️ ambulance 来自 ambulare（行走），不是同一词根。",
+   "exp_ja": "ラテン語 ambi-（周囲・両側）から。取り巻く → ambient；意味が両側に揺れる → ambiguous；二つの感情が引き合う → ambivalent；票を求めて歩き回る → ambition。⚠️ ambulance は ambulare（歩く）由来で別語根。",
+   "examples": [
+    "ambient",
+    "ambience",
+    "ambiguity",
+    "ambiguous",
+    "ambivalent",
+    "ambition",
+    "ambitious"
+   ]
+  },
+  {
+   "root": "-dict- / -dic-",
+   "origin": "Latin dicere, dictare",
+   "zh": "说；宣告",
+   "ja": "言う；宣言する",
+   "exp_zh": "来自拉丁语 dicere（说）和 dictare（口述）。事先说 → predict；说相反的话 → contradict；口述 → dictate；词语集 → dictionary；发号施令的人 → dictator。",
+   "exp_ja": "ラテン語 dicere（言う）と dictare（口述する）から。前もって言う → predict；反対のことを言う → contradict；口述する → dictate；言葉の集まり → dictionary；命令を下す人 → dictator。",
+   "examples": [
+    "prediction",
+    "predictive",
+    "unpredictable",
+    "dictation",
+    "contradiction",
+    "addict",
+    "dictionary",
+    "dictator"
+   ]
+  },
+  {
+   "root": "-fer-",
+   "origin": "Latin ferre",
+   "zh": "携带；带来",
+   "ja": "運ぶ；もたらす",
+   "exp_zh": "来自拉丁语 ferre（携带）。带到面前 → offer；往不同方向带 → differ；带回去查 → reference；带来荣誉 → confer；往后带 → defer。⚠️ fertile（肥沃）来自同一词根“结果实”，但 prefer 的 -fer 同源。",
+   "exp_ja": "ラテン語 ferre（運ぶ）から。相手の前に運ぶ → offer；別々に運ぶ → differ；元へ運ぶ → reference；栄誉を運ぶ → confer；後ろへ運ぶ → defer。",
+   "examples": [
+    "conferral",
+    "offer",
+    "differ",
+    "reference",
+    "deferral"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "voc",
+   "title_zh": "词根 -voc- / -vok-：呼叫；声音",
+   "title_ja": "語根 -voc- / -vok-：呼ぶ・声",
+   "words": [
+    {
+     "w": "vocation",
+     "pos": "n.",
+     "ipa": "/voʊˈkeɪʃən/",
+     "zh": "职业；天职",
+     "ja": "職業；天職",
+     "ex": "Teaching was less a job than a vocation for her.",
+     "ex_zh": "对她来说，教书与其说是工作，不如说是天职。",
+     "ex_ja": "彼女にとって教職は仕事というより天職だった。",
+     "parts": [
+      [
+       "voc",
+       "呼叫；声音",
+       "呼ぶ；声"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "vocational school",
+       "职业学校",
+       "専門学校"
+      ],
+      [
+       "find one's vocation",
+       "找到天职",
+       "天職を見つける"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 vocare“呼唤”，vocation 指“内心的召唤”。",
+      "ja": "ラテン語 vocare「呼ぶ」。vocation は「内なる呼び声」。"
+     }
+    },
+    {
+     "w": "avocation",
+     "pos": "n.",
+     "ipa": "/ˌævoʊˈkeɪʃən/",
+     "zh": "业余爱好；副业",
+     "ja": "趣味；副業",
+     "ex": "Photography began as an avocation and became her career.",
+     "ex_zh": "摄影起初只是业余爱好，后来成了她的职业。",
+     "ex_ja": "写真は趣味として始まり、彼女の職業になった。",
+     "parts": [
+      [
+       "a-",
+       "离开",
+       "離れて"
+      ],
+      [
+       "voc",
+       "呼叫；声音",
+       "呼ぶ；声"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "vocation (n.)",
+       "职业",
+       "職業"
+      ],
+      [
+       "hobby (n.)",
+       "爱好",
+       "趣味"
+      ]
+     ],
+     "note": {
+      "zh": "a-（离开）+ voc（呼唤）：被召唤到“主业之外”的事，即业余爱好。",
+      "ja": "a-（離れて）+ voc（呼ぶ）：本業から外れた呼び声、つまり趣味。"
+     }
+    },
+    {
+     "w": "vocalist",
+     "pos": "n.",
+     "ipa": "/ˈvoʊkəlɪst/",
+     "zh": "歌手；主唱",
+     "ja": "歌手；ボーカリスト",
+     "ex": "The band is looking for a new vocalist for its spring tour.",
+     "ex_zh": "乐队正在为春季巡演寻找新主唱。",
+     "ex_ja": "バンドは春のツアーに向けて新しいボーカリストを探している。",
+     "parts": [
+      [
+       "voc",
+       "呼叫；声音",
+       "呼ぶ；声"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ist",
+       "……的人",
+       "〜する人"
+      ]
+     ],
+     "forms": [
+      [
+       "vocal (adj.)",
+       "发声的；直言的",
+       "声の；率直な"
+      ],
+      [
+       "lead vocalist",
+       "主唱",
+       "リードボーカル"
+      ]
+     ],
+     "note": {
+      "zh": "voc（声音）+ -al + -ist：发声的人。",
+      "ja": "voc（声）+ -al + -ist：声を出す人。"
+     }
+    },
+    {
+     "w": "convoke",
+     "pos": "v.",
+     "ipa": "/kənˈvoʊk/",
+     "zh": "召集（会议）",
+     "ja": "（会議を）招集する",
+     "ex": "The chairperson will convoke an emergency meeting on Tuesday.",
+     "ex_zh": "主席将于周二召集一次紧急会议。",
+     "ex_ja": "議長は火曜日に緊急会議を招集する。",
+     "parts": [
+      [
+       "con-",
+       "一起",
+       "共に"
+      ],
+      [
+       "voke",
+       "呼叫",
+       "呼ぶ"
+      ]
+     ],
+     "forms": [
+      [
+       "convoke a meeting",
+       "召集会议",
+       "会議を招集する"
+      ],
+      [
+       "convene (v.)",
+       "召开",
+       "招集する"
+      ]
+     ],
+     "note": {
+      "zh": "con-（一起）+ voke（呼唤）：把人叫到一起。",
+      "ja": "con-（共に）+ voke（呼ぶ）：人を呼び集める。"
+     }
+    },
+    {
+     "w": "convocation",
+     "pos": "n.",
+     "ipa": "/ˌkɑnvoʊˈkeɪʃən/",
+     "zh": "召集；（大学的）典礼",
+     "ja": "招集；（大学の）式典",
+     "ex": "All new students must attend the convocation in the main hall.",
+     "ex_zh": "所有新生必须出席大礼堂举行的开学典礼。",
+     "ex_ja": "新入生は全員、大ホールでの式典に出席しなければならない。",
+     "parts": [
+      [
+       "con-",
+       "一起",
+       "共に"
+      ],
+      [
+       "voc",
+       "呼叫",
+       "呼ぶ"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "convocation ceremony",
+       "典礼",
+       "式典"
+      ],
+      [
+       "convoke (v.)",
+       "召集",
+       "招集する"
+      ]
+     ],
+     "note": {
+      "zh": "convoke 的名词：召集众人的集会。",
+      "ja": "convoke の名詞形：人を集める集会。"
+     }
+    },
+    {
+     "w": "evoke",
+     "pos": "v.",
+     "ipa": "/ɪˈvoʊk/",
+     "zh": "唤起；引起（回忆、情感）",
+     "ja": "呼び起こす",
+     "ex": "The old photographs evoked memories of her childhood.",
+     "ex_zh": "老照片唤起了她对童年的回忆。",
+     "ex_ja": "古い写真は彼女の子供時代の記憶を呼び起こした。",
+     "parts": [
+      [
+       "e-",
+       "向外",
+       "外へ"
+      ],
+      [
+       "voke",
+       "呼叫",
+       "呼ぶ"
+      ]
+     ],
+     "forms": [
+      [
+       "evoke a response",
+       "引起反应",
+       "反応を引き出す"
+      ],
+      [
+       "evoke memories",
+       "唤起回忆",
+       "記憶を呼び起こす"
+      ]
+     ],
+     "note": {
+      "zh": "e-（向外）+ voke（呼唤）：把东西“叫出来”。",
+      "ja": "e-（外へ）+ voke（呼ぶ）：呼び出す。"
+     }
+    },
+    {
+     "w": "evocative",
+     "pos": "adj.",
+     "ipa": "/ɪˈvɑkətɪv/",
+     "zh": "唤起联想的；引人回忆的",
+     "ja": "喚起的な；想像をかき立てる",
+     "ex": "The restaurant's evocative decor reminded guests of an old Tokyo street.",
+     "ex_zh": "餐厅富有怀旧联想的装饰让客人想起东京的老街。",
+     "ex_ja": "レストランの情緒ある内装は、客に昔の東京の通りを思い出させた。",
+     "parts": [
+      [
+       "e-",
+       "向外",
+       "外へ"
+      ],
+      [
+       "voc",
+       "呼叫",
+       "呼ぶ"
+      ],
+      [
+       "-ative",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "evocative of",
+       "让人想起",
+       "〜を思い起こさせる"
+      ],
+      [
+       "evoke (v.)",
+       "唤起",
+       "呼び起こす"
+      ]
+     ],
+     "note": {
+      "zh": "evoke 的形容词：有唤起力的。",
+      "ja": "evoke の形容詞：喚起力のある。"
+     }
+    },
+    {
+     "w": "invocation",
+     "pos": "n.",
+     "ipa": "/ˌɪnvoʊˈkeɪʃən/",
+     "zh": "祈祷；（法律、权利的）援引",
+     "ja": "祈り；（権利・法規の）発動",
+     "ex": "The invocation of the confidentiality clause ended the discussion.",
+     "ex_zh": "援引保密条款使讨论就此结束。",
+     "ex_ja": "秘密保持条項が持ち出され、議論は終わった。",
+     "parts": [
+      [
+       "in-",
+       "向内；向着",
+       "〜に向かって"
+      ],
+      [
+       "voc",
+       "呼叫",
+       "呼ぶ"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "invoke a clause",
+       "援引条款",
+       "条項を発動する"
+      ],
+      [
+       "invoke (v.)",
+       "援引；祈求",
+       "発動する"
+      ]
+     ],
+     "note": {
+      "zh": "in-（向着）+ voc（呼唤）：向……呼求，引申为“援引”。",
+      "ja": "in-（〜に向かって）+ voc（呼ぶ）：呼びかける、そこから「発動・援用」。"
+     }
+    },
+    {
+     "w": "revocation",
+     "pos": "n.",
+     "ipa": "/ˌrɛvoʊˈkeɪʃən/",
+     "zh": "撤销；废除",
+     "ja": "取り消し；撤回",
+     "ex": "The revocation of the license forced the shop to close.",
+     "ex_zh": "执照被吊销，这家店被迫关门。",
+     "ex_ja": "免許の取り消しにより、その店は閉店を余儀なくされた。",
+     "parts": [
+      [
+       "re-",
+       "往回",
+       "元へ"
+      ],
+      [
+       "voc",
+       "呼叫",
+       "呼ぶ"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "revoke (v.)",
+       "撤销",
+       "取り消す"
+      ],
+      [
+       "revocation of a permit",
+       "许可证撤销",
+       "許可の取り消し"
+      ]
+     ],
+     "note": {
+      "zh": "re-（往回）+ voc（呼唤）：把已发出的东西叫回来，即撤销。",
+      "ja": "re-（元へ）+ voc（呼ぶ）：出したものを呼び戻す、つまり取り消し。"
+     }
+    },
+    {
+     "w": "provocation",
+     "pos": "n.",
+     "ipa": "/ˌprɑvəˈkeɪʃən/",
+     "zh": "挑衅；激怒",
+     "ja": "挑発；刺激",
+     "ex": "The company took no action without clear provocation.",
+     "ex_zh": "没有明确的挑衅，公司不会采取行动。",
+     "ex_ja": "会社は明確な挑発がない限り何も行動を取らなかった。",
+     "parts": [
+      [
+       "pro-",
+       "向前",
+       "前へ"
+      ],
+      [
+       "voc",
+       "呼叫",
+       "呼ぶ"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "without provocation",
+       "无故地",
+       "理由もなく"
+      ],
+      [
+       "provoke (v.)",
+       "激怒；引起",
+       "挑発する"
+      ]
+     ],
+     "note": {
+      "zh": "pro-（向前）+ voc（呼唤）：把人“叫出来”，即挑动、激怒。",
+      "ja": "pro-（前へ）+ voc（呼ぶ）：呼び出す、つまり挑発する。"
+     }
+    },
+    {
+     "w": "provocative",
+     "pos": "adj.",
+     "ipa": "/prəˈvɑkətɪv/",
+     "zh": "挑衅的；发人深省的",
+     "ja": "挑発的な；刺激的な",
+     "ex": "The provocative article sparked a lively debate among members.",
+     "ex_zh": "这篇发人深省的文章在会员中引发了热烈辩论。",
+     "ex_ja": "その刺激的な記事は会員の間で活発な議論を呼んだ。",
+     "parts": [
+      [
+       "pro-",
+       "向前",
+       "前へ"
+      ],
+      [
+       "voc",
+       "呼叫",
+       "呼ぶ"
+      ],
+      [
+       "-ative",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "provocative remark",
+       "挑衅的言论",
+       "挑発的な発言"
+      ],
+      [
+       "provocative idea",
+       "发人深省的想法",
+       "刺激的な考え"
+      ]
+     ],
+     "note": {
+      "zh": "provoke 的形容词：激起反应的。",
+      "ja": "provoke の形容詞：反応を引き起こす。"
+     }
+    },
+    {
+     "w": "equivocal",
+     "pos": "adj.",
+     "ipa": "/ɪˈkwɪvəkəl/",
+     "zh": "模棱两可的；含糊的",
+     "ja": "あいまいな；どちらとも取れる",
+     "ex": "The manager gave an equivocal answer about next year's budget.",
+     "ex_zh": "经理对明年的预算给出了含糊的回答。",
+     "ex_ja": "部長は来年の予算についてあいまいな答えをした。",
+     "parts": [
+      [
+       "equi-",
+       "相等",
+       "等しい"
+      ],
+      [
+       "voc",
+       "呼叫；说",
+       "呼ぶ；言う"
+      ]
+     ],
+     "forms": [
+      [
+       "unequivocal (adj.)",
+       "明确的",
+       "明白な"
+      ],
+      [
+       "equivocal results",
+       "不明确的结果",
+       "はっきりしない結果"
+      ]
+     ],
+     "note": {
+      "zh": "equi-（相等）+ voc（说）：两种说法同等成立，所以含糊。反义词 unequivocal“明确的”。",
+      "ja": "equi-（等しい）+ voc（言う）：二通りの意味が同等で、あいまい。反対語 unequivocal「明確な」。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ambi",
+   "title_zh": "词根 ambi- / amb-：周围；两边",
+   "title_ja": "語根 ambi- / amb-：周囲・両側",
+   "words": [
+    {
+     "w": "ambient",
+     "pos": "adj.",
+     "ipa": "/ˈæmbiənt/",
+     "zh": "周围的；环境的",
+     "ja": "周囲の；環境の",
+     "ex": "Ambient noise in the open office makes phone calls difficult.",
+     "ex_zh": "开放式办公室里的环境噪音让打电话很困难。",
+     "ex_ja": "オープンオフィスの周囲の騒音で、電話がしにくい。",
+     "parts": [
+      [
+       "ambi-",
+       "周围",
+       "周囲"
+      ],
+      [
+       "-ent",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "ambient temperature",
+       "环境温度",
+       "周囲温度"
+      ],
+      [
+       "ambient music",
+       "背景音乐",
+       "環境音楽"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 ambire“绕着走”，ambient 指“围绕在周围的”。",
+      "ja": "ラテン語 ambire「まわりを行く」。ambient は「周りを取り巻く」。"
+     }
+    },
+    {
+     "w": "ambience",
+     "pos": "n.",
+     "ipa": "/ˈæmbiəns/",
+     "zh": "氛围；格调",
+     "ja": "雰囲気",
+     "ex": "The cafe is popular for its relaxed ambience.",
+     "ex_zh": "这家咖啡馆以轻松的氛围而受欢迎。",
+     "ex_ja": "そのカフェはくつろいだ雰囲気で人気がある。",
+     "parts": [
+      [
+       "ambi-",
+       "周围",
+       "周囲"
+      ],
+      [
+       "-ence",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "pleasant ambience",
+       "宜人的氛围",
+       "心地よい雰囲気"
+      ],
+      [
+       "ambience (n.)",
+       "氛围",
+       "雰囲気"
+      ]
+     ],
+     "note": {
+      "zh": "ambient 的名词：周围环绕着的感觉。",
+      "ja": "ambient の名詞：周りに漂う感じ。"
+     }
+    },
+    {
+     "w": "ambiguity",
+     "pos": "n.",
+     "ipa": "/ˌæmbɪˈgjuəti/",
+     "zh": "含糊；歧义",
+     "ja": "あいまいさ；曖昧",
+     "ex": "The ambiguity in the contract led to a dispute.",
+     "ex_zh": "合同中的歧义引发了纠纷。",
+     "ex_ja": "契約書のあいまいさが紛争につながった。",
+     "parts": [
+      [
+       "ambi-",
+       "两边；周围",
+       "両方"
+      ],
+      [
+       "ag",
+       "驱使；行动",
+       "駆る"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "remove ambiguity",
+       "消除歧义",
+       "あいまいさをなくす"
+      ],
+      [
+       "ambiguous (adj.)",
+       "含糊的",
+       "あいまいな"
+      ]
+     ],
+     "note": {
+      "zh": "ambi-（两边）+ ag（驱使）：向两边走，意思摇摆不定。",
+      "ja": "ambi-（両方）+ ag（駆る）：両方に動く、つまり意味が定まらない。"
+     }
+    },
+    {
+     "w": "ambiguous",
+     "pos": "adj.",
+     "ipa": "/æmˈbɪgjuəs/",
+     "zh": "含糊的；有歧义的",
+     "ja": "あいまいな；多義的な",
+     "ex": "The instructions were ambiguous, so several staff made mistakes.",
+     "ex_zh": "说明含糊不清，所以好几名员工出了错。",
+     "ex_ja": "指示があいまいだったため、何人もの社員が間違えた。",
+     "parts": [
+      [
+       "ambi-",
+       "两边",
+       "両方"
+      ],
+      [
+       "ig",
+       "驱使；行动",
+       "駆る"
+      ],
+      [
+       "-ous",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "ambiguous wording",
+       "措辞含糊",
+       "あいまいな表現"
+      ],
+      [
+       "unambiguous (adj.)",
+       "明确的",
+       "明確な"
+      ]
+     ],
+     "note": {
+      "zh": "同 ambiguity：意思往两边摇摆。",
+      "ja": "ambiguity と同源：意味が両側に揺れる。"
+     }
+    },
+    {
+     "w": "ambivalent",
+     "pos": "adj.",
+     "ipa": "/æmˈbɪvələnt/",
+     "zh": "矛盾的；犹豫不决的",
+     "ja": "相反する感情を抱く；迷っている",
+     "ex": "Many employees feel ambivalent about the move to a new office.",
+     "ex_zh": "许多员工对搬到新办公室心情矛盾。",
+     "ex_ja": "多くの社員が新オフィスへの移転に複雑な気持ちを抱いている。",
+     "parts": [
+      [
+       "ambi-",
+       "两边",
+       "両方"
+      ],
+      [
+       "val",
+       "强；价值",
+       "強さ；価値"
+      ],
+      [
+       "-ent",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "feel ambivalent about",
+       "对……心情矛盾",
+       "〜に複雑な思いがある"
+      ],
+      [
+       "ambivalence (n.)",
+       "矛盾心理",
+       "両面感情"
+      ]
+     ],
+     "note": {
+      "zh": "ambi-（两边）+ val（力量）：两股力量同时拉扯。",
+      "ja": "ambi-（両方）+ val（力）：二つの力が同時に引っ張る。"
+     }
+    },
+    {
+     "w": "ambition",
+     "pos": "n.",
+     "ipa": "/æmˈbɪʃən/",
+     "zh": "抱负；野心",
+     "ja": "野心；大志",
+     "ex": "Her ambition is to become the regional sales director.",
+     "ex_zh": "她的抱负是成为地区销售总监。",
+     "ex_ja": "彼女の野望は地域営業部長になることだ。",
+     "parts": [
+      [
+       "ambi-",
+       "周围；到处",
+       "周囲"
+      ],
+      [
+       "it",
+       "走",
+       "行く"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "career ambition",
+       "职业抱负",
+       "キャリアの野心"
+      ],
+      [
+       "ambitious (adj.)",
+       "有野心的",
+       "野心的な"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 ambitio：古罗马候选人四处走动拉票，引申为“求取职位的野心”。",
+      "ja": "ラテン語 ambitio：古代ローマの候補者が票を求めて歩き回ったことから。"
+     }
+    },
+    {
+     "w": "ambitious",
+     "pos": "adj.",
+     "ipa": "/æmˈbɪʃəs/",
+     "zh": "有雄心的；艰巨的",
+     "ja": "野心的な；意欲的な",
+     "ex": "The team set an ambitious target for the fourth quarter.",
+     "ex_zh": "团队为第四季度设定了一个雄心勃勃的目标。",
+     "ex_ja": "チームは第4四半期に向けて意欲的な目標を設定した。",
+     "parts": [
+      [
+       "ambi-",
+       "周围；到处",
+       "周囲"
+      ],
+      [
+       "it",
+       "走",
+       "行く"
+      ],
+      [
+       "-ious",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "ambitious plan",
+       "宏大的计划",
+       "野心的な計画"
+      ],
+      [
+       "ambitious goal",
+       "雄心勃勃的目标",
+       "意欲的な目標"
+      ]
+     ],
+     "note": {
+      "zh": "ambition 的形容词。",
+      "ja": "ambition の形容詞。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dict",
+   "title_zh": "词根 -dict- / -dic-：说",
+   "title_ja": "語根 -dict- / -dic-：言う",
+   "words": [
+    {
+     "w": "prediction",
+     "pos": "n.",
+     "ipa": "/prɪˈdɪkʃən/",
+     "zh": "预测；预言",
+     "ja": "予測；予言",
+     "ex": "The analyst's prediction proved accurate for the third year in a row.",
+     "ex_zh": "这位分析师的预测连续第三年被证明是准确的。",
+     "ex_ja": "そのアナリストの予測は3年連続で正確だった。",
+     "parts": [
+      [
+       "pre-",
+       "事先",
+       "前もって"
+      ],
+      [
+       "dict",
+       "说",
+       "言う"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "make a prediction",
+       "做预测",
+       "予測する"
+      ],
+      [
+       "sales prediction",
+       "销售预测",
+       "売上予測"
+      ]
+     ],
+     "note": {
+      "zh": "pre-（事先）+ dict（说）：事先说出，即预测。",
+      "ja": "pre-（前もって）+ dict（言う）：前もって言う、つまり予測。"
+     }
+    },
+    {
+     "w": "predictive",
+     "pos": "adj.",
+     "ipa": "/prɪˈdɪktɪv/",
+     "zh": "预测的；有预见性的",
+     "ja": "予測の；予知的な",
+     "ex": "The firm uses predictive software to plan its inventory.",
+     "ex_zh": "这家公司用预测软件来规划库存。",
+     "ex_ja": "その会社は在庫計画に予測ソフトを使っている。",
+     "parts": [
+      [
+       "pre-",
+       "事先",
+       "前もって"
+      ],
+      [
+       "dict",
+       "说",
+       "言う"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "predictive model",
+       "预测模型",
+       "予測モデル"
+      ],
+      [
+       "predictive analytics",
+       "预测分析",
+       "予測分析"
+      ]
+     ],
+     "note": {
+      "zh": "predict 的形容词：能预测的。",
+      "ja": "predict の形容詞：予測できる。"
+     }
+    },
+    {
+     "w": "unpredictable",
+     "pos": "adj.",
+     "ipa": "/ˌʌnprɪˈdɪktəbəl/",
+     "zh": "难以预料的",
+     "ja": "予測できない",
+     "ex": "Weather in the mountains is unpredictable, so pack a jacket.",
+     "ex_zh": "山里的天气难以预料，请带件外套。",
+     "ex_ja": "山の天気は予測できないので、上着を持って行ってください。",
+     "parts": [
+      [
+       "un-",
+       "不",
+       "否定"
+      ],
+      [
+       "pre-",
+       "事先",
+       "前もって"
+      ],
+      [
+       "dict",
+       "说",
+       "言う"
+      ],
+      [
+       "-able",
+       "能够……的",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "unpredictable demand",
+       "难以预料的需求",
+       "予測不能な需要"
+      ],
+      [
+       "predictable (adj.)",
+       "可预测的",
+       "予測できる"
+      ]
+     ],
+     "note": {
+      "zh": "un-（不）+ predict + -able：无法预先说准的。",
+      "ja": "un-（否定）+ predict + -able：前もって言い当てられない。"
+     }
+    },
+    {
+     "w": "dictation",
+     "pos": "n.",
+     "ipa": "/dɪkˈteɪʃən/",
+     "zh": "听写；口述",
+     "ja": "書き取り；口述",
+     "ex": "The assistant took dictation while the director reviewed the report.",
+     "ex_zh": "主管审阅报告时，助理做口述记录。",
+     "ex_ja": "部長が報告書を確認する間、助手は口述を書き取った。",
+     "parts": [
+      [
+       "dict",
+       "说",
+       "言う"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "take dictation",
+       "记录口述",
+       "口述を書き取る"
+      ],
+      [
+       "dictate (v.)",
+       "口述；命令",
+       "口述する；指図する"
+      ]
+     ],
+     "note": {
+      "zh": "dict（说）+ -ation：说出来让别人记录。",
+      "ja": "dict（言う）+ -ation：言って書き取らせること。"
+     }
+    },
+    {
+     "w": "contradiction",
+     "pos": "n.",
+     "ipa": "/ˌkɑntrəˈdɪkʃən/",
+     "zh": "矛盾；反驳",
+     "ja": "矛盾；反論",
+     "ex": "There is a contradiction between the two financial reports.",
+     "ex_zh": "这两份财务报告之间存在矛盾。",
+     "ex_ja": "二つの財務報告書の間には矛盾がある。",
+     "parts": [
+      [
+       "contra-",
+       "相反",
+       "反対に"
+      ],
+      [
+       "dict",
+       "说",
+       "言う"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "in contradiction to",
+       "与……相矛盾",
+       "〜と矛盾して"
+      ],
+      [
+       "contradict (v.)",
+       "与……矛盾",
+       "矛盾する"
+      ]
+     ],
+     "note": {
+      "zh": "contra-（相反）+ dict（说）：说出相反的话，即矛盾。",
+      "ja": "contra-（反対に）+ dict（言う）：反対のことを言う、つまり矛盾。"
+     }
+    },
+    {
+     "w": "addict",
+     "pos": "n.",
+     "ipa": "/ˈædɪkt/",
+     "zh": "上瘾的人；狂热者",
+     "ja": "中毒者；熱狂的なファン",
+     "ex": "My manager is a coffee addict and drinks six cups a day.",
+     "ex_zh": "我的经理是咖啡迷，一天喝六杯。",
+     "ex_ja": "私の上司はコーヒー中毒で、1日6杯飲む。",
+     "parts": [
+      [
+       "ad-",
+       "向",
+       "〜へ"
+      ],
+      [
+       "dict",
+       "说；宣告",
+       "言う；宣言"
+      ]
+     ],
+     "forms": [
+      [
+       "addicted to",
+       "对……上瘾",
+       "〜に中毒の"
+      ],
+      [
+       "addiction (n.)",
+       "上瘾",
+       "中毒"
+      ]
+     ],
+     "note": {
+      "zh": "ad-（向）+ dict（宣告）：古罗马指“被判给（债主）的人”，后来变成“沉溺于某事的人”。",
+      "ja": "ad-（〜へ）+ dict（宣言）：ローマ法で「債主に引き渡された人」、そこから「のめり込む人」。"
+     }
+    },
+    {
+     "w": "dictionary",
+     "pos": "n.",
+     "ipa": "/ˈdɪkʃəˌnɛri/",
+     "zh": "词典",
+     "ja": "辞書",
+     "ex": "Please look up unfamiliar terms in a business dictionary.",
+     "ex_zh": "请在商务词典里查找不熟悉的术语。",
+     "ex_ja": "聞き慣れない用語はビジネス辞書で調べてください。",
+     "parts": [
+      [
+       "dict",
+       "说",
+       "言う"
+      ],
+      [
+       "-ionary",
+       "名词后缀（与……有关的书）",
+       "〜に関する本"
+      ]
+     ],
+     "forms": [
+      [
+       "electronic dictionary",
+       "电子词典",
+       "電子辞書"
+      ],
+      [
+       "look up in a dictionary",
+       "查词典",
+       "辞書で引く"
+      ]
+     ],
+     "note": {
+      "zh": "中世纪拉丁语 dictionarium，原意“词语（dictio）的集子”。",
+      "ja": "中世ラテン語 dictionarium、「言葉（dictio）の集まり」。"
+     }
+    },
+    {
+     "w": "dictator",
+     "pos": "n.",
+     "ipa": "/ˈdɪkˌteɪtɝ/",
+     "zh": "独裁者；口述者",
+     "ja": "独裁者；口述する人",
+     "ex": "The software company's founder was no dictator and welcomed feedback.",
+     "ex_zh": "这家软件公司的创始人并不专断，欢迎各种反馈。",
+     "ex_ja": "そのソフトウェア会社の創業者は独裁者ではなく、意見を歓迎した。",
+     "parts": [
+      [
+       "dict",
+       "说",
+       "言う"
+      ],
+      [
+       "-ator",
+       "……的人",
+       "〜する人"
+      ]
+     ],
+     "forms": [
+      [
+       "dictate (v.)",
+       "命令；口述",
+       "命じる；口述する"
+      ],
+      [
+       "dictatorship (n.)",
+       "独裁",
+       "独裁"
+      ]
+     ],
+     "note": {
+      "zh": "dict（说）+ -ator：发号施令的人。",
+      "ja": "dict（言う）+ -ator：命令を言い渡す人。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fer",
+   "title_zh": "词根 -fer-：携带",
+   "title_ja": "語根 -fer-：運ぶ",
+   "words": [
+    {
+     "w": "conferral",
+     "pos": "n.",
+     "ipa": "/kənˈfɝəl/",
+     "zh": "授予；商议",
+     "ja": "授与；協議",
+     "ex": "The conferral of the award took place at the annual dinner.",
+     "ex_zh": "颁奖仪式在年度晚宴上举行。",
+     "ex_ja": "賞の授与は年次ディナーで行われた。",
+     "parts": [
+      [
+       "con-",
+       "一起",
+       "共に"
+      ],
+      [
+       "fer",
+       "携带",
+       "運ぶ"
+      ],
+      [
+       "-al",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "conferral of a degree",
+       "授予学位",
+       "学位の授与"
+      ],
+      [
+       "confer (v.)",
+       "授予；商议",
+       "授与する；協議する"
+      ]
+     ],
+     "note": {
+      "zh": "confer 的名词：把荣誉“带给”某人，即授予。",
+      "ja": "confer の名詞：栄誉を「運んで与える」こと。"
+     }
+    },
+    {
+     "w": "offer",
+     "pos": "v./n.",
+     "ipa": "/ˈɔfɝ/",
+     "zh": "提供；报价",
+     "ja": "提供する；申し出",
+     "ex": "The airline will offer a discount to members of the program.",
+     "ex_zh": "航空公司将向该计划的会员提供折扣。",
+     "ex_ja": "航空会社はプログラムの会員に割引を提供する。",
+     "parts": [
+      [
+       "of-",
+       "向",
+       "〜へ"
+      ],
+      [
+       "fer",
+       "携带",
+       "運ぶ"
+      ]
+     ],
+     "forms": [
+      [
+       "job offer",
+       "录用通知",
+       "求人の申し出"
+      ],
+      [
+       "special offer",
+       "特价优惠",
+       "特別提供"
+      ]
+     ],
+     "note": {
+      "zh": "of-（ob-，向）+ fer（携带）：把东西带到对方面前。",
+      "ja": "of-（ob-、〜へ）+ fer（運ぶ）：相手の前に持っていく。"
+     }
+    },
+    {
+     "w": "differ",
+     "pos": "v.",
+     "ipa": "/ˈdɪfɝ/",
+     "zh": "不同；意见相左",
+     "ja": "異なる；意見が合わない",
+     "ex": "Opinions differ on how to cut the department's costs.",
+     "ex_zh": "对于如何削减部门成本，大家意见不一。",
+     "ex_ja": "部署の費用をどう削るかについて意見が分かれている。",
+     "parts": [
+      [
+       "dif-",
+       "分开",
+       "離れて"
+      ],
+      [
+       "fer",
+       "携带",
+       "運ぶ"
+      ]
+     ],
+     "forms": [
+      [
+       "differ from",
+       "与……不同",
+       "〜と異なる"
+      ],
+      [
+       "differ on",
+       "在……上意见不同",
+       "〜について意見が違う"
+      ]
+     ],
+     "note": {
+      "zh": "dif-（dis-，分开）+ fer（携带）：往不同方向带走。",
+      "ja": "dif-（dis-、離れて）+ fer（運ぶ）：別々の方向に運ぶ。"
+     }
+    },
+    {
+     "w": "reference",
+     "pos": "n.",
+     "ipa": "/ˈrɛfrəns/",
+     "zh": "参考；推荐人；提及",
+     "ja": "参照；推薦者；言及",
+     "ex": "Please include two professional references with your application.",
+     "ex_zh": "申请时请附上两位职业推荐人。",
+     "ex_ja": "応募書類には職務上の推薦者2名を記載してください。",
+     "parts": [
+      [
+       "re-",
+       "回",
+       "元へ"
+      ],
+      [
+       "fer",
+       "携带",
+       "運ぶ"
+      ],
+      [
+       "-ence",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "with reference to",
+       "关于",
+       "〜に関して"
+      ],
+      [
+       "letter of reference",
+       "推荐信",
+       "推薦状"
+      ]
+     ],
+     "note": {
+      "zh": "re-（回）+ fer（携带）：把人引回去查阅的对象。",
+      "ja": "re-（元へ）+ fer（運ぶ）：読者を元の資料へ連れ戻すもの。"
+     }
+    },
+    {
+     "w": "deferral",
+     "pos": "n.",
+     "ipa": "/dɪˈfɝəl/",
+     "zh": "延期；推迟",
+     "ja": "延期；先送り",
+     "ex": "The bank approved the deferral of the loan payment.",
+     "ex_zh": "银行批准了贷款还款的延期。",
+     "ex_ja": "銀行はローンの返済延期を承認した。",
+     "parts": [
+      [
+       "de-",
+       "向下；离开",
+       "下へ"
+      ],
+      [
+       "fer",
+       "携带",
+       "運ぶ"
+      ],
+      [
+       "-al",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "deferral of payment",
+       "延期付款",
+       "支払いの延期"
+      ],
+      [
+       "defer (v.)",
+       "推迟",
+       "延期する"
+      ]
+     ],
+     "note": {
+      "zh": "defer（推迟）的名词。注意 defer 有两个来源：“推迟”来自 differre，“听从”来自 deferre。",
+      "ja": "defer（延期）の名詞形。defer には「延期」と「従う」の二つの由来がある。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "attitude",
+   "title_zh": "主题：职场能力与性格特质",
+   "title_ja": "テーマ：職場での能力と人柄",
+   "words": [
+    {
+     "w": "adept",
+     "pos": "adj.",
+     "ipa": "/əˈdɛpt/",
+     "zh": "熟练的；擅长的",
+     "ja": "熟達した；腕のよい",
+     "ex": "She is adept at negotiating with overseas suppliers.",
+     "ex_zh": "她擅长与海外供应商谈判。",
+     "ex_ja": "彼女は海外のサプライヤーとの交渉が得意だ。",
+     "parts": [],
+     "forms": [
+      [
+       "adept at",
+       "擅长……",
+       "〜に熟達している"
+      ],
+      [
+       "adept (n.)",
+       "能手",
+       "名人"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "agile",
+     "pos": "adj.",
+     "ipa": "/ˈædʒəl/",
+     "zh": "敏捷的；灵活的",
+     "ja": "機敏な；柔軟な",
+     "ex": "An agile team can respond quickly to changing customer needs.",
+     "ex_zh": "灵活的团队能够迅速应对客户需求的变化。",
+     "ex_ja": "機敏なチームは顧客ニーズの変化に素早く対応できる。",
+     "parts": [],
+     "forms": [
+      [
+       "agile team",
+       "灵活的团队",
+       "機敏なチーム"
+      ],
+      [
+       "agility (n.)",
+       "敏捷",
+       "機敏さ"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "astute",
+     "pos": "adj.",
+     "ipa": "/əˈstut/",
+     "zh": "精明的；有洞察力的",
+     "ja": "抜け目のない；洞察力のある",
+     "ex": "The astute investor sold her shares before the market fell.",
+     "ex_zh": "这位精明的投资者在市场下跌前卖出了股票。",
+     "ex_ja": "抜け目のない投資家は、市場が下がる前に株を売った。",
+     "parts": [],
+     "forms": [
+      [
+       "astute observer",
+       "敏锐的观察者",
+       "鋭い観察者"
+      ],
+      [
+       "astute decision",
+       "精明的决定",
+       "賢明な判断"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "articulate",
+     "pos": "adj./v.",
+     "ipa": "/ɑrˈtɪkjəlɪt/",
+     "zh": "口齿清晰的；清楚地表达",
+     "ja": "明瞭に話す；はっきり述べる",
+     "ex": "He is an articulate speaker who explains complex ideas simply.",
+     "ex_zh": "他表达清晰，能把复杂的想法讲得简单。",
+     "ex_ja": "彼は複雑な考えを簡単に説明できる明瞭な話し手だ。",
+     "parts": [],
+     "forms": [
+      [
+       "articulate a vision",
+       "阐明愿景",
+       "ビジョンを明確に述べる"
+      ],
+      [
+       "well-articulated",
+       "表达清晰的",
+       "明確に表現された"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "amenable",
+     "pos": "adj.",
+     "ipa": "/əˈminəbəl/",
+     "zh": "愿意接受的；顺从的",
+     "ja": "従順な；受け入れやすい",
+     "ex": "The client was amenable to a revised delivery schedule.",
+     "ex_zh": "客户愿意接受修改后的交货时间表。",
+     "ex_ja": "顧客は修正された納期を受け入れる姿勢だった。",
+     "parts": [],
+     "forms": [
+      [
+       "amenable to",
+       "乐于接受……",
+       "〜に従順な"
+      ],
+      [
+       "amenable to change",
+       "愿意改变",
+       "変化を受け入れる"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "affable",
+     "pos": "adj.",
+     "ipa": "/ˈæfəbəl/",
+     "zh": "和蔼可亲的",
+     "ja": "気さくな；愛想のよい",
+     "ex": "The affable receptionist greets every visitor by name.",
+     "ex_zh": "这位和蔼的前台会叫出每位访客的名字来问候。",
+     "ex_ja": "愛想のよい受付係は、訪問者一人ひとりを名前で迎える。",
+     "parts": [],
+     "forms": [
+      [
+       "affable manner",
+       "和蔼的态度",
+       "気さくな態度"
+      ],
+      [
+       "affably (adv.)",
+       "和蔼地",
+       "愛想よく"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "amiable",
+     "pos": "adj.",
+     "ipa": "/ˈeɪmiəbəl/",
+     "zh": "友善的；亲切的",
+     "ja": "感じのよい；友好的",
+     "ex": "The two companies held an amiable discussion about a joint project.",
+     "ex_zh": "两家公司就一个合作项目进行了友好的讨论。",
+     "ex_ja": "両社は共同プロジェクトについて友好的な話し合いを行った。",
+     "parts": [],
+     "forms": [
+      [
+       "amiable atmosphere",
+       "友好的气氛",
+       "和やかな雰囲気"
+      ],
+      [
+       "amiably (adv.)",
+       "友好地",
+       "和やかに"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "audacious",
+     "pos": "adj.",
+     "ipa": "/ɔˈdeɪʃəs/",
+     "zh": "大胆的；胆大妄为的",
+     "ja": "大胆な；図太い",
+     "ex": "The start-up announced an audacious plan to enter five new markets.",
+     "ex_zh": "这家初创公司宣布了进入五个新市场的大胆计划。",
+     "ex_ja": "そのスタートアップは5つの新市場に参入する大胆な計画を発表した。",
+     "parts": [],
+     "forms": [
+      [
+       "audacious plan",
+       "大胆的计划",
+       "大胆な計画"
+      ],
+      [
+       "audacity (n.)",
+       "胆量；厚脸皮",
+       "大胆さ；厚かましさ"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "prudent",
+     "pos": "adj.",
+     "ipa": "/ˈprudənt/",
+     "zh": "谨慎的；明智的",
+     "ja": "慎重な；賢明な",
+     "ex": "It is prudent to back up your files before updating the system.",
+     "ex_zh": "更新系统前备份文件是明智之举。",
+     "ex_ja": "システムを更新する前にファイルをバックアップするのが賢明だ。",
+     "parts": [],
+     "forms": [
+      [
+       "prudent decision",
+       "慎重的决定",
+       "慎重な判断"
+      ],
+      [
+       "prudence (n.)",
+       "谨慎",
+       "慎重さ"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "resolute",
+     "pos": "adj.",
+     "ipa": "/ˈrɛzəˌlut/",
+     "zh": "坚决的；果断的",
+     "ja": "断固とした",
+     "ex": "The CEO remained resolute despite pressure from shareholders.",
+     "ex_zh": "尽管有股东施压，首席执行官依然坚定。",
+     "ex_ja": "株主からの圧力にもかかわらず、CEOは断固とした姿勢を保った。",
+     "parts": [],
+     "forms": [
+      [
+       "resolute leader",
+       "果断的领导",
+       "断固たるリーダー"
+      ],
+      [
+       "resolutely (adv.)",
+       "坚决地",
+       "断固として"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "vigilant",
+     "pos": "adj.",
+     "ipa": "/ˈvɪdʒələnt/",
+     "zh": "警惕的；警觉的",
+     "ja": "用心深い；警戒している",
+     "ex": "Staff should stay vigilant against suspicious e-mails.",
+     "ex_zh": "员工应对可疑邮件保持警惕。",
+     "ex_ja": "社員は不審なメールに対して警戒を怠らないようにしてください。",
+     "parts": [],
+     "forms": [
+      [
+       "remain vigilant",
+       "保持警惕",
+       "警戒を怠らない"
+      ],
+      [
+       "vigilance (n.)",
+       "警惕",
+       "警戒"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "earnest",
+     "pos": "adj.",
+     "ipa": "/ˈɝnɪst/",
+     "zh": "认真的；诚挚的",
+     "ja": "真剣な；誠実な",
+     "ex": "The interns made an earnest effort to learn the new system.",
+     "ex_zh": "实习生们认真努力地学习新系统。",
+     "ex_ja": "インターンたちは新しいシステムを学ぼうと真剣に努力した。",
+     "parts": [],
+     "forms": [
+      [
+       "in earnest",
+       "认真地；正式地",
+       "本気で"
+      ],
+      [
+       "earnest effort",
+       "认真的努力",
+       "真剣な努力"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "complacent",
+     "pos": "adj.",
+     "ipa": "/kəmˈpleɪsənt/",
+     "zh": "自满的；得意的",
+     "ja": "自己満足した",
+     "ex": "The firm became complacent after years of steady profits.",
+     "ex_zh": "多年稳定盈利后，这家公司变得自满了。",
+     "ex_ja": "その会社は長年の安定した利益の後で、慢心するようになった。",
+     "parts": [],
+     "forms": [
+      [
+       "complacent about",
+       "对……自满",
+       "〜に安住して"
+      ],
+      [
+       "complacency (n.)",
+       "自满",
+       "慢心"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。⚠️ 与 complaisant（顺从的）、complacent（自满）易混。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。⚠️ complaisant（従順な）と混同しやすい。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "risk",
+   "title_zh": "主题：风险、计划与可行性",
+   "title_ja": "テーマ：リスク・計画・実現可能性",
+   "words": [
+    {
+     "w": "circumvent",
+     "pos": "v.",
+     "ipa": "/ˌsɝkəmˈvɛnt/",
+     "zh": "规避；绕过",
+     "ja": "回避する；かいくぐる",
+     "ex": "Some firms try to circumvent the new safety regulations.",
+     "ex_zh": "有些公司试图规避新的安全法规。",
+     "ex_ja": "新しい安全規則をかいくぐろうとする会社もある。",
+     "parts": [
+      [
+       "circum-",
+       "周围",
+       "周囲"
+      ],
+      [
+       "vent",
+       "来",
+       "来る"
+      ]
+     ],
+     "forms": [
+      [
+       "circumvent a rule",
+       "规避规定",
+       "規則を回避する"
+      ],
+      [
+       "circumvention (n.)",
+       "规避",
+       "回避"
+      ]
+     ],
+     "note": {
+      "zh": "circum-（周围）+ vent（来）：绕着走，即绕过规定。",
+      "ja": "circum-（周囲）+ vent（来る）：回り込む、つまり規則を回避する。"
+     }
+    },
+    {
+     "w": "feasible",
+     "pos": "adj.",
+     "ipa": "/ˈfizəbəl/",
+     "zh": "可行的",
+     "ja": "実行可能な",
+     "ex": "The consultant said the plan was feasible within the budget.",
+     "ex_zh": "顾问说该计划在预算范围内是可行的。",
+     "ex_ja": "コンサルタントは、その計画は予算内で実現可能だと述べた。",
+     "parts": [],
+     "forms": [
+      [
+       "feasible plan",
+       "可行的计划",
+       "実現可能な計画"
+      ],
+      [
+       "feasibility study",
+       "可行性研究",
+       "実現可能性調査"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "foresee",
+     "pos": "v.",
+     "ipa": "/fɔrˈsi/",
+     "zh": "预见；预料",
+     "ja": "予見する",
+     "ex": "No one could have foreseen the sudden drop in demand.",
+     "ex_zh": "谁也没有预料到需求会突然下降。",
+     "ex_ja": "需要の急な落ち込みを予見できた人はいなかった。",
+     "parts": [
+      [
+       "fore-",
+       "预先",
+       "前もって"
+      ],
+      [
+       "see",
+       "看",
+       "見る"
+      ]
+     ],
+     "forms": [
+      [
+       "foreseeable future",
+       "可预见的未来",
+       "近い将来"
+      ],
+      [
+       "unforeseen (adj.)",
+       "意外的",
+       "予期しない"
+      ]
+     ],
+     "note": {
+      "zh": "fore-（预先）+ see（看）：提前看到。过去式 foresaw，过去分词 foreseen。",
+      "ja": "fore-（前もって）+ see（見る）：先に見る。過去形 foresaw、過去分詞 foreseen。"
+     }
+    },
+    {
+     "w": "hindsight",
+     "pos": "n.",
+     "ipa": "/ˈhaɪndˌsaɪt/",
+     "zh": "事后聪明；后见之明",
+     "ja": "後知恵",
+     "ex": "In hindsight, we should have tested the software longer.",
+     "ex_zh": "事后看来，我们本应把软件测试得更久些。",
+     "ex_ja": "今思えば、ソフトをもっと長くテストすべきだった。",
+     "parts": [
+      [
+       "hind",
+       "后面",
+       "後ろ"
+      ],
+      [
+       "sight",
+       "视觉",
+       "視界"
+      ]
+     ],
+     "forms": [
+      [
+       "in hindsight",
+       "事后看来",
+       "後から考えると"
+      ],
+      [
+       "with hindsight",
+       "有了后见之明",
+       "後知恵で"
+      ]
+     ],
+     "note": {
+      "zh": "hind（后面）+ sight（视野）：回头看。",
+      "ja": "hind（後ろ）+ sight（視界）：振り返って見ること。"
+     }
+    },
+    {
+     "w": "imminent",
+     "pos": "adj.",
+     "ipa": "/ˈɪmənənt/",
+     "zh": "即将发生的；迫近的",
+     "ja": "差し迫った",
+     "ex": "A decision on the merger is imminent.",
+     "ex_zh": "关于合并的决定即将公布。",
+     "ex_ja": "合併に関する決定が間近に迫っている。",
+     "parts": [
+      [
+       "in-",
+       "向着",
+       "〜の上に"
+      ],
+      [
+       "min",
+       "突出",
+       "突き出る"
+      ],
+      [
+       "-ent",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "imminent danger",
+       "迫在眉睫的危险",
+       "差し迫った危険"
+      ],
+      [
+       "eminent (adj.)",
+       "卓越的",
+       "著名な"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 imminere“悬在上方”，指威胁等“悬在头顶”。⚠️ 与 eminent（卓越的）形近。",
+      "ja": "ラテン語 imminere「覆いかぶさる」。⚠️ eminent（著名な）と形が近い。"
+     }
+    },
+    {
+     "w": "inevitable",
+     "pos": "adj.",
+     "ipa": "/ɪnˈɛvɪtəbəl/",
+     "zh": "不可避免的",
+     "ja": "避けられない",
+     "ex": "Some delays are inevitable during a large construction project.",
+     "ex_zh": "大型建设项目中有些延误是不可避免的。",
+     "ex_ja": "大規模な建設プロジェクトでは、ある程度の遅れは避けられない。",
+     "parts": [
+      [
+       "in-",
+       "不",
+       "否定"
+      ],
+      [
+       "e-",
+       "向外",
+       "外へ"
+      ],
+      [
+       "vit",
+       "避开",
+       "避ける"
+      ],
+      [
+       "-able",
+       "能够……的",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "inevitably (adv.)",
+       "不可避免地",
+       "必然的に"
+      ],
+      [
+       "avoidable (adj.)",
+       "可避免的",
+       "避けられる"
+      ]
+     ],
+     "note": {
+      "zh": "in-（不）+ evitable（可避免的）：无法躲开的。",
+      "ja": "in-（否定）+ evitable（避けられる）：避けられない。"
+     }
+    },
+    {
+     "w": "jeopardize",
+     "pos": "v.",
+     "ipa": "/ˈdʒɛpɝˌdaɪz/",
+     "zh": "危及；使陷入危险",
+     "ja": "危うくする",
+     "ex": "Missing the deadline could jeopardize the entire contract.",
+     "ex_zh": "错过截止日期可能危及整份合同。",
+     "ex_ja": "納期に間に合わないと、契約全体が危うくなるかもしれない。",
+     "parts": [],
+     "forms": [
+      [
+       "jeopardize a deal",
+       "危及交易",
+       "取引を危うくする"
+      ],
+      [
+       "in jeopardy",
+       "处于危险中",
+       "危機にさらされて"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "exacerbate",
+     "pos": "v.",
+     "ipa": "/ɪgˈzæsɝˌbeɪt/",
+     "zh": "使恶化；加剧",
+     "ja": "悪化させる",
+     "ex": "Hiring freezes only exacerbated the shortage of staff.",
+     "ex_zh": "冻结招聘只会加剧人手短缺。",
+     "ex_ja": "採用凍結は人手不足をさらに悪化させただけだった。",
+     "parts": [
+      [
+       "ex-",
+       "加强",
+       "強調"
+      ],
+      [
+       "acerb",
+       "刺激的；尖锐",
+       "鋭い"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "exacerbate a problem",
+       "使问题恶化",
+       "問題を悪化させる"
+      ],
+      [
+       "worsen (v.)",
+       "恶化",
+       "悪化する"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 exacerbare“激怒”，来自 acerbus（尖锐、苦涩）。",
+      "ja": "ラテン語 exacerbare「怒らせる」、acerbus（鋭い・苦い）から。"
+     }
+    },
+    {
+     "w": "detrimental",
+     "pos": "adj.",
+     "ipa": "/ˌdɛtrəˈmɛntəl/",
+     "zh": "有害的；不利的",
+     "ja": "有害な；不利な",
+     "ex": "Long working hours can be detrimental to employee health.",
+     "ex_zh": "长时间工作可能对员工健康有害。",
+     "ex_ja": "長時間労働は社員の健康に悪影響を及ぼすことがある。",
+     "parts": [
+      [
+       "de-",
+       "向下；削弱",
+       "下へ"
+      ],
+      [
+       "tri",
+       "磨",
+       "こする"
+      ],
+      [
+       "-ment",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "detrimental to",
+       "对……有害",
+       "〜に有害な"
+      ],
+      [
+       "detriment (n.)",
+       "损害",
+       "損害"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 detrimentum“磨损”，tri- 为“磨”。",
+      "ja": "ラテン語 detrimentum「すり減ること」。tri- は「こする」。"
+     }
+    },
+    {
+     "w": "pitfall",
+     "pos": "n.",
+     "ipa": "/ˈpɪtˌfɔl/",
+     "zh": "陷阱；隐患",
+     "ja": "落とし穴",
+     "ex": "One common pitfall is underestimating the cost of training.",
+     "ex_zh": "一个常见的陷阱是低估培训成本。",
+     "ex_ja": "よくある落とし穴は、研修費用を過小評価することだ。",
+     "parts": [
+      [
+       "pit",
+       "坑",
+       "穴"
+      ],
+      [
+       "fall",
+       "落下",
+       "落ちる"
+      ]
+     ],
+     "forms": [
+      [
+       "avoid pitfalls",
+       "避开陷阱",
+       "落とし穴を避ける"
+      ],
+      [
+       "potential pitfalls",
+       "潜在隐患",
+       "潜在的な落とし穴"
+      ]
+     ],
+     "note": {
+      "zh": "pit（坑）+ fall（落）：落入的坑，即猎人设的陷阱。",
+      "ja": "pit（穴）+ fall（落ちる）：落ちる穴、つまり落とし穴。"
+     }
+    },
+    {
+     "w": "hamper",
+     "pos": "v.",
+     "ipa": "/ˈhæmpɝ/",
+     "zh": "妨碍；阻碍",
+     "ja": "妨げる",
+     "ex": "Heavy snow hampered the delivery of goods across the region.",
+     "ex_zh": "大雪阻碍了整个地区的货物配送。",
+     "ex_ja": "大雪のため、地域全体で荷物の配達が滞った。",
+     "parts": [],
+     "forms": [
+      [
+       "hamper progress",
+       "阻碍进展",
+       "進行を妨げる"
+      ],
+      [
+       "hamper efforts",
+       "妨碍努力",
+       "努力を妨げる"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    },
+    {
+     "w": "hinder",
+     "pos": "v.",
+     "ipa": "/ˈhɪndɝ/",
+     "zh": "阻碍；妨碍",
+     "ja": "妨げる",
+     "ex": "Outdated equipment may hinder the factory's growth.",
+     "ex_zh": "过时的设备可能会妨碍工厂的发展。",
+     "ex_ja": "古い設備は工場の成長を妨げるかもしれない。",
+     "parts": [
+      [
+       "hind",
+       "后面",
+       "後ろ"
+      ],
+      [
+       "-er",
+       "动词后缀",
+       "動詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "hinder progress",
+       "阻碍进展",
+       "進展を妨げる"
+      ],
+      [
+       "hindrance (n.)",
+       "障碍",
+       "妨げ"
+      ]
+     ],
+     "note": {
+      "zh": "古英语 hindrian“向后拉”，与 hind（后面）同源。",
+      "ja": "古英語 hindrian「後ろへ引く」。hind（後ろ）と同源。"
+     }
+    },
+    {
+     "w": "upheaval",
+     "pos": "n.",
+     "ipa": "/ʌpˈhivəl/",
+     "zh": "剧变；动荡",
+     "ja": "大変動；混乱",
+     "ex": "The merger caused major upheaval in the sales department.",
+     "ex_zh": "这次合并给销售部门带来了巨大动荡。",
+     "ex_ja": "合併は営業部に大きな混乱をもたらした。",
+     "parts": [
+      [
+       "up",
+       "向上",
+       "上へ"
+      ],
+      [
+       "heave",
+       "举起；抬",
+       "持ち上げる"
+      ],
+      [
+       "-al",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "political upheaval",
+       "政治动荡",
+       "政治的混乱"
+      ],
+      [
+       "cause upheaval",
+       "引发动荡",
+       "混乱を引き起こす"
+      ]
+     ],
+     "note": {
+      "zh": "up（向上）+ heave（抬起）：被整个掀翻。",
+      "ja": "up（上へ）+ heave（持ち上げる）：ひっくり返される。"
+     }
+    },
+    {
+     "w": "disparity",
+     "pos": "n.",
+     "ipa": "/dɪˈspærəti/",
+     "zh": "差异；悬殊",
+     "ja": "格差；不均衡",
+     "ex": "There is a wide disparity in pay between the two branches.",
+     "ex_zh": "两家分店之间的薪酬差距很大。",
+     "ex_ja": "二つの支店の間には給与に大きな格差がある。",
+     "parts": [
+      [
+       "dis-",
+       "分开；不",
+       "離れて"
+      ],
+      [
+       "par",
+       "相等",
+       "等しい"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "wage disparity",
+       "工资差距",
+       "賃金格差"
+      ],
+      [
+       "disparity between",
+       "……之间的差异",
+       "〜の間の格差"
+      ]
+     ],
+     "note": {
+      "zh": "dis-（不）+ par（相等）：不相等，即悬殊。par 同 parity“平等”。",
+      "ja": "dis-（否定）+ par（等しい）：等しくないこと。par は parity「同等」と同源。"
+     }
+    },
+    {
+     "w": "scrutiny",
+     "pos": "n.",
+     "ipa": "/ˈskrutəni/",
+     "zh": "仔细审查；监督",
+     "ja": "綿密な調査；精査",
+     "ex": "The accounts came under close scrutiny during the audit.",
+     "ex_zh": "审计期间，账目受到了严格审查。",
+     "ex_ja": "監査の間、会計帳簿は綿密に調べられた。",
+     "parts": [],
+     "forms": [
+      [
+       "under scrutiny",
+       "受到审查",
+       "精査されている"
+      ],
+      [
+       "close scrutiny",
+       "严格审查",
+       "厳しい精査"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，按整词记忆。",
+      "ja": "信頼できる語根分解はないので、単語ごと覚える。"
+     }
+    }
+   ]
+  }
+ ]
+}

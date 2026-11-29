@@ -9641,6 +9641,510 @@
      "src": "ep22"
     }
    ]
+  },
+  "58": {
+   "date": "2026-11-30",
+   "focus_zh": "考后轻复习：Part 5 复习 8 题 + Part 7 两篇",
+   "focus_ja": "試験後の軽い復習：Part 5 復習8問＋Part 7 の2題",
+   "grammar": [
+    {
+     "id": "T3-Q118",
+     "label": "Test 3 · Q118",
+     "test": 3,
+     "no": 118,
+     "part": 5,
+     "q": "Returns at Jebili's Treasure Trove ------- at the customer service desk near the entrance.",
+     "options": [
+      "to process",
+      "have processed",
+      "being processed",
+      "are processed"
+     ],
+     "answer": "D",
+     "topic_zh": "时态 · 语态",
+     "topic_ja": "時制 · 態",
+     "tip_zh": "退货“被处理” → 被动；复数主语 Returns、一般现在时 → are processed",
+     "tip_ja": "返品は「処理される」→ 受動態；複数主語 Returns・現在形 → are processed",
+     "src": "ep52",
+     "exp_zh": "句子缺少谓语，且主语 Returns（退货）是被处理的对象，用被动语态 (D) are processed。",
+     "exp_ja": "述語動詞がなく、主語 Returns（返品）は「処理される」側なので受動態 (D) are processed。",
+     "vocab_zh": [
+      "return 退货"
+     ],
+     "vocab_ja": [
+      "return 返品"
+     ]
+    },
+    {
+     "id": "T3-Q126",
+     "label": "Test 3 · Q126",
+     "test": 3,
+     "no": 126,
+     "part": 5,
+     "q": "Having ------- the same salary for three years, Mr. Shadid will be relieved to learn he is getting a raise this month.",
+     "options": [
+      "earned",
+      "offered",
+      "needed",
+      "required"
+     ],
+     "answer": "A",
+     "topic_zh": "时态 · 语态",
+     "topic_ja": "時制 · 態",
+     "tip_zh": "完成分词 Having + 过去分词：“已经挣了三年” → earned（看意思）",
+     "tip_ja": "完了分詞 Having + 過去分詞：「3年間もらってきた」→ earned（意味で選ぶ）",
+     "src": "ep52",
+     "exp_zh": "“三年来一直拿同样的薪水”，earn a salary 表示“挣工资”，选 (A)。",
+     "exp_ja": "「3年間同じ給料をもらってきた」の意で earn a salary (A)。",
+     "vocab_zh": [
+      "raise 加薪",
+      "relieved 放心的"
+     ],
+     "vocab_ja": [
+      "raise 昇給",
+      "relieved ほっとした"
+     ]
+    },
+    {
+     "id": "T1-Q104",
+     "label": "Test 1 · Q104",
+     "test": 1,
+     "no": 104,
+     "part": 5,
+     "q": "Customers who wish to return an ------- to the Grover Garden Center are required to present a receipt.",
+     "options": [
+      "item",
+      "items",
+      "itemize",
+      "itemized"
+     ],
+     "answer": "A",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "an + 单数可数名词 item（return 的宾语）",
+     "tip_ja": "an + 単数の可算名詞 item（return の目的語）",
+     "src": "ep51",
+     "exp_zh": "冠词 an 后需要单数可数名词作 return 的宾语，item 正确。items 是复数不能与 an 连用；itemize 是动词“逐项列出”，itemized 是过去分词/形容词。",
+     "exp_ja": "冠詞 an の後には return の目的語となる単数の可算名詞が必要なので、item が正解。items は複数形で an と使えない。itemize は動詞「項目別に記載する」、itemized は過去分詞・形容詞。",
+     "vocab_zh": "return 退货；be required to 被要求；present a receipt 出示收据",
+     "vocab_ja": "return 返品；be required to ～するよう求められる；present a receipt レシートを提示する"
+    },
+    {
+     "id": "T1-Q108",
+     "label": "Test 1 · Q108",
+     "test": 1,
+     "no": 108,
+     "part": 5,
+     "q": "Amber Kitchen Supply ------- a one-year warranty on all its products.",
+     "options": [
+      "provider",
+      "provides",
+      "provide",
+      "providing"
+     ],
+     "answer": "B",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "缺谓语 → 动词；单数主语 → provides",
+     "tip_ja": "述語がない → 動詞；単数主語 → provides",
+     "src": "ep51",
+     "exp_zh": "句子缺谓语动词，主语 Amber Kitchen Supply 是单数（公司名），用第三人称单数 provides，B正确。provider 是名词，provide 主谓不一致，providing 不能单独作谓语。",
+     "exp_ja": "文に述語動詞がなく、主語 Amber Kitchen Supply は単数（社名）なので、三人称単数の provides が正解。provider は名詞、provide は主語と数が一致せず、providing は単独で述語になれない。",
+     "vocab_zh": "warranty 保修；supply 用品（店名中）",
+     "vocab_ja": "warranty 保証；supply 用品（店名の一部）"
+    },
+    {
+     "id": "T1-Q113",
+     "label": "Test 1 · Q113",
+     "test": 1,
+     "no": 113,
+     "part": 5,
+     "q": "The board of directors is seeking new members, ------- individuals with experience in the technology sector.",
+     "options": [
+      "especially",
+      "sincerely",
+      "positively",
+      "seriously"
+     ],
+     "answer": "A",
+     "topic_zh": "词汇",
+     "topic_ja": "語彙",
+     "tip_zh": "especially + 名词短语“尤其是……”",
+     "tip_ja": "especially + 名詞句「とくに…」",
+     "src": "ep55",
+     "exp_zh": "逗号后补充说明“尤其是有技术行业经验的人”，especially 可修饰名词短语表示强调，A正确。sincerely“真诚地”、positively“积极地”、seriously“认真地”与语境不符。",
+     "exp_ja": "カンマの後で「特に技術業界での経験がある人」と補足している。especially は名詞句を修飾して強調できるので、Aが正解。sincerely「心から」、positively「前向きに」、seriously「真剣に」は文脈に合わない。",
+     "vocab_zh": "board of directors 董事会；seek 寻找；sector 行业，领域",
+     "vocab_ja": "board of directors 取締役会；seek 探し求める；sector 業界、部門"
+    },
+    {
+     "id": "T1-Q124",
+     "label": "Test 1 · Q124",
+     "test": 1,
+     "no": 124,
+     "part": 5,
+     "q": "The contract will be awarded ------- all required documents are received.",
+     "options": [
+      "yet",
+      "instead",
+      "similarly",
+      "once"
+     ],
+     "answer": "D",
+     "topic_zh": "介词 vs 连词",
+     "topic_ja": "前置詞 vs 接続詞",
+     "tip_zh": "后面是完整句子 all required documents are received → 连词 once（一旦……就）",
+     "tip_ja": "後ろが完全な文 all required documents are received → 接続詞 once（いったん…すれば）",
+     "src": "ep53",
+     "exp_zh": "空格后是完整从句 all required documents are received，需要连词；once“一旦…就”，表示收到全部文件后就授予合同，D正确。yet 作连词意为“但是”不合逻辑，instead 和 similarly 是副词，不能连接从句。",
+     "exp_ja": "空所の後は完全な節 all required documents are received なので接続詞が必要。once「いったん～すれば」で、必要書類がすべて届けば契約を結ぶという意味になる。Dが正解。接続詞の yet「しかし」は論理が合わず、instead と similarly は副詞で節をつなげない。",
+     "vocab_zh": "award a contract 授予合同；required documents 必需文件",
+     "vocab_ja": "award a contract 契約を与える；required documents 必要書類"
+    },
+    {
+     "id": "T2-Q101",
+     "label": "Test 2 · Q101",
+     "test": 2,
+     "no": 101,
+     "part": 5,
+     "q": "Ms. O'Dell said she would make her ------- about the new team leader tomorrow.",
+     "options": [
+      "decision",
+      "decides",
+      "decisive",
+      "decisively"
+     ],
+     "answer": "A",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "所有格 her + 名词 decision（make 的宾语）",
+     "tip_ja": "所有格 her + 名詞 decision（make の目的語）",
+     "src": "ep51",
+     "exp_zh": "Test 2 第101题。空格前面是 make her，her 在这里是所有格“她的”，所有格后面要名词，而且这个名词是 make 的宾语，所以选A decision。make a decision 是“做决定”，这里换成 make her decision，“做出她的决定”。意思是：O’Dell 女士说，她明天会就新组长的人选做出决定。B decides 是动词，C decisive 是形容词“果断的”，D decisively 是副词。四个选项词根相同、词尾不同，就是典型的词性题，只看空格前后就能做。",
+     "exp_ja": "Test 2 第101問。空所の前は make her で、この her は所有格「彼女の」です。所有格の後には名詞が来て、その名詞は make の目的語にもなるので、正解はA decision です。make a decision は「決定する」で、ここでは make her decision「彼女の決定を下す」になっています。意味は「O’Dell さんは、新しいチームリーダーについて明日決定を下すと言った」。B decides は動詞、C decisive は形容詞「決断力のある」、D decisively は副詞です。4つの選択肢の語幹が同じで語尾だけ違うのが典型的な品詞の問題で、空所の前後だけ見れば解けます。"
+    },
+    {
+     "id": "T2-Q124",
+     "label": "Test 2 · Q124",
+     "test": 2,
+     "no": 124,
+     "part": 5,
+     "q": "Input from management is ------- requested in order to finish tomorrow's workshop agenda.",
+     "options": [
+      "urged",
+      "urgent",
+      "urgency",
+      "urgently"
+     ],
+     "answer": "D",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "is + 副词 + requested → urgently",
+     "tip_ja": "is + 副詞 + requested → urgently",
+     "src": "ep51",
+     "exp_zh": "Test 2 第124题，还是 be 动词加过去分词的被动语态，中间放副词。空格在 is 和 requested 中间，选D urgently，“紧急地”。意思是：为了完成明天研讨会的议程，现急需管理层提供意见。B urgent 是形容词“紧急的”，C urgency 是名词“紧迫”，A urged 是动词 urge 的过去式。三道连着看：has 后面、are 后面、is 后面，分词前面，都是副词位。",
+     "exp_ja": "Test 2 第124問も be 動詞と過去分詞の受動態で、間に副詞が入ります。空所は is と requested の間なので、正解はD urgently「至急」です。意味は「明日のワークショップの議題をまとめるため、経営陣からの意見が至急求められている」。B urgent は形容詞「緊急の」、C urgency は名詞「緊急性」、A urged は動詞 urge の過去形です。3問続けて見ると、has の後、are の後、is の後で、分詞の前はすべて副詞の位置です。"
+    }
+   ],
+   "reading": [
+    {
+     "id": "T1-Q196-200",
+     "label": "Test 1 · Q196–200",
+     "test": 1,
+     "part": 7,
+     "intro": "Questions 196-200 refer to the following report introduction, e-mail, and note.",
+     "docs": [
+      [
+       {
+        "t": "title",
+        "x": "Introduction: An Alternative Technique for Processing Cocoa Beans"
+       },
+       {
+        "t": "p",
+        "x": "Our study focused on the processing of cocoa beans for the purpose of making chocolate. In the traditional method, cocoa beans are harvested and, before they are used to make chocolate, they are spread out and covered for a few days to ferment. The covering most favored is banana peels. During this time, microbes go to work reducing the beans' bitterness and enhancing certain flavors and aromas that are later experienced by consumers of the chocolate."
+       },
+       {
+        "t": "p",
+        "x": "In this research, our team evaluated an alternative process called moist incubation. The raw cocoa beans were dried and then rehydrated and heated for 72 hours in a special liquid. They were then redried and used to make chocolate bars. This process, which relies on an artificial chemical reaction rather than natural microbes, was significantly faster than the traditional method and produced much more predictable results. The team also found a notable increase, under controlled circumstances, of more complex and intriguing flavor profiles; the incubated chocolate had higher levels of chemical compounds that deliver aromas and flavors that are suggestive of different fruits."
+       }
+      ],
+      [
+       {
+        "t": "meta",
+        "rows": [
+         [
+          "To",
+          "Ralph Morgan <rmorgan@gemstonechocolates.com>"
+         ],
+         [
+          "From",
+          "Ariana Binocci <abinocci@gemstonechocolates.com>"
+         ],
+         [
+          "Date",
+          "March 12"
+         ],
+         [
+          "Subject",
+          "Updates"
+         ]
+        ]
+       },
+       {
+        "t": "p",
+        "x": "Dear Mr. Morgan,"
+       },
+       {
+        "t": "p",
+        "x": "You will be pleased to learn that food bloggers are raving about our chocolate's unique flavors and aromas. The public must like it too because our chocolates are completely sold out in Europe and Asia. There is even a waiting list for Midnight, our plain bar consisting of nothing but our darkest chocolate. So, implementing the alternative chemical method for preparing the cocoa beans put Gemstone Chocolates on the path to a major success."
+       },
+       {
+        "t": "p",
+        "x": "And now, we must build on that success. We must double our output of all four Gemstone flavors immediately. That will require hiring and training new staff and establishing a second work shift. We also must increase the procurement of the ingredients used in the bars: nuts for the Vesper bar, caramel for the Twilight bar, and sea salt for the Eventide bar."
+       },
+       {
+        "t": "p",
+        "x": "We should touch base tomorrow regarding specific targets. In the morning, I am scheduled to meet with the marketing department about the big advertising campaign they are putting together, but we could meet in the afternoon."
+       },
+       {
+        "t": "sign",
+        "x": "Sincerely,\n\nAriana Binocci\nExecutive Vice President, Gemstone Chocolates"
+       }
+      ],
+      [
+       {
+        "t": "title",
+        "x": "A Gift for You"
+       },
+       {
+        "t": "p",
+        "x": "Dear Mr. Ewing,"
+       },
+       {
+        "t": "p",
+        "x": "Enclosed find the big package of Gemstone chocolate bars that I brought back from my trip to Korea. They seem like a lovely way to thank you for filling in for me while I was on vacation. My favorite is the one with sea salt, but I know how much you enjoy nuts. I hoped to get more of these as gifts for other staff members, but the shop I went to only allowed one jumbo variety pack per customer, and the other shops were sold out. Perhaps we can share some with them."
+       },
+       {
+        "t": "sign",
+        "x": "Your friend and colleague,\n\nPaulette Kwon"
+       }
+      ]
+     ],
+     "questions": [
+      {
+       "no": 196,
+       "label": "Test 1 · Q196",
+       "q": "What is indicated in the report introduction about the traditional method of processing cocoa beans?",
+       "options": [
+        "It uses parts from banana plants.",
+        "It requires less than a day to complete.",
+        "It involves drying the cocoa beans.",
+        "It adds bitter flavors to the cocoa beans."
+       ],
+       "answer": "A",
+       "exp_zh": "传统方法中可可豆铺开后加以覆盖发酵，最常用的覆盖物是香蕉皮（banana peels），即用到香蕉植物的部分，A正确。传统方法需数天(B错)；干燥是新方法的步骤(C)；微生物是减少苦味而不是增加(D)。",
+       "exp_ja": "伝統的な方法では、カカオ豆を広げて覆いをかけて発酵させ、最もよく使われる覆いはバナナの皮（banana peels）なので、バナナの木の一部を使うことになる。Aが正解。伝統的な方法は数日かかる（Bは誤り）。乾燥は新しい方法の工程（C）。微生物は苦味を減らすもので増やすものではない（D）。"
+      },
+      {
+       "no": 197,
+       "label": "Test 1 · Q197",
+       "q": "With whom will Ms. Binocci meet on the morning of March 13?",
+       "options": [
+        "Agents who represent chocolate retailers",
+        "Contractors who supply ingredients",
+        "Specialists who understand product promotion",
+        "Chefs who create new product recipes"
+       ],
+       "answer": "C",
+       "exp_zh": "邮件写于3月12日，说“明天上午”要与市场部开会讨论广告活动，即懂产品推广的专业人员，C正确。没有提零售代理(A)、原料供应商(B)或厨师(D)。",
+       "exp_ja": "メールは3月12日に書かれており、「明日の午前」にマーケティング部と広告キャンペーンについて打ち合わせると述べている。製品の販売促進に詳しい専門スタッフということなので、Cが正解。小売代理店（A）、原料供給業者（B）、シェフ（D）には触れていない。"
+      },
+      {
+       "no": 198,
+       "label": "Test 1 · Q198",
+       "q": "What is most likely responsible for Gemstone Chocolate's recent success?",
+       "options": [
+        "Doubling productivity by hiring new staff",
+        "Applying the moist incubation process",
+        "Adopting imaginative packaging designs",
+        "Revising the training of factory staff"
+       ],
+       "answer": "B",
+       "exp_zh": "邮件说采用“替代化学方法（alternative chemical method）”处理可可豆让公司走向成功；报告中该替代方法即 moist incubation（依靠人工化学反应），B正确。翻倍产量和招聘是今后计划(A)，不是成功原因；包装(C)、培训(D)未提及。",
+       "exp_ja": "メールには、カカオ豆の処理に「代替の化学的方法（alternative chemical method）」を採用したことで会社が成功したとあり、報告書ではその代替方法とは moist incubation（人工的な化学反応を利用する方法）なので、Bが正解。生産量の倍増や採用は今後の計画で成功の理由ではない（A）。包装（C）や研修（D）には触れていない。"
+      },
+      {
+       "no": 199,
+       "label": "Test 1 · Q199",
+       "q": "What is indicated in the note about Mr. Ewing?",
+       "options": [
+        "He bought treats for his team members.",
+        "He did Ms. Kwon's work while she was away.",
+        "He just returned from a business trip.",
+        "He is going on vacation soon."
+       ],
+       "answer": "B",
+       "exp_zh": "Kwon 说用巧克力感谢他“在我休假期间替我顶班（filling in for me）”，B正确。是 Kwon 买的巧克力(A)；去韩国旅行的是 Kwon(C)；没说 Ewing 要休假(D)。",
+       "exp_ja": "Kwon は、自分の休暇中に代わりに仕事をしてくれた（filling in for me）お礼にチョコレートを贈ると言っているので、Bが正解。チョコレートを買ったのは Kwon（A）。韓国へ旅行したのも Kwon（C）。Ewing が休暇を取るとは書かれていない（D）。"
+      },
+      {
+       "no": 200,
+       "label": "Test 1 · Q200",
+       "q": "What most likely is Ms. Kwon's favorite Gemstone chocolate bar?",
+       "options": [
+        "Midnight",
+        "Vesper",
+        "Twilight",
+        "Eventide"
+       ],
+       "answer": "D",
+       "exp_zh": "便条：她最喜欢加海盐的那款；邮件：sea salt 用于 Eventide 巧克力，D正确。Midnight 是纯黑巧(A)；Vesper 加坚果，是 Ewing 喜欢的(B)；Twilight 加焦糖(C)。",
+       "exp_ja": "メモによると彼女が一番好きなのは海塩入りのもので、メールでは sea salt が使われているのは Eventide チョコレートなので、Dが正解。Midnight はプレーンなダークチョコレート（A）、Vesper はナッツ入りで Ewing のお気に入り（B）、Twilight はキャラメル入り（C）。"
+      }
+     ],
+     "src": "site+ep16"
+    },
+    {
+     "id": "T3-Q181-185",
+     "label": "Test 3 · Q181–185",
+     "test": 3,
+     "part": 7,
+     "intro": "Questions 181-185 refer to the following policy and form.",
+     "docs": [
+      [
+       {
+        "t": "title",
+        "x": "Marjay Wireless Device Unlock Policy"
+       },
+       {
+        "t": "p",
+        "x": "Phones purchased from Marjay Wireless are programmed to lock to our wireless network, preventing them from operating with other wireless networks. Under certain conditions, Marjay Wireless will provide an unlock code to allow you to use your device on another carrier's network. However, because of differing technologies, an unlocked Marjay-issued phone may not work on another carrier's network, or the phone may have limited functionality. To have your phone unlocked by Marjay Wireless, you need to meet the following requirements:"
+       },
+       {
+        "t": "list",
+        "items": [
+         "1) The device has not been reported as lost or stolen.",
+         "2) The device is not associated with another account.",
+         "3) The device must be associated with an account with no past due or unpaid balances.",
+         "4) The device must be active for at least 60 days of paid service with Marjay Wireless."
+        ]
+       },
+       {
+        "t": "p",
+        "x": "To begin the unlock process, sign in to your Marjay account. First, select Settings, then Device, and fill out the form titled \"Unlock Your Marjay Wireless Device.\" Additional customer support is available by calling 617-555-0122. You may also drop by your nearest Marjay Wireless store for assistance."
+       }
+      ],
+      [
+       {
+        "t": "title",
+        "x": "Unlock Your Marjay Wireless Device"
+       },
+       {
+        "t": "meta",
+        "rows": [
+         [
+          "Name of Account Holder",
+          "Ana Gaburo"
+         ],
+         [
+          "Date of Request",
+          "October 1"
+         ],
+         [
+          "Account #",
+          "5902515663"
+         ],
+         [
+          "Account PIN",
+          "9318"
+         ],
+         [
+          "Address of Account Holder",
+          "4069 Star View Way, Chicago, IL 60601"
+         ],
+         [
+          "Please let us know why you would like to unlock your Marjay device:",
+          "I have been a Marjay customer for one year and have been pleased with the service. I use the Marjay family plan and find the offer of five lines for only $100 a month to be very reasonable. I am almost finished paying for all the devices I purchased from Marjay. However, I will be relocating to Winnipeg, Canada, in November and after visiting there a few days ago, I realized that your coverage does not extend outside of the United States."
+         ]
+        ]
+       }
+      ]
+     ],
+     "questions": [
+      {
+       "no": 181,
+       "label": "Test 3 · Q181",
+       "q": "What does the policy mention about Marjay Wireless phones?",
+       "options": [
+        "They must be reported immediately to Marjay Wireless if they are stolen.",
+        "They are offered at a discounted price.",
+        "They may not work properly on other networks after they are unlocked.",
+        "They can be unlocked 30 days after purchase from Marjay Wireless."
+       ],
+       "answer": "C",
+       "exp_zh": "政策第 1 段：由于技术不同，解锁后的手机可能无法在其他运营商网络使用或功能受限，选 (C)。要求是使用满 60 天，(D) 错。",
+       "exp_ja": "規定の第1段落：技術の違いにより、ロック解除した端末が他社回線で使えない、または機能が制限される可能性があるとあるので (C)。60日以上の利用が条件なので (D) は誤り。"
+      },
+      {
+       "no": 182,
+       "label": "Test 3 · Q182",
+       "q": "In the policy, the word \"meet\" in paragraph 1, line 6, is closest in meaning to",
+       "options": [
+        "join",
+        "satisfy",
+        "consider",
+        "settle"
+       ],
+       "answer": "B",
+       "exp_zh": "meet the following requirements 意为“满足以下条件”，meet = satisfy，选 (B)。",
+       "exp_ja": "meet the following requirements は「以下の条件を満たす」。meet = satisfy なので (B)。"
+      },
+      {
+       "no": 183,
+       "label": "Test 3 · Q183",
+       "q": "What most likely must Ms. Gaburo do before her phone can be unlocked?",
+       "options": [
+        "Verify that her phone is compatible with other networks",
+        "Report her phone as lost or stolen",
+        "Finish paying for the phones on her account",
+        "Close her existing account"
+       ],
+       "answer": "C",
+       "exp_zh": "双篇联系：条件 3 要求账户无欠款/未付余额；表格中 Gaburo 说她“快要付清”所购设备的费用，所以她须先付清，选 (C)。",
+       "exp_ja": "2文書参照：条件3は未払い残高がないこと。フォームで Gaburo さんは端末代金を「ほぼ払い終えた」と述べているので、まず支払いを完了する必要がある。(C)。"
+      },
+      {
+       "no": 184,
+       "label": "Test 3 · Q184",
+       "q": "Why does Ms. Gaburo want to unlock her Marjay Wireless phone?",
+       "options": [
+        "She is moving to an area not covered by Marjay Wireless.",
+        "She is unhappy about the price of her plan.",
+        "She is thinking about giving her phone to a family member.",
+        "She is dissatisfied with Marjay Wireless' customer representatives."
+       ],
+       "answer": "A",
+       "exp_zh": "她 11 月将搬到加拿大温尼伯，而 Marjay 的服务范围不覆盖美国以外，选 (A)。她认为套餐价格很合理，(B) 错。",
+       "exp_ja": "11月にカナダのウィニペグへ引っ越すが、Marjay の通信エリアは米国外に及ばないため。(A)。料金には満足しているので (B) は誤り。"
+      },
+      {
+       "no": 185,
+       "label": "Test 3 · Q185",
+       "q": "What is indicated about Ms. Gaburo?",
+       "options": [
+        "She has been a Marjay Wireless customer for five years.",
+        "She forgot her account PIN.",
+        "She is the only user on her Marjay Wireless plan.",
+        "She took a trip to Canada recently."
+       ],
+       "answer": "D",
+       "exp_zh": "表格：after visiting there a few days ago——几天前去过加拿大，选 (D)。她是一年客户，用的是五条线路的家庭套餐，(A)(C) 错。",
+       "exp_ja": "フォーム：after visiting there a few days ago とあり、最近カナダを訪れたので (D)。顧客歴は1年、5回線の家族プランなので (A)(C) は誤り。"
+      }
+     ],
+     "src": "site+ep32"
+    }
+   ]
   }
  },
  "warmup": {
