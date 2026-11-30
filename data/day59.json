@@ -1,0 +1,2464 @@
+{
+ "day": 59,
+ "date": "2026-12-01",
+ "title_zh": "四大词根 + 职场态度与行事风格 + 范围、位置与业务状态",
+ "title_ja": "4つの語根＋職場での態度と仕事ぶり＋範囲・位置・業務の状態",
+ "intro_zh": "今天的词根是 -spect-（看）、-tract-（拉）、-pend-（悬挂；称重）、-mit-（送）；主题是职场态度与行事风格，以及范围、位置与业务状态。",
+ "intro_ja": "今日の語根は -spect-（見る）、-tract-（引く）、-pend-（ぶら下がる・量る）、-mit-（送る）。テーマは職場での態度と仕事ぶり、範囲・位置・業務の状態。",
+ "voice": "en-US-AriaNeural",
+ "roots": [
+  {
+   "root": "-spect- / -spec-",
+   "origin": "Latin specere, spectare",
+   "zh": "看；观察",
+   "ja": "見る；観察する",
+   "exp_zh": "来自拉丁语 specere（看）和 spectare（注视）。四下看 → circumspect；看透 → perspicacious；看鸟占卜 → auspicious；向内看 → introspection；回头看 → respect；外观、种类 → specialty。",
+   "exp_ja": "ラテン語 specere（見る）と spectare（見つめる）から。周りを見る → circumspect；見通す → perspicacious；鳥を見て占う → auspicious；内側を見る → introspection；振り返って見る → respect；外観・種類 → specialty。",
+   "examples": [
+    "speculative",
+    "circumspect",
+    "perspicacious",
+    "auspicious",
+    "introspection",
+    "respectful",
+    "disrespect",
+    "specialty",
+    "specialize",
+    "specifics"
+   ]
+  },
+  {
+   "root": "-tract-",
+   "origin": "Latin trahere, tractus",
+   "zh": "拉；拖",
+   "ja": "引く",
+   "exp_zh": "来自拉丁语 trahere（拉）的过去分词 tractus。拉出来 → extraction；拉向自己 → attractiveness；往前拉长 → protraction；拉在一起 → contractual；抽离 → abstraction；往回拉 → retraction。",
+   "exp_ja": "ラテン語 trahere（引く）の過去分詞 tractus から。引き出す → extraction；引き寄せる → attractiveness；前へ引き延ばす → protraction；共に引き合う → contractual；引き離す → abstraction；引き戻す → retraction。",
+   "examples": [
+    "extraction",
+    "attractiveness",
+    "protraction",
+    "contractual",
+    "abstraction",
+    "detraction",
+    "retraction",
+    "subtraction"
+   ]
+  },
+  {
+   "root": "-pend- / -pens- / -pond-",
+   "origin": "Latin pendere, pensare, ponderare",
+   "zh": "悬挂；称重；支付",
+   "ja": "ぶら下がる；量る；支払う",
+   "exp_zh": "来自拉丁语 pendere（悬挂）、pensare（称重）、ponderare（掂量）。吊在下面 → dependency；挂上去 → appendage；称平 → compensatory；定期付钱 → pensioner；掂量 → ponder。",
+   "exp_ja": "ラテン語 pendere（ぶら下がる）、pensare（量る）、ponderare（量って考える）から。下に吊るされる → dependency；付いている → appendage；釣り合わせる → compensatory；定期的な支払い → pensioner；量って考える → ponder。",
+   "examples": [
+    "dependency",
+    "appendage",
+    "compensatory",
+    "pensioner",
+    "ponder",
+    "ponderous",
+    "preponderance",
+    "imponderable"
+   ]
+  },
+  {
+   "root": "-mit- / -miss-",
+   "origin": "Latin mittere, missus",
+   "zh": "送；放",
+   "ja": "送る；放つ",
+   "exp_zh": "来自拉丁语 mittere（送）的过去分词 missus。放在下位 → submissive；先送出话 → promissory；被送出的信 → missive；被派出的人 → missionary。",
+   "exp_ja": "ラテン語 mittere（送る）の過去分詞 missus から。下に置く → submissive；言葉を先に送る → promissory；送られたもの → missive；派遣された人 → missionary。",
+   "examples": [
+    "submissive",
+    "promissory",
+    "missive",
+    "missionary"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "spect",
+   "title_zh": "词根 -spect- / -spec-：看",
+   "title_ja": "語根 -spect- / -spec-：見る",
+   "words": [
+    {
+     "w": "speculative",
+     "pos": "adj.",
+     "ipa": "/ˈspɛkjəleɪtɪv/",
+     "zh": "推测性的；投机的",
+     "ja": "推測に基づく；投機的な",
+     "ex": "The report was criticized as too speculative to guide the budget.",
+     "ex_zh": "这份报告被批评过于臆测，无法作为预算依据。",
+     "ex_ja": "その報告書は推測が多すぎて予算の根拠にならないと批判された。",
+     "parts": [
+      [
+       "specul",
+       "眺望；观察",
+       "見張る；観察する"
+      ],
+      [
+       "-ative",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "speculate (v.)",
+       "推测；投机",
+       "推測する；投機する"
+      ],
+      [
+       "speculative investment",
+       "投机性投资",
+       "投機的投資"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 speculari“眺望、观察”，与 specere“看”同源。",
+      "ja": "ラテン語 speculari「見張る」。specere「見る」と同源。"
+     }
+    },
+    {
+     "w": "circumspect",
+     "pos": "adj.",
+     "ipa": "/ˈsɝːkəmspɛkt/",
+     "zh": "谨慎的；周到的",
+     "ja": "慎重な；用心深い",
+     "ex": "The manager was circumspect about announcing the merger plans.",
+     "ex_zh": "经理对公布合并计划一事十分谨慎。",
+     "ex_ja": "部長は合併計画の発表について慎重だった。",
+     "parts": [
+      [
+       "circum-",
+       "周围",
+       "周りに"
+      ],
+      [
+       "spect",
+       "看",
+       "見る"
+      ]
+     ],
+     "forms": [
+      [
+       "circumspection (n.)",
+       "审慎",
+       "慎重さ"
+      ],
+      [
+       "circumspect approach",
+       "审慎的做法",
+       "慎重なやり方"
+      ]
+     ],
+     "note": {
+      "zh": "circum（周围）+ spect（看）：四下张望后才行动，即谨慎。",
+      "ja": "circum（周り）+ spect（見る）：周囲を見回してから動く、つまり慎重。"
+     }
+    },
+    {
+     "w": "perspicacious",
+     "pos": "adj.",
+     "ipa": "/ˌpɝːspɪˈkeɪʃəs/",
+     "zh": "洞察力强的；敏锐的",
+     "ja": "洞察力のある；鋭い",
+     "ex": "A perspicacious analyst spotted the cash-flow problem early.",
+     "ex_zh": "一位眼光敏锐的分析师很早就发现了现金流问题。",
+     "ex_ja": "洞察力のあるアナリストが資金繰りの問題を早期に見抜いた。",
+     "parts": [
+      [
+       "per-",
+       "彻底",
+       "完全に"
+      ],
+      [
+       "spic",
+       "看",
+       "見る"
+      ],
+      [
+       "-acious",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "perspicacity (n.)",
+       "洞察力",
+       "洞察力"
+      ],
+      [
+       "perspicacious observer",
+       "敏锐的观察者",
+       "鋭い観察者"
+      ]
+     ],
+     "note": {
+      "zh": "per（彻底）+ spic（看）：看得透彻，即洞察力强。",
+      "ja": "per（完全に）+ spic（見る）：見通す力がある。"
+     }
+    },
+    {
+     "w": "auspicious",
+     "pos": "adj.",
+     "ipa": "/ɔːˈspɪʃəs/",
+     "zh": "吉利的；有利的",
+     "ja": "幸先の良い；縁起の良い",
+     "ex": "The product launch got an auspicious start with record pre-orders.",
+     "ex_zh": "新品发布以创纪录的预订量开了个好头。",
+     "ex_ja": "新製品の発売は記録的な予約数で幸先の良いスタートを切った。",
+     "parts": [
+      [
+       "au-",
+       "鸟",
+       "鳥"
+      ],
+      [
+       "spic",
+       "看",
+       "見る"
+      ],
+      [
+       "-ious",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "auspices (n.)",
+       "赞助；主办",
+       "後援；主催"
+      ],
+      [
+       "an auspicious sign",
+       "好兆头",
+       "良い兆し"
+      ]
+     ],
+     "note": {
+      "zh": "古罗马人看鸟的飞行来占卜吉凶（avis“鸟”+ specere“看”），故 auspicious 指“吉兆的”。",
+      "ja": "古代ローマでは鳥の飛び方（avis「鳥」+ specere「見る」）で吉凶を占った。それで「吉兆の」。"
+     }
+    },
+    {
+     "w": "introspection",
+     "pos": "n.",
+     "ipa": "/ˌɪntrəˈspɛkʃən/",
+     "zh": "内省；自我反省",
+     "ja": "内省；自己省察",
+     "ex": "The poor results led to a period of introspection within the team.",
+     "ex_zh": "糟糕的业绩促使团队进行了一段时间的自我反省。",
+     "ex_ja": "不振な結果を受けて、チームは内省の期間を持った。",
+     "parts": [
+      [
+       "intro-",
+       "向内",
+       "内側へ"
+      ],
+      [
+       "spect",
+       "看",
+       "見る"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "introspective (adj.)",
+       "内省的",
+       "内省的な"
+      ],
+      [
+       "a time of introspection",
+       "反思期",
+       "内省の時期"
+      ]
+     ],
+     "note": {
+      "zh": "intro（向内）+ spect（看）：往自己内心看。",
+      "ja": "intro（内側へ）+ spect（見る）：自分の内面を見る。"
+     }
+    },
+    {
+     "w": "respectful",
+     "pos": "adj.",
+     "ipa": "/rɪˈspɛktfəl/",
+     "zh": "恭敬的；有礼貌的",
+     "ja": "敬意を示す；礼儀正しい",
+     "ex": "Please remain respectful when you disagree with a colleague.",
+     "ex_zh": "与同事意见不合时，请保持尊重。",
+     "ex_ja": "同僚と意見が合わないときも、敬意を保ってください。",
+     "parts": [
+      [
+       "re-",
+       "再；回头",
+       "再び"
+      ],
+      [
+       "spect",
+       "看",
+       "見る"
+      ],
+      [
+       "-ful",
+       "充满",
+       "〜に満ちた"
+      ]
+     ],
+     "forms": [
+      [
+       "respect (n./v.)",
+       "尊重",
+       "尊重；尊重する"
+      ],
+      [
+       "respectfully (adv.)",
+       "恭敬地",
+       "敬意をもって"
+      ]
+     ],
+     "note": {
+      "zh": "re（回头）+ spect（看）：回头再看一眼 → 重视、尊敬。",
+      "ja": "re（再び）+ spect（見る）：振り返って見る → 重んじる。"
+     }
+    },
+    {
+     "w": "disrespect",
+     "pos": "n.",
+     "ipa": "/ˌdɪsrɪˈspɛkt/",
+     "zh": "不尊重；无礼",
+     "ja": "無礼；軽視",
+     "ex": "Interrupting the speaker was seen as a sign of disrespect.",
+     "ex_zh": "打断发言人被视为不尊重的表现。",
+     "ex_ja": "発言者をさえぎることは無礼だと受け取られた。",
+     "parts": [
+      [
+       "dis-",
+       "否定",
+       "否定"
+      ],
+      [
+       "re-",
+       "回头",
+       "再び"
+      ],
+      [
+       "spect",
+       "看",
+       "見る"
+      ]
+     ],
+     "forms": [
+      [
+       "disrespectful (adj.)",
+       "无礼的",
+       "無礼な"
+      ],
+      [
+       "show disrespect",
+       "表示不敬",
+       "敬意を欠く"
+      ]
+     ],
+     "note": {
+      "zh": "dis（否定）+ respect（尊重）。",
+      "ja": "dis（否定）+ respect（尊重）。"
+     }
+    },
+    {
+     "w": "specialty",
+     "pos": "n.",
+     "ipa": "/ˈspɛʃəlti/",
+     "zh": "专长；特产；专业领域",
+     "ja": "専門；特産品；得意分野",
+     "ex": "Her specialty is tax law for small businesses.",
+     "ex_zh": "她的专长是面向小企业的税法。",
+     "ex_ja": "彼女の専門は中小企業向けの税法だ。",
+     "parts": [
+      [
+       "spec",
+       "种类；外观",
+       "種類；外見"
+      ],
+      [
+       "-ial",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ty",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "specialty store",
+       "专卖店",
+       "専門店"
+      ],
+      [
+       "local specialty",
+       "当地特产",
+       "地元の特産品"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 species“外观、种类”，来自 specere“看”。specialty 指有别于一般的“特别之处”。",
+      "ja": "ラテン語 species「外見・種類」。specere「見る」から。一般と区別される「特別な点」。"
+     }
+    },
+    {
+     "w": "specialize",
+     "pos": "v.",
+     "ipa": "/ˈspɛʃəlaɪz/",
+     "zh": "专门从事；专攻",
+     "ja": "専門に扱う；専攻する",
+     "ex": "Our firm specializes in cross-border logistics.",
+     "ex_zh": "我们公司专营跨境物流。",
+     "ex_ja": "当社は国境をまたぐ物流を専門にしている。",
+     "parts": [
+      [
+       "spec",
+       "种类；外观",
+       "種類；外見"
+      ],
+      [
+       "-ial",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ize",
+       "使成为",
+       "〜にする"
+      ]
+     ],
+     "forms": [
+      [
+       "specialization (n.)",
+       "专业化",
+       "専門化"
+      ],
+      [
+       "specialize in",
+       "专攻",
+       "〜を専門とする"
+      ]
+     ],
+     "note": {
+      "zh": "special + -ize：使自己成为“特别的一类”，即专攻。",
+      "ja": "special + -ize：特定の分野に絞ること。"
+     }
+    },
+    {
+     "w": "specifics",
+     "pos": "n.",
+     "ipa": "/spɪˈsɪfɪks/",
+     "zh": "细节；具体情况",
+     "ja": "詳細；具体的な事柄",
+     "ex": "We can discuss the specifics of the contract tomorrow.",
+     "ex_zh": "合同的具体细节我们明天再谈。",
+     "ex_ja": "契約の詳細については明日話し合いましょう。",
+     "parts": [
+      [
+       "spec",
+       "种类；外观",
+       "種類；外見"
+      ],
+      [
+       "-ific",
+       "造成……的",
+       "〜をなす"
+      ],
+      [
+       "-s",
+       "复数",
+       "複数形"
+      ]
+     ],
+     "forms": [
+      [
+       "specific (adj.)",
+       "具体的",
+       "具体的な"
+      ],
+      [
+       "get down to specifics",
+       "谈具体细节",
+       "具体論に入る"
+      ]
+     ],
+     "note": {
+      "zh": "来自 specific（具体的），词根同 specere“看”。",
+      "ja": "specific（具体的な）から。語根は specere「見る」。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tract",
+   "title_zh": "词根 -tract-：拉；拖",
+   "title_ja": "語根 -tract-：引く",
+   "words": [
+    {
+     "w": "extraction",
+     "pos": "n.",
+     "ipa": "/ɪkˈstrækʃən/",
+     "zh": "提取；抽出；血统",
+     "ja": "抽出；採取；家系",
+     "ex": "The extraction of oil from the site began last spring.",
+     "ex_zh": "该地点的石油开采去年春天开始了。",
+     "ex_ja": "その場所での石油の採掘は昨年の春に始まった。",
+     "parts": [
+      [
+       "ex-",
+       "向外",
+       "外へ"
+      ],
+      [
+       "tract",
+       "拉；拖",
+       "引く"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "extract (v./n.)",
+       "提取；摘录",
+       "抽出する；抜粋"
+      ],
+      [
+       "data extraction",
+       "数据提取",
+       "データ抽出"
+      ]
+     ],
+     "note": {
+      "zh": "ex（向外）+ tract（拉）：把东西拉出来。",
+      "ja": "ex（外へ）+ tract（引く）：引き出すこと。"
+     }
+    },
+    {
+     "w": "attractiveness",
+     "pos": "n.",
+     "ipa": "/əˈtræktɪvnəs/",
+     "zh": "吸引力；魅力",
+     "ja": "魅力；引きつける力",
+     "ex": "Lower rents increased the attractiveness of the district to retailers.",
+     "ex_zh": "较低的租金提高了该地区对零售商的吸引力。",
+     "ex_ja": "家賃が下がり、その地区の小売業者への魅力が高まった。",
+     "parts": [
+      [
+       "at-",
+       "向着",
+       "〜へ"
+      ],
+      [
+       "tract",
+       "拉；拖",
+       "引く"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ness",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "attract (v.)",
+       "吸引",
+       "引きつける"
+      ],
+      [
+       "attractive (adj.)",
+       "有吸引力的",
+       "魅力的な"
+      ]
+     ],
+     "note": {
+      "zh": "at（向着）+ tract（拉）：拉向自己。",
+      "ja": "at（〜へ）+ tract（引く）：自分の方へ引き寄せる。"
+     }
+    },
+    {
+     "w": "protraction",
+     "pos": "n.",
+     "ipa": "/proʊˈtrækʃən/",
+     "zh": "拖延；延长",
+     "ja": "長引かせること；延長",
+     "ex": "The protraction of the talks frustrated both sides.",
+     "ex_zh": "谈判被一再拖延，让双方都很沮丧。",
+     "ex_ja": "交渉の長期化は双方をいらだたせた。",
+     "parts": [
+      [
+       "pro-",
+       "向前",
+       "前へ"
+      ],
+      [
+       "tract",
+       "拉；拖",
+       "引く"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "protracted (adj.)",
+       "拖长的",
+       "長引いた"
+      ],
+      [
+       "protracted negotiations",
+       "旷日持久的谈判",
+       "長期化した交渉"
+      ]
+     ],
+     "note": {
+      "zh": "pro（向前）+ tract（拉）：把时间往前拉长。",
+      "ja": "pro（前へ）+ tract（引く）：時間を引き延ばす。"
+     }
+    },
+    {
+     "w": "contractual",
+     "pos": "adj.",
+     "ipa": "/kənˈtræktʃuəl/",
+     "zh": "合同的；契约上的",
+     "ja": "契約上の",
+     "ex": "The supplier failed to meet its contractual obligations.",
+     "ex_zh": "供应商未能履行其合同义务。",
+     "ex_ja": "サプライヤーは契約上の義務を果たさなかった。",
+     "parts": [
+      [
+       "con-",
+       "一起",
+       "共に"
+      ],
+      [
+       "tract",
+       "拉；拖",
+       "引く"
+      ],
+      [
+       "-ual",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "contract (n./v.)",
+       "合同；签约",
+       "契約；契約する"
+      ],
+      [
+       "contractual obligation",
+       "合同义务",
+       "契約上の義務"
+      ]
+     ],
+     "note": {
+      "zh": "contract 本义是“拉在一起”，引申为“缔结契约”。",
+      "ja": "contract は「共に引き合う」から「契約」へ。"
+     }
+    },
+    {
+     "w": "abstraction",
+     "pos": "n.",
+     "ipa": "/æbˈstrækʃən/",
+     "zh": "抽象；抽象概念",
+     "ja": "抽象；抽象概念",
+     "ex": "The proposal stayed at the level of abstraction and lacked details.",
+     "ex_zh": "这份提案停留在抽象层面，缺少细节。",
+     "ex_ja": "その提案は抽象的な段階にとどまり、詳細を欠いていた。",
+     "parts": [
+      [
+       "abs-",
+       "离开",
+       "離れて"
+      ],
+      [
+       "tract",
+       "拉；拖",
+       "引く"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "abstract (adj.)",
+       "抽象的",
+       "抽象的な"
+      ],
+      [
+       "in the abstract",
+       "抽象地",
+       "抽象的に"
+      ]
+     ],
+     "note": {
+      "zh": "abs（离开）+ tract（拉）：从具体事物中“抽离”出来。",
+      "ja": "abs（離れて）+ tract（引く）：具体から引き離す。"
+     }
+    },
+    {
+     "w": "detraction",
+     "pos": "n.",
+     "ipa": "/dɪˈtrækʃən/",
+     "zh": "贬低；诽谤",
+     "ja": "中傷；けなすこと",
+     "ex": "The rival's detraction of our product backfired on the company.",
+     "ex_zh": "对手贬低我们产品的做法反而让他们自己吃了亏。",
+     "ex_ja": "競合他社が当社製品をけなしたことは、かえって自社に不利に働いた。",
+     "parts": [
+      [
+       "de-",
+       "向下；离开",
+       "下へ；離れて"
+      ],
+      [
+       "tract",
+       "拉；拖",
+       "引く"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "detract (v.)",
+       "减损；贬低",
+       "損なう；けなす"
+      ],
+      [
+       "detract from",
+       "减损",
+       "〜を損なう"
+      ]
+     ],
+     "note": {
+      "zh": "de（向下）+ tract（拉）：把别人的评价往下拉。",
+      "ja": "de（下へ）+ tract（引く）：評価を引き下げる。"
+     }
+    },
+    {
+     "w": "retraction",
+     "pos": "n.",
+     "ipa": "/rɪˈtrækʃən/",
+     "zh": "撤回；收回声明",
+     "ja": "撤回；取り消し",
+     "ex": "The newspaper printed a retraction of the false report.",
+     "ex_zh": "报纸刊登了对那篇不实报道的更正声明。",
+     "ex_ja": "新聞はその誤報の撤回を掲載した。",
+     "parts": [
+      [
+       "re-",
+       "向后",
+       "後ろへ"
+      ],
+      [
+       "tract",
+       "拉；拖",
+       "引く"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "retract (v.)",
+       "撤回",
+       "撤回する"
+      ],
+      [
+       "issue a retraction",
+       "发表更正",
+       "撤回を発表する"
+      ]
+     ],
+     "note": {
+      "zh": "re（向后）+ tract（拉）：把说出去的话拉回来。",
+      "ja": "re（後ろへ）+ tract（引く）：言ったことを引っ込める。"
+     }
+    },
+    {
+     "w": "subtraction",
+     "pos": "n.",
+     "ipa": "/səbˈtrækʃən/",
+     "zh": "减法；扣除",
+     "ja": "引き算；差し引き",
+     "ex": "The accounting software handles addition and subtraction automatically.",
+     "ex_zh": "这款会计软件会自动处理加减运算。",
+     "ex_ja": "その会計ソフトは足し算と引き算を自動で処理する。",
+     "parts": [
+      [
+       "sub-",
+       "在下面；去掉",
+       "下へ；取り去る"
+      ],
+      [
+       "tract",
+       "拉；拖",
+       "引く"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "subtract (v.)",
+       "减去",
+       "引く"
+      ],
+      [
+       "subtract A from B",
+       "从 B 中减去 A",
+       "BからAを引く"
+      ]
+     ],
+     "note": {
+      "zh": "sub（下）+ tract（拉）：从总数中往下拉走一部分。",
+      "ja": "sub（下へ）+ tract（引く）：全体から引き去る。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pend",
+   "title_zh": "词根 -pend- / -pens- / -pond-：悬挂；称重",
+   "title_ja": "語根 -pend- / -pens- / -pond-：ぶら下げる・量る",
+   "words": [
+    {
+     "w": "dependency",
+     "pos": "n.",
+     "ipa": "/dɪˈpɛndənsi/",
+     "zh": "依赖；依存关系",
+     "ja": "依存；従属関係",
+     "ex": "The project has a dependency on the vendor's delivery date.",
+     "ex_zh": "该项目取决于供应商的交货日期。",
+     "ex_ja": "そのプロジェクトはベンダーの納期に依存している。",
+     "parts": [
+      [
+       "de-",
+       "向下",
+       "下へ"
+      ],
+      [
+       "pend",
+       "悬挂",
+       "ぶら下がる"
+      ],
+      [
+       "-ency",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "depend on",
+       "取决于",
+       "〜次第である"
+      ],
+      [
+       "dependent (adj.)",
+       "依赖的",
+       "依存した"
+      ]
+     ],
+     "note": {
+      "zh": "de（向下）+ pend（悬挂）：吊在别的东西下面，即依赖。",
+      "ja": "de（下へ）+ pend（ぶら下がる）：何かにぶら下がる、つまり依存。"
+     }
+    },
+    {
+     "w": "appendage",
+     "pos": "n.",
+     "ipa": "/əˈpɛndɪdʒ/",
+     "zh": "附属物；附加部分",
+     "ja": "付属物；付加部分",
+     "ex": "The small office is merely an appendage of the main branch.",
+     "ex_zh": "这间小办公室只是总部分支的附属机构。",
+     "ex_ja": "その小さな事務所は本支店の付属にすぎない。",
+     "parts": [
+      [
+       "ap-",
+       "向着",
+       "〜へ"
+      ],
+      [
+       "pend",
+       "悬挂",
+       "ぶら下がる"
+      ],
+      [
+       "-age",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "append (v.)",
+       "附加",
+       "添付する"
+      ],
+      [
+       "appendix (n.)",
+       "附录",
+       "付録"
+      ]
+     ],
+     "note": {
+      "zh": "ap（向着）+ pend（悬挂）：挂在主体上的东西。",
+      "ja": "ap（〜へ）+ pend（ぶら下がる）：本体に付いたもの。"
+     }
+    },
+    {
+     "w": "compensatory",
+     "pos": "adj.",
+     "ipa": "/kəmˈpɛnsətɔːri/",
+     "zh": "补偿性的",
+     "ja": "補償の；埋め合わせの",
+     "ex": "The firm offered compensatory leave for weekend work.",
+     "ex_zh": "公司为周末加班提供补休。",
+     "ex_ja": "会社は週末勤務に対して代休を与えた。",
+     "parts": [
+      [
+       "com-",
+       "一起",
+       "共に"
+      ],
+      [
+       "pens",
+       "称重；支付",
+       "量る；支払う"
+      ],
+      [
+       "-atory",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "compensate (v.)",
+       "补偿",
+       "補償する"
+      ],
+      [
+       "compensatory time",
+       "补休",
+       "代休"
+      ]
+     ],
+     "note": {
+      "zh": "com + pens（称重）：把两边“称平”，即补偿。",
+      "ja": "com + pens（量る）：両側を釣り合わせる、つまり補償。"
+     }
+    },
+    {
+     "w": "pensioner",
+     "pos": "n.",
+     "ipa": "/ˈpɛnʃənɚ/",
+     "zh": "领养老金的人",
+     "ja": "年金受給者",
+     "ex": "Pensioners receive a discount on weekday train fares.",
+     "ex_zh": "领养老金者可享受工作日火车票折扣。",
+     "ex_ja": "年金受給者は平日の列車運賃が割引になる。",
+     "parts": [
+      [
+       "pens",
+       "称重；支付",
+       "量る；支払う"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-er",
+       "……的人",
+       "〜する人"
+      ]
+     ],
+     "forms": [
+      [
+       "pension (n.)",
+       "养老金",
+       "年金"
+      ],
+      [
+       "pension plan",
+       "养老金计划",
+       "年金制度"
+      ]
+     ],
+     "note": {
+      "zh": "pens（称重、支付）：定期支付的钱 = pension。",
+      "ja": "pens（量る・支払う）：定期的に支払われる金 = pension。"
+     }
+    },
+    {
+     "w": "ponder",
+     "pos": "v.",
+     "ipa": "/ˈpɑːndɚ/",
+     "zh": "仔细考虑；沉思",
+     "ja": "熟考する",
+     "ex": "The board needs time to ponder the offer before replying.",
+     "ex_zh": "董事会回复前需要时间仔细考虑这个报价。",
+     "ex_ja": "取締役会は返答の前にその提案を熟考する時間が必要だ。",
+     "parts": [
+      [
+       "pond",
+       "称重",
+       "量る"
+      ],
+      [
+       "-er",
+       "动词后缀",
+       "動詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "ponder over",
+       "仔细考虑",
+       "〜をじっくり考える"
+      ],
+      [
+       "ponder a decision",
+       "斟酌决定",
+       "決定を熟考する"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 ponderare“称重”，把想法放在心里掂量。",
+      "ja": "ラテン語 ponderare「量る」。考えを心の中で量ること。"
+     }
+    },
+    {
+     "w": "ponderous",
+     "pos": "adj.",
+     "ipa": "/ˈpɑːndərəs/",
+     "zh": "笨重的；冗长乏味的",
+     "ja": "重苦しい；退屈で冗長な",
+     "ex": "The ponderous report took hours to read and said little.",
+     "ex_zh": "这份冗长的报告读了好几个小时，却没说什么内容。",
+     "ex_ja": "その冗長な報告書は読むのに何時間もかかり、中身は乏しかった。",
+     "parts": [
+      [
+       "pond",
+       "称重；重量",
+       "重さ"
+      ],
+      [
+       "-erous",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "ponderously (adv.)",
+       "笨重地",
+       "重々しく"
+      ],
+      [
+       "ponderous style",
+       "冗长的文风",
+       "冗長な文体"
+      ]
+     ],
+     "note": {
+      "zh": "pond（重量）：分量沉，引申为笨重、冗长。",
+      "ja": "pond（重さ）：重い、そこから冗長で退屈な。"
+     }
+    },
+    {
+     "w": "preponderance",
+     "pos": "n.",
+     "ipa": "/prɪˈpɑːndərəns/",
+     "zh": "优势；占多数",
+     "ja": "優位；大多数",
+     "ex": "A preponderance of the evidence supported the claim.",
+     "ex_zh": "大部分证据支持这一主张。",
+     "ex_ja": "証拠の大半がその主張を裏付けていた。",
+     "parts": [
+      [
+       "pre-",
+       "在前",
+       "前に"
+      ],
+      [
+       "pond",
+       "称重",
+       "量る"
+      ],
+      [
+       "-ance",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "preponderant (adj.)",
+       "占优势的",
+       "優勢な"
+      ],
+      [
+       "preponderance of",
+       "……占多数",
+       "〜の大半"
+      ]
+     ],
+     "note": {
+      "zh": "pre（在前）+ pond（称重）：天平往一边压下去，即占优。",
+      "ja": "pre（前に）+ pond（量る）：天秤が一方に傾く、つまり優勢。"
+     }
+    },
+    {
+     "w": "imponderable",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɑːndərəbəl/",
+     "zh": "无法估量的",
+     "ja": "計り知れない",
+     "ex": "Imponderable factors make long-term forecasting difficult.",
+     "ex_zh": "无法估量的因素让长期预测变得困难。",
+     "ex_ja": "予測しがたい要因があるため、長期の予測は難しい。",
+     "parts": [
+      [
+       "im-",
+       "不",
+       "否定"
+      ],
+      [
+       "pond",
+       "称重",
+       "量る"
+      ],
+      [
+       "-able",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "imponderables (n.)",
+       "难以估量的因素",
+       "計り知れない要素"
+      ],
+      [
+       "weigh",
+       "称重",
+       "量る"
+      ]
+     ],
+     "note": {
+      "zh": "im（不）+ pond（称重）+ able：无法称量。",
+      "ja": "im（否定）+ pond（量る）+ able：量ることができない。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mit",
+   "title_zh": "词根 -mit- / -miss-：送；放",
+   "title_ja": "語根 -mit- / -miss-：送る・放つ",
+   "words": [
+    {
+     "w": "submissive",
+     "pos": "adj.",
+     "ipa": "/səbˈmɪsɪv/",
+     "zh": "顺从的；服从的",
+     "ja": "従順な",
+     "ex": "He was too submissive to challenge the unfair decision.",
+     "ex_zh": "他太顺从了，没有对这个不公平的决定提出异议。",
+     "ex_ja": "彼は従順すぎて、不公平な決定に異議を唱えなかった。",
+     "parts": [
+      [
+       "sub-",
+       "在下",
+       "下に"
+      ],
+      [
+       "miss",
+       "送；放",
+       "送る；放つ"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "submit (v.)",
+       "提交；服从",
+       "提出する；服従する"
+      ],
+      [
+       "submission (n.)",
+       "提交",
+       "提出"
+      ]
+     ],
+     "note": {
+      "zh": "sub（下）+ miss（放）：把自己放在下位。",
+      "ja": "sub（下に）+ miss（放つ）：自分を下に置く。"
+     }
+    },
+    {
+     "w": "promissory",
+     "pos": "adj.",
+     "ipa": "/ˈprɑːməsɔːri/",
+     "zh": "承诺的；约定付款的",
+     "ja": "約束の；支払約束の",
+     "ex": "She signed a promissory note for the equipment loan.",
+     "ex_zh": "她为设备贷款签署了一张本票。",
+     "ex_ja": "彼女は機器ローンのために約束手形に署名した。",
+     "parts": [
+      [
+       "pro-",
+       "向前",
+       "前へ"
+      ],
+      [
+       "miss",
+       "送；放",
+       "送る；放つ"
+      ],
+      [
+       "-ory",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "promise (n./v.)",
+       "承诺",
+       "約束；約束する"
+      ],
+      [
+       "promissory note",
+       "本票",
+       "約束手形"
+      ]
+     ],
+     "note": {
+      "zh": "pro（向前）+ miss（送出）：把话先送出去，即承诺。",
+      "ja": "pro（前へ）+ miss（送る）：言葉を先に出す、つまり約束。"
+     }
+    },
+    {
+     "w": "missive",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪv/",
+     "zh": "信函；公文",
+     "ja": "書簡；公式文書",
+     "ex": "The director sent a lengthy missive to all department heads.",
+     "ex_zh": "主管给所有部门负责人发了一封长信。",
+     "ex_ja": "責任者は全部門長に長い書簡を送った。",
+     "parts": [
+      [
+       "miss",
+       "送",
+       "送る"
+      ],
+      [
+       "-ive",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "message (n.)",
+       "消息",
+       "メッセージ"
+      ],
+      [
+       "official missive",
+       "正式公函",
+       "公式の書簡"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 mittere“送”，missive 即“被送出的东西”，信件。",
+      "ja": "ラテン語 mittere「送る」。missive は「送られたもの」、つまり手紙。"
+     }
+    },
+    {
+     "w": "missionary",
+     "pos": "n.",
+     "ipa": "/ˈmɪʃəneri/",
+     "zh": "传教士；使命感强的人",
+     "ja": "宣教師；使命感を持つ人",
+     "ex": "The founder acted like a missionary for sustainable packaging.",
+     "ex_zh": "创始人像传道者一样倡导可持续包装。",
+     "ex_ja": "創業者は持続可能な包装の伝道者のように振る舞った。",
+     "parts": [
+      [
+       "miss",
+       "送",
+       "送る"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-ary",
+       "……的人",
+       "〜する人"
+      ]
+     ],
+     "forms": [
+      [
+       "mission (n.)",
+       "使命；任务",
+       "使命；任務"
+      ],
+      [
+       "missionary zeal",
+       "传教般的热忱",
+       "宣教師のような熱意"
+      ]
+     ],
+     "note": {
+      "zh": "miss（送）：被“派遣出去”的人。",
+      "ja": "miss（送る）：派遣される人。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trait",
+   "title_zh": "主题：职场态度与行事风格",
+   "title_ja": "テーマ：職場での態度と仕事ぶり",
+   "words": [
+    {
+     "w": "careless",
+     "pos": "adj.",
+     "ipa": "/ˈkɛrləs/",
+     "zh": "粗心的；草率的",
+     "ja": "不注意な；軽率な",
+     "ex": "A careless typo changed the price on the contract.",
+     "ex_zh": "一个粗心的拼写错误改变了合同上的价格。",
+     "ex_ja": "不注意な誤字のせいで契約書の価格が変わってしまった。",
+     "parts": [
+      [
+       "care",
+       "关心；小心",
+       "注意"
+      ],
+      [
+       "-less",
+       "没有",
+       "〜のない"
+      ]
+     ],
+     "forms": [
+      [
+       "carelessly (adv.)",
+       "粗心地",
+       "不注意に"
+      ],
+      [
+       "careless mistake",
+       "粗心的错误",
+       "不注意なミス"
+      ]
+     ],
+     "note": {
+      "zh": "care（小心）+ -less（没有）：缺少小心。",
+      "ja": "care（注意）+ -less（〜のない）：注意が足りない。"
+     }
+    },
+    {
+     "w": "reckless",
+     "pos": "adj.",
+     "ipa": "/ˈrɛkləs/",
+     "zh": "鲁莽的；不顾后果的",
+     "ja": "無謀な",
+     "ex": "The board rejected the reckless expansion plan.",
+     "ex_zh": "董事会否决了这个鲁莽的扩张计划。",
+     "ex_ja": "取締役会は無謀な拡大計画を却下した。",
+     "parts": [],
+     "forms": [
+      [
+       "recklessly (adv.)",
+       "鲁莽地",
+       "無謀に"
+      ],
+      [
+       "reckless driving",
+       "鲁莽驾驶",
+       "無謀運転"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分（reck 是古英语词，意为“关心”，现已少用）。注意 reckless ≠ reckon（估算）。",
+      "ja": "信頼できる語根分解はない（reck は古英語で「気にかける」、今はほぼ使われない）。reckless は reckon（見積もる）とは別。"
+     }
+    },
+    {
+     "w": "cautious",
+     "pos": "adj.",
+     "ipa": "/ˈkɔːʃəs/",
+     "zh": "谨慎的；小心的",
+     "ja": "慎重な；用心深い",
+     "ex": "Investors remain cautious about the new market.",
+     "ex_zh": "投资者对这个新市场仍持谨慎态度。",
+     "ex_ja": "投資家は新市場に対して慎重な姿勢を保っている。",
+     "parts": [
+      [
+       "caut",
+       "当心",
+       "用心する"
+      ],
+      [
+       "-ious",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "caution (n.)",
+       "小心",
+       "用心"
+      ],
+      [
+       "cautiously optimistic",
+       "谨慎乐观",
+       "慎重ながら楽観的"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 cavere“当心”的过去分词 cautus。",
+      "ja": "ラテン語 cavere「用心する」の過去分詞 cautus から。"
+     }
+    },
+    {
+     "w": "wary",
+     "pos": "adj.",
+     "ipa": "/ˈwɛri/",
+     "zh": "警惕的；谨慎的",
+     "ja": "用心深い；警戒している",
+     "ex": "Customers are wary of emails asking for passwords.",
+     "ex_zh": "顾客对索要密码的邮件保持警惕。",
+     "ex_ja": "顧客はパスワードを求めるメールを警戒している。",
+     "parts": [],
+     "forms": [
+      [
+       "be wary of",
+       "提防",
+       "〜を警戒する"
+      ],
+      [
+       "warily (adv.)",
+       "警惕地",
+       "用心深く"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，本族词（古英语 wær“当心”）。",
+      "ja": "信頼できる語根分解はない。古英語 wær「用心深い」の本族語。"
+     }
+    },
+    {
+     "w": "alert",
+     "pos": "adj.",
+     "ipa": "/əˈlɝːt/",
+     "zh": "警觉的；机敏的",
+     "ja": "機敏な；警戒している",
+     "ex": "Drivers must stay alert during long night shifts.",
+     "ex_zh": "司机在长时间夜班期间必须保持警觉。",
+     "ex_ja": "運転手は長い夜勤の間、注意を怠ってはならない。",
+     "parts": [],
+     "forms": [
+      [
+       "on the alert",
+       "保持警戒",
+       "警戒して"
+      ],
+      [
+       "alert A to B",
+       "提醒 A 注意 B",
+       "AにBを知らせる"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，来自意大利语 all'erta“到瞭望塔上”。",
+      "ja": "信頼できる語根分解はない。イタリア語 all'erta「見張り台へ」から。"
+     }
+    },
+    {
+     "w": "mindful",
+     "pos": "adj.",
+     "ipa": "/ˈmaɪndfəl/",
+     "zh": "注意到的；留心的",
+     "ja": "心に留めている",
+     "ex": "Please be mindful of the noise in the shared office.",
+     "ex_zh": "请注意共用办公室里的噪音。",
+     "ex_ja": "共用オフィスでは騒音に気を配ってください。",
+     "parts": [
+      [
+       "mind",
+       "心；留意",
+       "心；気にかける"
+      ],
+      [
+       "-ful",
+       "充满",
+       "〜に満ちた"
+      ]
+     ],
+     "forms": [
+      [
+       "mindful of",
+       "留意",
+       "〜に留意して"
+      ],
+      [
+       "mindfulness (n.)",
+       "正念",
+       "マインドフルネス"
+      ]
+     ],
+     "note": {
+      "zh": "mind（留心）+ -ful（充满）。",
+      "ja": "mind（気にかける）+ -ful（満ちた）。"
+     }
+    },
+    {
+     "w": "oblivious",
+     "pos": "adj.",
+     "ipa": "/əˈblɪviəs/",
+     "zh": "没注意到的；浑然不觉的",
+     "ja": "気づいていない",
+     "ex": "He was oblivious to the changes in the schedule.",
+     "ex_zh": "他对日程的变动浑然不觉。",
+     "ex_ja": "彼は日程の変更に気づいていなかった。",
+     "parts": [
+      [
+       "ob-",
+       "朝向；遮盖",
+       "〜に向かって；覆う"
+      ],
+      [
+       "liv",
+       "忘却",
+       "忘れる"
+      ],
+      [
+       "-ious",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "oblivious to",
+       "没留意",
+       "〜に気づかない"
+      ],
+      [
+       "oblivion (n.)",
+       "遗忘",
+       "忘却"
+      ]
+     ],
+     "note": {
+      "zh": "来自拉丁语 oblivisci“忘记”。⚠️ 与 live（活）无关。",
+      "ja": "ラテン語 oblivisci「忘れる」から。⚠️ live（生きる）とは無関係。"
+     }
+    },
+    {
+     "w": "naive",
+     "pos": "adj.",
+     "ipa": "/naɪˈiːv/",
+     "zh": "天真的；缺乏经验的",
+     "ja": "世間知らずな；単純な",
+     "ex": "It would be naive to expect a quick agreement.",
+     "ex_zh": "指望快速达成协议未免太天真。",
+     "ex_ja": "早期の合意を期待するのは甘い。",
+     "parts": [],
+     "forms": [
+      [
+       "naively (adv.)",
+       "天真地",
+       "素朴に"
+      ],
+      [
+       "naivety (n.)",
+       "天真",
+       "世間知らず"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分。来自法语 naïve，源自拉丁语 nativus“天生的”。",
+      "ja": "信頼できる語根分解はない。フランス語 naïve から。ラテン語 nativus「生まれつきの」が源。"
+     }
+    },
+    {
+     "w": "pragmatic",
+     "pos": "adj.",
+     "ipa": "/præɡˈmætɪk/",
+     "zh": "务实的；实用主义的",
+     "ja": "実際的；実用的な",
+     "ex": "We took a pragmatic approach and fixed the biggest problems first.",
+     "ex_zh": "我们采取务实的做法，先解决最大的问题。",
+     "ex_ja": "私たちは実際的な方法で、まず最大の問題から片づけた。",
+     "parts": [],
+     "forms": [
+      [
+       "pragmatism (n.)",
+       "实用主义",
+       "実用主義"
+      ],
+      [
+       "pragmatic solution",
+       "务实的解决方案",
+       "現実的な解決策"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分。来自希腊语 pragma“行动、事务”。",
+      "ja": "信頼できる語根分解はない。ギリシア語 pragma「行為・事柄」から。"
+     }
+    },
+    {
+     "w": "resourceful",
+     "pos": "adj.",
+     "ipa": "/rɪˈsɔːrsfəl/",
+     "zh": "足智多谋的；善于应变的",
+     "ja": "機転が利く；やり繰り上手な",
+     "ex": "A resourceful assistant found a cheaper venue within an hour.",
+     "ex_zh": "一位足智多谋的助理一小时内就找到了更便宜的场地。",
+     "ex_ja": "機転の利くアシスタントが1時間以内にもっと安い会場を見つけた。",
+     "parts": [
+      [
+       "re-",
+       "再",
+       "再び"
+      ],
+      [
+       "source",
+       "涌出",
+       "湧き出る"
+      ],
+      [
+       "-ful",
+       "充满",
+       "〜に満ちた"
+      ]
+     ],
+     "forms": [
+      [
+       "resource (n.)",
+       "资源",
+       "資源"
+      ],
+      [
+       "resourcefulness (n.)",
+       "应变能力",
+       "機転"
+      ]
+     ],
+     "note": {
+      "zh": "resource（资源）+ -ful：善于找到办法。",
+      "ja": "resource（資源）+ -ful：手立てを見つけるのがうまい。"
+     }
+    },
+    {
+     "w": "enthusiastic",
+     "pos": "adj.",
+     "ipa": "/ɪnˌθuːziˈæstɪk/",
+     "zh": "热情的；热心的",
+     "ja": "熱心な；熱狂的な",
+     "ex": "The team was enthusiastic about the new training program.",
+     "ex_zh": "团队对新的培训项目充满热情。",
+     "ex_ja": "チームは新しい研修プログラムに熱心だった。",
+     "parts": [
+      [
+       "en-",
+       "在……之中",
+       "〜の中に"
+      ],
+      [
+       "the",
+       "神",
+       "神"
+      ],
+      [
+       "-ic",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "enthusiasm (n.)",
+       "热情",
+       "熱意"
+      ],
+      [
+       "enthusiastically (adv.)",
+       "热情地",
+       "熱心に"
+      ]
+     ],
+     "note": {
+      "zh": "希腊语 entheos“神在心中”，指受神灵激励而热情。",
+      "ja": "ギリシア語 entheos「神が内にある」。熱意に満ちた状態。"
+     }
+    },
+    {
+     "w": "reluctant",
+     "pos": "adj.",
+     "ipa": "/rɪˈlʌktənt/",
+     "zh": "不情愿的",
+     "ja": "気が進まない",
+     "ex": "Some staff were reluctant to try the new system.",
+     "ex_zh": "一些员工不愿尝试新系统。",
+     "ex_ja": "一部の社員は新システムを試すのに乗り気でなかった。",
+     "parts": [
+      [
+       "re-",
+       "相反；回",
+       "逆らって"
+      ],
+      [
+       "luct",
+       "挣扎；抵抗",
+       "もがく"
+      ],
+      [
+       "-ant",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "reluctantly (adv.)",
+       "不情愿地",
+       "しぶしぶ"
+      ],
+      [
+       "be reluctant to",
+       "不愿意做",
+       "〜したがらない"
+      ]
+     ],
+     "note": {
+      "zh": "re（反）+ luct（挣扎）：向后顶着，不想做。",
+      "ja": "re（逆らって）+ luct（もがく）：抵抗する、気が進まない。"
+     }
+    },
+    {
+     "w": "indifferent",
+     "pos": "adj.",
+     "ipa": "/ɪnˈdɪfrənt/",
+     "zh": "漠不关心的；冷淡的",
+     "ja": "無関心な",
+     "ex": "The customer seemed indifferent to the discount offer.",
+     "ex_zh": "顾客对折扣优惠似乎无动于衷。",
+     "ex_ja": "顧客は割引の提案に無関心のようだった。",
+     "parts": [
+      [
+       "in-",
+       "不",
+       "否定"
+      ],
+      [
+       "dif-",
+       "分开",
+       "離れて"
+      ],
+      [
+       "fer",
+       "携带",
+       "運ぶ"
+      ],
+      [
+       "-ent",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "indifference (n.)",
+       "冷漠",
+       "無関心"
+      ],
+      [
+       "indifferent to",
+       "对……不在乎",
+       "〜に無関心な"
+      ]
+     ],
+     "note": {
+      "zh": "in（不）+ differ（有差别）：觉得没什么差别，所以不在乎。",
+      "ja": "in（否定）+ differ（違う）：違いを感じない、つまり無関心。"
+     }
+    },
+    {
+     "w": "eager",
+     "pos": "adj.",
+     "ipa": "/ˈiːɡɚ/",
+     "zh": "渴望的；热切的",
+     "ja": "熱心な；切望して",
+     "ex": "The interns are eager to learn from senior engineers.",
+     "ex_zh": "实习生渴望向资深工程师学习。",
+     "ex_ja": "インターンは先輩エンジニアから学びたがっている。",
+     "parts": [],
+     "forms": [
+      [
+       "eagerly (adv.)",
+       "热切地",
+       "熱心に"
+      ],
+      [
+       "be eager to",
+       "渴望做",
+       "〜したくてたまらない"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分。来自拉丁语 acer“尖锐的”，经古法语传入。",
+      "ja": "信頼できる語根分解はない。ラテン語 acer「鋭い」が古フランス語を経て入った。"
+     }
+    },
+    {
+     "w": "thorough",
+     "pos": "adj.",
+     "ipa": "/ˈθɝːoʊ/",
+     "zh": "彻底的；周密的",
+     "ja": "徹底的な；入念な",
+     "ex": "A thorough inspection found no defects in the batch.",
+     "ex_zh": "一次彻底的检查没有发现这批产品有缺陷。",
+     "ex_ja": "徹底的な検査でも、そのロットに欠陥は見つからなかった。",
+     "parts": [],
+     "forms": [
+      [
+       "thoroughly (adv.)",
+       "彻底地",
+       "徹底的に"
+      ],
+      [
+       "thorough review",
+       "全面审查",
+       "徹底的な見直し"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分。thorough 是 through 的古英语变体（“穿透到底”）。",
+      "ja": "信頼できる語根分解はない。thorough は through の古い変形（「最後まで通す」）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "scope",
+   "title_zh": "主题：范围、位置与业务状态",
+   "title_ja": "テーマ：範囲・位置・業務の状態",
+   "words": [
+    {
+     "w": "proximity",
+     "pos": "n.",
+     "ipa": "/prɑːkˈsɪməti/",
+     "zh": "接近；邻近",
+     "ja": "近接；近さ",
+     "ex": "The office's proximity to the station attracts job applicants.",
+     "ex_zh": "办公室离车站近，吸引了不少求职者。",
+     "ex_ja": "オフィスが駅に近いため、応募者が集まる。",
+     "parts": [
+      [
+       "prox",
+       "最近的",
+       "最も近い"
+      ],
+      [
+       "-imity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "in close proximity",
+       "非常靠近",
+       "すぐ近くに"
+      ],
+      [
+       "proximity to",
+       "靠近……",
+       "〜への近さ"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 proximus“最近的”。",
+      "ja": "ラテン語 proximus「最も近い」。"
+     }
+    },
+    {
+     "w": "vicinity",
+     "pos": "n.",
+     "ipa": "/vəˈsɪnəti/",
+     "zh": "附近；周边地区",
+     "ja": "付近；近隣",
+     "ex": "There are three hotels in the vicinity of the venue.",
+     "ex_zh": "会场附近有三家酒店。",
+     "ex_ja": "会場の近くにはホテルが3軒ある。",
+     "parts": [
+      [
+       "vic",
+       "村落；邻里",
+       "村；近所"
+      ],
+      [
+       "-inity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "in the vicinity of",
+       "在……附近",
+       "〜の近くに"
+      ],
+      [
+       "vicinity map",
+       "周边地图",
+       "周辺地図"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 vicinus“邻居的”，来自 vicus“街区、村落”。",
+      "ja": "ラテン語 vicinus「隣の」。vicus「村・街区」から。"
+     }
+    },
+    {
+     "w": "periphery",
+     "pos": "n.",
+     "ipa": "/pəˈrɪfəri/",
+     "zh": "外围；边缘",
+     "ja": "周辺；外縁",
+     "ex": "New factories are being built on the periphery of the city.",
+     "ex_zh": "新工厂正在城市外围兴建。",
+     "ex_ja": "新しい工場が市の外縁部に建設されている。",
+     "parts": [
+      [
+       "peri-",
+       "周围",
+       "周囲に"
+      ],
+      [
+       "pher",
+       "携带；转",
+       "運ぶ；回る"
+      ]
+     ],
+     "forms": [
+      [
+       "peripheral (adj.)",
+       "外围的",
+       "周辺の"
+      ],
+      [
+       "on the periphery",
+       "在边缘",
+       "周縁部で"
+      ]
+     ],
+     "note": {
+      "zh": "希腊语 peri（周围）+ pherein（携带）：绕一圈的边界。",
+      "ja": "ギリシア語 peri（周囲）+ pherein（運ぶ）：ぐるりと囲む境界。"
+     }
+    },
+    {
+     "w": "boundary",
+     "pos": "n.",
+     "ipa": "/ˈbaʊndri/",
+     "zh": "边界；界限",
+     "ja": "境界；限界",
+     "ex": "The contract sets clear boundaries for each party's duties.",
+     "ex_zh": "合同为各方的职责划定了明确的界限。",
+     "ex_ja": "契約は各当事者の義務の範囲を明確に定めている。",
+     "parts": [],
+     "forms": [
+      [
+       "set boundaries",
+       "划定界限",
+       "境界を設ける"
+      ],
+      [
+       "boundary line",
+       "界线",
+       "境界線"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，来自中世纪拉丁语 bodina“界标”。",
+      "ja": "信頼できる語根分解はない。中世ラテン語 bodina「境界標」から。"
+     }
+    },
+    {
+     "w": "territory",
+     "pos": "n.",
+     "ipa": "/ˈtɛrətɔːri/",
+     "zh": "区域；销售辖区",
+     "ja": "領域；担当地域",
+     "ex": "She manages the sales territory covering western Japan.",
+     "ex_zh": "她负责覆盖日本西部的销售区域。",
+     "ex_ja": "彼女は西日本をカバーする販売地域を担当している。",
+     "parts": [
+      [
+       "terr",
+       "土地",
+       "土地"
+      ],
+      [
+       "-itory",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "sales territory",
+       "销售区域",
+       "販売地域"
+      ],
+      [
+       "territorial (adj.)",
+       "领土的",
+       "領土の"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 terra“土地”。",
+      "ja": "ラテン語 terra「土地」。"
+     }
+    },
+    {
+     "w": "proportion",
+     "pos": "n.",
+     "ipa": "/prəˈpɔːrʃən/",
+     "zh": "比例；部分",
+     "ja": "割合；釣り合い",
+     "ex": "A large proportion of our revenue comes from repeat customers.",
+     "ex_zh": "我们收入的很大一部分来自回头客。",
+     "ex_ja": "当社の収益の大部分はリピーターから得ている。",
+     "parts": [
+      [
+       "pro-",
+       "为了",
+       "のために"
+      ],
+      [
+       "portion",
+       "部分",
+       "部分"
+      ]
+     ],
+     "forms": [
+      [
+       "a large proportion of",
+       "……的大部分",
+       "〜の大部分"
+      ],
+      [
+       "in proportion to",
+       "与……成比例",
+       "〜に比例して"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 pro portione“按份额”。",
+      "ja": "ラテン語 pro portione「割り当てに応じて」。"
+     }
+    },
+    {
+     "w": "percentage",
+     "pos": "n.",
+     "ipa": "/pɚˈsɛntɪdʒ/",
+     "zh": "百分比；比率",
+     "ja": "パーセンテージ；割合",
+     "ex": "A small percentage of orders were returned last quarter.",
+     "ex_zh": "上季度有一小部分订单被退货。",
+     "ex_ja": "前四半期は注文の一部が返品された。",
+     "parts": [
+      [
+       "per",
+       "每",
+       "〜につき"
+      ],
+      [
+       "cent",
+       "百",
+       "百"
+      ],
+      [
+       "-age",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "percent (n.)",
+       "百分之",
+       "パーセント"
+      ],
+      [
+       "percentage of",
+       "……的比例",
+       "〜の割合"
+      ]
+     ],
+     "note": {
+      "zh": "per（每）+ cent（百）：每一百中的份数。",
+      "ja": "per（〜につき）+ cent（百）：百につきいくつか。"
+     }
+    },
+    {
+     "w": "accelerate",
+     "pos": "v.",
+     "ipa": "/əkˈsɛləreɪt/",
+     "zh": "加速；加快",
+     "ja": "加速する；早める",
+     "ex": "We hired extra staff to accelerate the project.",
+     "ex_zh": "我们增聘了人手来加快项目进度。",
+     "ex_ja": "プロジェクトを早めるために追加の人員を雇った。",
+     "parts": [
+      [
+       "ac-",
+       "向着",
+       "〜へ"
+      ],
+      [
+       "celer",
+       "快速",
+       "速い"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "acceleration (n.)",
+       "加速",
+       "加速"
+      ],
+      [
+       "accelerated schedule",
+       "提前的日程",
+       "前倒しの日程"
+      ]
+     ],
+     "note": {
+      "zh": "ac（向着）+ celer（快）+ ate：使变快。",
+      "ja": "ac（〜へ）+ celer（速い）+ ate：速くする。"
+     }
+    },
+    {
+     "w": "linger",
+     "pos": "v.",
+     "ipa": "/ˈlɪŋɡɚ/",
+     "zh": "逗留；迟迟不去",
+     "ja": "長引く；ぐずぐずする",
+     "ex": "Concerns about supply shortages still linger among buyers.",
+     "ex_zh": "买家对供应短缺的担忧仍未消散。",
+     "ex_ja": "買い手の間で供給不足への懸念がまだ残っている。",
+     "parts": [],
+     "forms": [
+      [
+       "linger on",
+       "持续",
+       "長引く"
+      ],
+      [
+       "lingering (adj.)",
+       "挥之不去的",
+       "いつまでも残る"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，本族词（古英语 lengan“拖延”）。",
+      "ja": "信頼できる語根分解はない。古英語 lengan「遅らせる」の本族語。"
+     }
+    },
+    {
+     "w": "stall",
+     "pos": "v.",
+     "ipa": "/stɔːl/",
+     "zh": "熄火；停滞；拖延",
+     "ja": "止まる；行き詰まる",
+     "ex": "Contract negotiations stalled over the payment terms.",
+     "ex_zh": "合同谈判因付款条件而陷入僵局。",
+     "ex_ja": "契約交渉は支払条件をめぐって行き詰まった。",
+     "parts": [],
+     "forms": [
+      [
+       "stall for time",
+       "拖延时间",
+       "時間稼ぎをする"
+      ],
+      [
+       "talks stall",
+       "谈判陷入僵局",
+       "交渉が行き詰まる"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，本族词（原指“马厩”，引申为“停住”）。",
+      "ja": "信頼できる語根分解はない。本族語（もとは「馬小屋」、そこから「止まる」）。"
+     }
+    },
+    {
+     "w": "idle",
+     "pos": "adj.",
+     "ipa": "/ˈaɪdəl/",
+     "zh": "闲置的；空闲的",
+     "ja": "使われていない；暇な",
+     "ex": "Several machines sat idle during the power outage.",
+     "ex_zh": "停电期间好几台机器闲置着。",
+     "ex_ja": "停電中、数台の機械が稼働していなかった。",
+     "parts": [],
+     "forms": [
+      [
+       "idle time",
+       "闲置时间",
+       "遊休時間"
+      ],
+      [
+       "idle capacity",
+       "闲置产能",
+       "遊休設備"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，本族词（古英语 īdel“空的”）。",
+      "ja": "信頼できる語根分解はない。古英語 īdel「空の」の本族語。"
+     }
+    },
+    {
+     "w": "dormant",
+     "pos": "adj.",
+     "ipa": "/ˈdɔːrmənt/",
+     "zh": "休眠的；暂停的",
+     "ja": "休止中の；眠っている",
+     "ex": "The dormant account will be closed after twelve months.",
+     "ex_zh": "休眠账户在十二个月后将被注销。",
+     "ex_ja": "休眠口座は12か月後に閉鎖される。",
+     "parts": [
+      [
+       "dorm",
+       "睡",
+       "眠る"
+      ],
+      [
+       "-ant",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "dormant account",
+       "休眠账户",
+       "休眠口座"
+      ],
+      [
+       "lie dormant",
+       "处于休眠",
+       "眠ったままである"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 dormire“睡觉”。dormitory（宿舍）同源。",
+      "ja": "ラテン語 dormire「眠る」。dormitory（寮）と同源。"
+     }
+    },
+    {
+     "w": "latent",
+     "pos": "adj.",
+     "ipa": "/ˈleɪtənt/",
+     "zh": "潜在的；潜伏的",
+     "ja": "潜在的な",
+     "ex": "The survey revealed latent demand for smaller packages.",
+     "ex_zh": "调查显示出对小包装的潜在需求。",
+     "ex_ja": "調査で小分けパッケージへの潜在的な需要が明らかになった。",
+     "parts": [
+      [
+       "lat",
+       "隐藏",
+       "隠れる"
+      ],
+      [
+       "-ent",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "latent demand",
+       "潜在需求",
+       "潜在需要"
+      ],
+      [
+       "latency (n.)",
+       "潜伏；延迟",
+       "潜伏；遅延"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 latere“藏起来”。",
+      "ja": "ラテン語 latere「隠れている」。"
+     }
+    },
+    {
+     "w": "redundant",
+     "pos": "adj.",
+     "ipa": "/rɪˈdʌndənt/",
+     "zh": "多余的；被裁的",
+     "ja": "余分な；冗長な；余剰人員の",
+     "ex": "Several redundant steps were removed from the approval process.",
+     "ex_zh": "审批流程中去掉了几个多余的步骤。",
+     "ex_ja": "承認プロセスから余分な手順がいくつか削除された。",
+     "parts": [
+      [
+       "red-",
+       "再",
+       "再び"
+      ],
+      [
+       "und",
+       "波浪；涌",
+       "波打つ"
+      ],
+      [
+       "-ant",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "redundancy (n.)",
+       "冗余；裁员",
+       "冗長；人員整理"
+      ],
+      [
+       "redundant staff",
+       "冗员",
+       "余剰人員"
+      ]
+     ],
+     "note": {
+      "zh": "re（再）+ und（涌）：一再涌出，溢出，即多余。",
+      "ja": "re（再び）+ und（波打つ）：あふれる、つまり余分。"
+     }
+    },
+    {
+     "w": "antiquated",
+     "pos": "adj.",
+     "ipa": "/ˈæntɪkweɪtɪd/",
+     "zh": "陈旧的；过时的",
+     "ja": "時代遅れの",
+     "ex": "The antiquated filing system slowed down every request.",
+     "ex_zh": "陈旧的归档系统拖慢了每一项请求。",
+     "ex_ja": "時代遅れの書類管理システムがあらゆる依頼を遅らせた。",
+     "parts": [
+      [
+       "anti",
+       "古老的",
+       "古い"
+      ],
+      [
+       "-quate",
+       "动词后缀",
+       "動詞語尾"
+      ],
+      [
+       "-ed",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "antique (adj./n.)",
+       "古老的；古董",
+       "古い；骨董品"
+      ],
+      [
+       "antiquated equipment",
+       "老旧设备",
+       "旧式の設備"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 antiquus“古老的”（antique 同源）。",
+      "ja": "ラテン語 antiquus「古い」。antique と同源。"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -10145,6 +10145,358 @@
      "src": "site+ep32"
     }
    ]
+  },
+  "59": {
+   "date": "2026-12-01",
+   "focus_zh": "考后轻复习：Part 5 复习 8 题 + Part 7 两篇",
+   "focus_ja": "試験後の軽い復習：Part 5 復習8問＋Part 7 の2題",
+   "grammar": [
+    {
+     "id": "T3-Q106",
+     "label": "Test 3 · Q106",
+     "test": 3,
+     "no": 106,
+     "part": 5,
+     "q": "The forms are ------- on our Web site and can be downloaded at your convenience.",
+     "options": [
+      "available",
+      "availability",
+      "availabilities",
+      "availableness"
+     ],
+     "answer": "A",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "be 动词后的表语 → 形容词 available",
+     "tip_ja": "be 動詞の後の補語 → 形容詞 available",
+     "src": "ep51",
+     "exp_zh": "be 动词 are 后作表语，且与 can be downloaded 并列描述表格的状态，需要形容词 available（可获得的），选 (A)。",
+     "exp_ja": "be 動詞の後の補語で、書類の状態を表す形容詞 available（入手できる）が正解 (A)。",
+     "vocab_zh": [
+      "at your convenience 在您方便时"
+     ],
+     "vocab_ja": [
+      "at your convenience ご都合のよいときに"
+     ]
+    },
+    {
+     "id": "T3-Q129",
+     "label": "Test 3 · Q129",
+     "test": 3,
+     "no": 129,
+     "part": 5,
+     "q": "After participating in many ------- structured debates, the political candidates appreciated a more relaxed group interview.",
+     "options": [
+      "high",
+      "higher",
+      "highly",
+      "highest"
+     ],
+     "answer": "C",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "副词修饰分词形容词 structured → highly",
+     "tip_ja": "副詞が分詞形容詞 structured を修飾 → highly",
+     "src": "ep51",
+     "exp_zh": "空格修饰过去分词（形容词）structured，需要副词 highly（高度地），选 (C)。",
+     "exp_ja": "形容詞化した過去分詞 structured を修飾する副詞 highly (C)。",
+     "vocab_zh": [
+      "highly structured 高度程式化的",
+      "candidate 候选人"
+     ],
+     "vocab_ja": [
+      "highly structured 型にはまった",
+      "candidate 候補者"
+     ]
+    },
+    {
+     "id": "T1-Q106",
+     "label": "Test 1 · Q106",
+     "test": 1,
+     "no": 106,
+     "part": 5,
+     "q": "City officials reported that the renovations to the public library have progressed -------.",
+     "options": [
+      "steadiest",
+      "steadiness",
+      "steady",
+      "steadily"
+     ],
+     "answer": "D",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "不及物动词后 → 副词 steadily",
+     "tip_ja": "自動詞の後 → 副詞 steadily",
+     "src": "ep51",
+     "exp_zh": "空格修饰不及物动词 have progressed，需要副词 steadily（稳步地），D正确。steadiest 是形容词最高级，steadiness 是名词，steady 是形容词。",
+     "exp_ja": "空所は自動詞 have progressed を修飾するので、副詞 steadily（着実に）が必要。Dが正解。steadiest は形容詞の最上級、steadiness は名詞、steady は形容詞。",
+     "vocab_zh": "official 官员；renovation 翻修；progress 进展",
+     "vocab_ja": "official 当局者；renovation 改修；progress 進捗する"
+    },
+    {
+     "id": "T1-Q115",
+     "label": "Test 1 · Q115",
+     "test": 1,
+     "no": 115,
+     "part": 5,
+     "q": "Following an ------- break of ten years, the band The Myth Riders will resume its live shows.",
+     "options": [
+      "extend",
+      "extended",
+      "extension",
+      "extending"
+     ],
+     "answer": "B",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "分词形容词 extended：an + 形容词 + break",
+     "tip_ja": "分詞形容詞 extended：an + 形容詞 + break",
+     "src": "ep51",
+     "exp_zh": "冠词 an 与名词 break 之间需要形容词，extended“长期的、延长的”，B正确。extend 是动词，extension 是名词，extending 是现在分词（表主动“正在延长”，不合语义）。",
+     "exp_ja": "冠詞 an と名詞 break の間には形容詞が必要。extended「長期の、延長された」が正解でB。extend は動詞、extension は名詞、extending は現在分詞（「延長している」という能動の意味になり文意に合わない）。",
+     "vocab_zh": "following 在…之后；break 中断，休息；resume 恢复",
+     "vocab_ja": "following ～の後で；break 中断、休止；resume 再開する"
+    },
+    {
+     "id": "T1-Q123",
+     "label": "Test 1 · Q123",
+     "test": 1,
+     "no": 123,
+     "part": 5,
+     "q": "The delivery company has ------- experienced delays when transporting goods from the factory in Newcastle.",
+     "options": [
+      "occasioned",
+      "occasional",
+      "occasionally",
+      "occasioning"
+     ],
+     "answer": "C",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "has + 副词 + 过去分词 → occasionally",
+     "tip_ja": "has + 副詞 + 過去分詞 → occasionally",
+     "src": "ep51",
+     "exp_zh": "has 与过去分词 experienced 之间（完成时中间）放副词，occasionally“偶尔”，C正确。occasional 是形容词，occasioned/occasioning 是动词形式。",
+     "exp_ja": "has と過去分詞 experienced の間（完了形の間）には副詞が入るので、occasionally「時折」が正解でC。occasional は形容詞、occasioned/occasioning は動詞の形。",
+     "vocab_zh": "experience delays 遭遇延误；transport goods 运输货物",
+     "vocab_ja": "experience delays 遅延に見舞われる；transport goods 商品を輸送する"
+    },
+    {
+     "id": "T2-Q108",
+     "label": "Test 2 · Q108",
+     "test": 2,
+     "no": 108,
+     "part": 5,
+     "q": "Reno is becoming a ------- place for technology companies to establish their headquarters.",
+     "options": [
+      "popular",
+      "popularity",
+      "popularly",
+      "popularize"
+     ],
+     "answer": "A",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "a + 形容词 + 名词 place → popular",
+     "tip_ja": "a + 形容詞 + 名詞 place → popular",
+     "src": "ep51",
+     "exp_zh": "Test 2 第108题，和上一题同一个位置。空格在冠词 a 和名词 place 之间，要形容词，选A popular，“受欢迎的”。意思是：里诺正在成为科技公司设立总部的热门地点。B popularity 是名词“受欢迎程度”，C popularly 是副词，D popularize 是动词“使普及”。词尾帮你判断词性：ity 多是名词，ly 多是副词，ize 多是动词。",
+     "exp_ja": "Test 2 第108問は前の問題と同じ位置です。空所は冠詞 a と名詞 place の間なので形容詞が必要で、正解はA popular「人気のある」です。意味は「リノは、テクノロジー企業が本社を置く人気の場所になりつつある」。B popularity は名詞「人気」、C popularly は副詞、D popularize は動詞「普及させる」です。語尾が品詞を見分けるヒントになります。ity は名詞、ly は副詞、ize は動詞であることが多いです。"
+    },
+    {
+     "id": "T2-Q126",
+     "label": "Test 2 · Q126",
+     "test": 2,
+     "no": 126,
+     "part": 5,
+     "q": "Our consultants agree that a steep initial discount will provide enough ------- for customers to join the shopping club.",
+     "options": [
+      "motivate",
+      "motivation",
+      "motivates",
+      "motivator"
+     ],
+     "answer": "B",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "enough + 不可数名词 motivation",
+     "tip_ja": "enough + 不可算名詞 motivation",
+     "src": "ep51",
+     "exp_zh": "Test 2 第126题。空格前面是 provide enough，enough 后面接名词，表示“足够的什么”，再后面是 for customers to join，“让顾客加入”。名词有两个：B motivation“动力、积极性”和D motivator“激励者、激励因素”。motivator 是可数名词，单数前面需要冠词，而且意思是人或东西；这里说的是“足够的动力”，用不可数名词 motivation，选B。意思是：我们的顾问都认为，开头给一个大幅折扣，会给顾客足够的动力加入购物俱乐部。A motivate 和C motivates 是动词。",
+     "exp_ja": "Test 2 第126問。空所の前は provide enough で、enough の後には名詞が来て「十分な何か」を表します。その後ろは for customers to join「客が入会するための」です。名詞は2つあり、B motivation「動機、意欲」と D motivator「動機を与える人・もの」です。motivator は可算名詞で、単数なら冠詞が必要ですし、意味も人や物になります。ここは「十分な動機」なので、不可算名詞の motivation、正解はBです。意味は「当社のコンサルタントは、最初に大幅な割引をすれば、客がショッピングクラブに入会する十分な動機になるという意見で一致している」。A motivate と C motivates は動詞です。"
+    },
+    {
+     "id": "T3-Q104",
+     "label": "Test 3 · Q104",
+     "test": 3,
+     "no": 104,
+     "part": 5,
+     "q": "Mr. Mansour ------- predicted the consumer demand for new coffee products.",
+     "options": [
+      "correct",
+      "correcting",
+      "corrects",
+      "correctly"
+     ],
+     "answer": "D",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "主语和谓语动词之间 → 副词 correctly",
+     "tip_ja": "主語と述語動詞の間 → 副詞 correctly",
+     "src": "ep51",
+     "exp_zh": "【解析册 p.181】空格在主语 Mr. Mansour 和动词 predicted 之间，修饰动词需要副词，选 (D) correctly（准确地）。",
+     "exp_ja": "【解説冊子 p.181】主語と動詞 predicted の間で動詞を修飾するので副詞 (D) correctly（正確に）。",
+     "vocab_zh": [
+      "predict 预测",
+      "consumer demand 消费者需求"
+     ],
+     "vocab_ja": [
+      "predict 予測する",
+      "consumer demand 消費者需要"
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "id": "T2-Q155-157",
+     "label": "Test 2 · Q155–157",
+     "test": 2,
+     "part": 7,
+     "intro": "Questions 155-157 refer to the following article.",
+     "text_docs": [
+      "New Electric Ferry Launches\n\nOSLO (10 August)—Drammen Systems launched its third all-electric ferry on Monday. The Akselere 3 will travel twice daily between Harwich, England, and Rotterdam, the Netherlands.\n\nThe four-hour ferry route will be the longest route currently served by an electric-powered vessel. The launch of the Akselere 3 marks an important moment for electric-powered vessels. Previously, the longest route served by an all-electric vessel was the 30-minute route across the Aurlandsfjord.\n\nEngineers at Oslo-based Drammen Systems said that the effort represents the work of ten years. They designed an innovative battery system to enable the ferry to run the long route. The ferry was constructed by Affidabile Shipyard in Genoa, Italy.\n\nThe battery will need to be charged on both sides of the journey. The ferry will be operated by Pomera Searider Services, which expects to transition to an all-electric fleet in the next decade.\n\n\"The transition to an electric ferry on this route is expected to reduce emissions significantly,\" said Agata C. Bakker, a spokesperson for Pomera Searider Services."
+     ],
+     "questions": [
+      {
+       "no": 155,
+       "label": "Test 2 · Q155",
+       "q": "According to the article, what is important about the Akselere 3?",
+       "options": [
+        "It was developed in record time.",
+        "It travels the longest route of any electric-powered ferry.",
+        "It travels at an unusually high rate of speed.",
+        "It is the first vessel designed by Drammen Systems."
+       ],
+       "answer": "B",
+       "exp_zh": "第155题问 Akselere 3 有什么重要之处。第二段说：这条四小时的航线，将是目前电动船只服务的最长航线，Akselere 3 的下水标志着电动船只的重要时刻。B It travels the longest route of any electric-powered ferry 正确。A创纪录的时间是陷阱：原文说这是十年的心血，恰恰相反；D第一艘也错，它是 Drammen 的第三艘(third)纯电动渡轮。vessel 是“船只”，mark 在这里是“标志着”，in record time 是“以创纪录的速度”。",
+       "exp_ja": "第155問は Akselere 3 の何が重要かを問います。第2段落に、この4時間の航路は現在電気で動く船が運航する最長の航路になり、Akselere 3 の就航は電気船にとって重要な節目だとあります。正解はB It travels the longest route of any electric-powered ferry。A の記録的な速さで開発されたはひっかけで、本文には10年がかりの成果とあり、むしろ逆です。D の最初の船も誤りで、Drammen の3隻目(third)の完全電気フェリーです。vessel は「船」、mark はここでは「…を示す、画する」、in record time は「記録的な速さで」です。"
+      },
+      {
+       "no": 156,
+       "label": "Test 2 · Q156",
+       "q": "Where was the Akselere 3 built?",
+       "options": [
+        "In Harwich",
+        "In Rotterdam",
+        "In Oslo",
+        "In Genoa"
+       ],
+       "answer": "D",
+       "exp_zh": "第156题问 Akselere 3 是在哪里建造的。第三段说：渡轮由意大利热那亚的 Affidabile 造船厂建造(constructed by Affidabile Shipyard in Genoa, Italy)，选D In Genoa，built 对应 constructed。A Harwich 和 B Rotterdam 是航线的两端；C Oslo 是设计公司所在地，也是新闻发出地，都是陷阱。shipyard 是“造船厂”。",
+       "exp_ja": "第156問は Akselere 3 がどこで造られたかを問います。第3段落に、フェリーはイタリアのジェノバにある Affidabile 造船所が建造した(constructed by Affidabile Shipyard in Genoa, Italy)とあるので、正解はD In Genoa。built が constructed に対応しています。A の Harwich と B の Rotterdam は航路の両端、C の Oslo は設計した会社の所在地で記事の発信地でもあり、どれもひっかけです。shipyard は「造船所」です。"
+      },
+      {
+       "no": 157,
+       "label": "Test 2 · Q157",
+       "q": "The word \"charged\" in paragraph 4, line 1, is closest in meaning to",
+       "options": [
+        "commanded",
+        "energized",
+        "entrusted",
+        "approached"
+       ],
+       "answer": "B",
+       "exp_zh": "第157题是同义词题。原句是“电池需要在航程的两端充电”，charge 的宾语是电池，意思是“充电”，最接近的是 B energized“供给能量”。charge 还有“收费”“指控”“命令”“委托”“冲向”等意思，A commanded“命令”、C entrusted“委托”、D approached“接近、冲向”就是利用这些其他意思设的陷阱。后面一句的 transition 是“转型、过渡”，fleet 是“船队”，decade 是“十年”；最后一段的 emissions 是“排放”。",
+       "exp_ja": "第157問は同義語問題です。元の文は「バッテリーは航路の両端で充電する必要がある」で、charge の目的語はバッテリーなので「充電する」の意味です。最も近いのはB energized「エネルギーを与える」です。charge には「請求する」「告発する」「命じる」「任せる」「突進する」などの意味もあり、A commanded「命じた」、C entrusted「任せた」、D approached「近づいた」は、こうした別の意味を使ったひっかけです。次の文の transition は「移行」、fleet は「船団」、decade は「10年」、最後の段落の emissions は「排出（ガス）」です。"
+      }
+     ],
+     "src": "ep21"
+    },
+    {
+     "id": "T2-Q176-180",
+     "label": "Test 2 · Q176–180",
+     "test": 2,
+     "part": 7,
+     "intro": "Questions 176-180 refer to the following article and review.",
+     "text_docs": [
+      "Cucina Italiana Blends Local Art and Fine Flavors\nBy Alex Singh\n\nMIAMI BEACH (June 12)—The much-anticipated opening of the new restaurant Cucina Italiana is set for July 1. When owner-chef Emilia Carafano began operating her regional Italian food truck in Brooklyn, New York, it was an instant sensation. As the business grew, she moved her operation into a more permanent space, creating a cozy eatery serving contemporary versions of many classic Italian dishes. The continued popularity of the original Cucina Italiana catapulted it to national prominence, with glowing reviews in food magazines and a profile of Carafano on a popular cooking show. Now Miami Beach will have its own branch of the acclaimed restaurant.\n\nBeyond the excellent cuisine, the original Cucina Italiana also features the work of local artists. \"At our New York restaurant, food and art go hand in hand,\" Ms. Carafano said. \"I wanted to help artists who deserve a wider audience realize their dreams, just as I was able to do.\" To continue that worthy mission, the new restaurant will display the works of Florida-based artists.",
+      "https://www.customerreviewsite.com/restaurants\n\nCucina Italiana—Miami Beach (4 stars)\n\nMy sister and I were visiting for the weekend, and we were thrilled when we were able to get a reservation at Cucina Italiana just one week after it opened. What an experience! The beautiful artwork displayed created a lovely atmosphere, the service was prompt and professional, and the food was amazing. The smoked salmon ravioli was delicious, and the cannoli we ordered for dessert was the best we've ever had. Unfortunately, though, the restaurant was crowded and very loud. It was hard for us to hear each other talk, so that took away some of our enjoyment. Other than that, we had a wonderful evening.\n\n—Barbara Oh, Orlando"
+     ],
+     "questions": [
+      {
+       "no": 176,
+       "label": "Test 2 · Q176",
+       "q": "What most likely is Mr. Singh's profession?",
+       "options": [
+        "Restaurant manager",
+        "Artists' agent",
+        "Newspaper writer",
+        "Art critic"
+       ],
+       "answer": "C",
+       "exp_zh": "第176题问 Singh 先生最可能的职业。看第一篇：标题下面写着 By Alex Singh“作者 Alex Singh”，正文以 MIAMI BEACH (June 12) 这种“地点加日期”的新闻开头，他是写这篇报道的记者，选C Newspaper writer。D艺术评论家是陷阱：报道提到了艺术作品，但他写的是餐厅新闻。much-anticipated 是“备受期待的”，sensation 是“轰动”，profession 是“职业”，critic 是“评论家”。",
+       "exp_ja": "第176問は Singh さんの職業を問います。1つ目の文書のタイトルの下に By Alex Singh「筆者 Alex Singh」とあり、本文が MIAMI BEACH (June 12) という「場所と日付」のニュースの書き出しで始まっているので、彼はこの記事を書いた記者です。正解はC Newspaper writer。D の美術評論家はひっかけで、記事に美術作品は出てきますが、彼が書いているのはレストランのニュースです。much-anticipated は「待望の」、sensation は「大評判」、profession は「職業」、critic は「評論家」です。"
+      },
+      {
+       "no": 177,
+       "label": "Test 2 · Q177",
+       "q": "In the article, the word \"opening\" in paragraph 1, line 2, is closest in meaning to",
+       "options": [
+        "empty space",
+        "vacancy",
+        "launch",
+        "first performance"
+       ],
+       "answer": "C",
+       "exp_zh": "第177题是同义词题。原句是“备受期待的 Cucina Italiana 新餐厅的开业定在七月一日”，opening 指“开张、开业”，最接近的是C launch“推出、启动”。A empty space“空地、空隙”和B vacancy“空缺”是 opening 表示“缺口、空缺职位”时的意思；D first performance“首演”是剧场用语，都不合语境。",
+       "exp_ja": "第177問は同義語問題です。元の文は「待望の新しいレストラン Cucina Italiana の開店は7月1日に決まった」で、opening は「開店」の意味です。最も近いのはC launch「開始、立ち上げ」。A empty space「すき間」と B vacancy「空き、欠員」は opening が「穴、空きポスト」を表す時の意味で、D first performance「初演」は劇場の言葉なので、どれも文脈に合いません。"
+      },
+      {
+       "no": 178,
+       "label": "Test 2 · Q178",
+       "q": "According to the article, what is indicated about the original Cucina Italiana?",
+       "options": [
+        "It was founded by two sisters.",
+        "It was unpopular at first.",
+        "It was featured in a documentary.",
+        "It was started as a food truck."
+       ],
+       "answer": "D",
+       "exp_zh": "第178题问关于最初的 Cucina Italiana 表明了什么。第一篇说：老板兼主厨 Carafano 最初在纽约布鲁克林经营一辆意大利地方菜餐车，一下子就火了；生意扩大后才搬进固定店面，开了一家温馨的小餐馆。所以它是从餐车起家的，选D It was started as a food truck。A两姐妹创立是由评论里的 My sister 联想的陷阱；B起初不受欢迎正好相反，是 instant sensation“一下子就轰动了”；C纪录片也错，原文是烹饪节目(cooking show)。owner-chef 是“老板兼主厨”，regional 是“地方的”，cozy 是“温馨的”，eatery 是“小餐馆”，contemporary 是“现代的”。",
+       "exp_ja": "第178問は元祖の Cucina Italiana について何が示されているかを問います。1つ目の文書に、オーナーシェフの Carafano がニューヨークのブルックリンでイタリアの郷土料理のフードトラックを始めるとたちまち大評判になり、事業が大きくなってから常設の店に移り、居心地のいい食堂を作ったとあります。つまりフードトラックから始まったので、正解はD It was started as a food truck。A の姉妹2人での創業はレビューの My sister からの連想を狙ったひっかけ、B の最初は不人気はまったく逆で、instant sensation「たちまち大評判」です。C のドキュメンタリーも誤りで、本文は料理番組(cooking show)です。owner-chef は「オーナーシェフ」、regional は「地方の」、cozy は「居心地のいい」、eatery は「食堂」、contemporary は「現代的な」です。"
+      },
+      {
+       "no": 179,
+       "label": "Test 2 · Q179",
+       "q": "According to the review, what did Ms. Oh dislike about the new Cucina Italiana?",
+       "options": [
+        "The noise",
+        "The location",
+        "The prices",
+        "The service"
+       ],
+       "answer": "A",
+       "exp_zh": "第179题问根据评论，Oh 女士不喜欢新店的什么。看第二篇：Unfortunately 之后说，餐厅很挤、很吵，她们很难听见对方说话，这减少了她们的乐趣，选A The noise，very loud 换成了 noise。D服务是陷阱：她说服务快捷又专业(prompt and professional)，是夸奖。thrilled 是“非常兴奋的”，crowded 是“拥挤的”，take away 是“减少、带走”。",
+       "exp_ja": "第179問はレビューによると Oh さんが新しい店の何を気に入らなかったかを問います。2つ目の文書の Unfortunately の後ろに、店が混んでいてとてもうるさく、互いの話が聞こえにくくて楽しさが少し減ったとあるので、正解はA The noise。very loud が noise に言い換えられています。D のサービスはひっかけで、彼女は迅速でプロらしい(prompt and professional)とほめています。thrilled は「大喜びの」、crowded は「混雑した」、take away は「減らす、奪う」です。"
+      },
+      {
+       "no": 180,
+       "label": "Test 2 · Q180",
+       "q": "What can be concluded about the artwork Ms. Oh saw at the new Cucina Italiana?",
+       "options": [
+        "It was on display for a week only.",
+        "It was painted by Ms. Garafano.",
+        "It was a combination of classic and contemporary styles.",
+        "It was created by artists from Florida."
+       ],
+       "answer": "D",
+       "exp_zh": "第180题是双篇关联题。第二篇里 Oh 女士说新店展出的艺术作品很漂亮，营造了很好的氛围；第一篇最后说，新餐厅会展出佛罗里达本地艺术家的作品(the works of Florida-based artists)。两篇合起来：她看到的作品出自佛罗里达的艺术家，选D。A只展出一周是由 one week after it opened 联想出来的陷阱；C古典和现代风格结合，是把菜品的描述 contemporary versions of classic dishes 偷换到了艺术品上。go hand in hand 是“密切相关、相辅相成”，deserve 是“值得”，worthy 是“值得做的、有价值的”。",
+       "exp_ja": "第180問は2つの文書をつなげる問題です。2つ目の文書で Oh さんは、新しい店に飾られた美しい作品がすてきな雰囲気を作っていたと書き、1つ目の文書の最後には、新しい店ではフロリダの芸術家の作品(the works of Florida-based artists)を展示するとあります。2つを合わせると、彼女が見た作品はフロリダの芸術家のものなので、正解はD。A の1週間だけの展示は one week after it opened からの連想を狙ったひっかけ、C のクラシックと現代のスタイルの組み合わせは、料理の説明 contemporary versions of classic dishes を美術作品にすり替えたものです。go hand in hand は「密接に結びついている」、deserve は「…に値する」、worthy は「価値のある」です。"
+      }
+     ],
+     "src": "ep24"
+    }
+   ]
   }
  },
  "warmup": {
