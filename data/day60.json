@@ -1,0 +1,2552 @@
+{
+ "day": 60,
+ "date": "2026-12-02",
+ "title_zh": "四大词根 + 谈判、分歧与妥协 + 预算、节俭与浪费",
+ "title_ja": "4つの語根＋交渉・意見の相違・妥協＋予算・倹約・浪費",
+ "intro_zh": "今天的词根是 -port-（搬运）、-duc-（引导）、-scrib-（写）、-vert-（转）；主题是谈判、分歧与妥协，以及预算、节俭与浪费。",
+ "intro_ja": "今日の語根は -port-（運ぶ）、-duc-（導く）、-scrib-（書く）、-vert-（回す）。テーマは交渉・意見の相違・妥協、予算・倹約・浪費。",
+ "voice": "en-US-AriaNeural",
+ "roots": [
+  {
+   "root": "-port-",
+   "origin": "Latin portare",
+   "zh": "搬运；携带",
+   "ja": "運ぶ；携える",
+   "exp_zh": "来自拉丁语 portare（搬运）。运进来 → importation；跨越搬运 → transportable；运离 → deportation；把消息带回 → reportage；带着自己走 → comport。注意：proportional 来自 portio（份额），opportunistic 来自 portus（港口），都不是“搬运”，只作对比。",
+   "exp_ja": "ラテン語 portare（運ぶ）から。運び入れる → importation；越えて運ぶ → transportable；運び去る → deportation；情報を持ち帰る → reportage；自分を運ぶ → comport。注意：proportional は portio（取り分）、opportunistic は portus（港）由来で「運ぶ」ではなく、対比のために載せた。",
+   "examples": [
+    "proportional",
+    "disproportionate",
+    "importation",
+    "transportable",
+    "deportation",
+    "reportage",
+    "comport",
+    "opportunistic"
+   ]
+  },
+  {
+   "root": "-duc- / -duct-",
+   "origin": "Latin ducere, ductus",
+   "zh": "引导；带领；拉",
+   "ja": "導く；率いる；引く",
+   "exp_zh": "来自拉丁语 ducere（引导）及其过去分词 ductus。可被拉长 → ductile；引出结论 → deducible；引向一般 → inductive；再次产出 → reproducible；向前引出 → producer；引离正道 → seductive。",
+   "exp_ja": "ラテン語 ducere（導く）とその過去分詞 ductus から。引き伸ばせる → ductile；導き出せる → deducible；一般へ導く → inductive；再び生み出せる → reproducible；前へ導き出す → producer；正道から引き離す → seductive。",
+   "examples": [
+    "ductile",
+    "deducible",
+    "inductive",
+    "reproducible",
+    "producer",
+    "byproduct",
+    "seductive"
+   ]
+  },
+  {
+   "root": "-scrib- / -script-",
+   "origin": "Latin scribere, scriptus",
+   "zh": "写",
+   "ja": "書く",
+   "exp_zh": "来自拉丁语 scribere（写）及其过去分词 scriptus。写在下面 → subscript；照写好的 → scripted；公开写上名单禁止 → proscribe；在周围画线 → circumscribed；能写下来 → describable。",
+   "exp_ja": "ラテン語 scribere（書く）とその過去分詞 scriptus から。下に書く → subscript；書かれたとおり → scripted；名簿に公示して禁じる → proscribe；周囲に線を引く → circumscribed；書き表せる → describable。",
+   "examples": [
+    "subscript",
+    "scripted",
+    "proscribe",
+    "circumscribed",
+    "describable",
+    "nondescript",
+    "scribbled",
+    "scripture"
+   ]
+  },
+  {
+   "root": "-vert- / -vers-",
+   "origin": "Latin vertere, versus",
+   "zh": "转；转向",
+   "ja": "回す；向きを変える",
+   "exp_zh": "来自拉丁语 vertere（转）及其过去分词 versus。多方转向 → versatility；整个转过来 → conversely；转向对立面 → controvert；向内转 → introverted；从下翻转 → subversive；转回去 → irreversible；转开 → averse；朝向对方 → adversarial。",
+   "exp_ja": "ラテン語 vertere（回す）とその過去分詞 versus から。いろいろな方向へ向く → versatility；ひっくり返して → conversely；反対側へ向ける → controvert；内向きに回す → introverted；下から覆す → subversive；元へ戻せない → irreversible；顔を背ける → averse；相手に顔を向ける → adversarial。",
+   "examples": [
+    "versatility",
+    "conversely",
+    "controvert",
+    "introverted",
+    "subversive",
+    "universally",
+    "irreversible",
+    "averse",
+    "adversarial"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "port",
+   "title_zh": "词根 -port-：搬运；携带",
+   "title_ja": "語根 -port-：運ぶ",
+   "words": [
+    {
+     "w": "proportional",
+     "pos": "adj.",
+     "ipa": "/prəˈpɔːrʃənl/",
+     "zh": "成比例的；按比例的",
+     "ja": "比例した；比例の",
+     "ex": "Bonuses are proportional to each team's sales growth.",
+     "ex_zh": "奖金与各团队的销售增长成比例。",
+     "ex_ja": "ボーナスは各チームの売上成長に比例する。",
+     "parts": [
+      [
+       "pro-",
+       "按照",
+       "〜に応じて"
+      ],
+      [
+       "portion",
+       "份额",
+       "取り分"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "proportion (n.)",
+       "比例",
+       "割合"
+      ],
+      [
+       "proportionally (adv.)",
+       "按比例地",
+       "比例して"
+      ]
+     ],
+     "note": {
+      "zh": "pro portione 是拉丁语“按份额”，portion 与 port 词根（搬运）无关，故不列入 -port- 词根。",
+      "ja": "ラテン語 pro portione「取り分に応じて」。portion は -port-（運ぶ）とは無関係。"
+     }
+    },
+    {
+     "w": "disproportionate",
+     "pos": "adj.",
+     "ipa": "/ˌdɪsprəˈpɔːrʃənət/",
+     "zh": "不成比例的；失衡的",
+     "ja": "不釣り合いな",
+     "ex": "The small team carried a disproportionate share of the workload.",
+     "ex_zh": "这个小团队承担了不成比例的大份工作量。",
+     "ex_ja": "その小さなチームが不釣り合いに多くの業務を負担した。",
+     "parts": [
+      [
+       "dis-",
+       "不",
+       "〜でない"
+      ],
+      [
+       "proportion",
+       "比例",
+       "割合"
+      ],
+      [
+       "-ate",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "disproportionately (adv.)",
+       "不成比例地",
+       "不釣り合いに"
+      ],
+      [
+       "disproportionate impact",
+       "不成比例的影响",
+       "不釣り合いな影響"
+      ]
+     ],
+     "note": {
+      "zh": "dis（不）+ proportion（比例）。proportion 并非来自 port“搬运”。",
+      "ja": "dis（否定）+ proportion（割合）。proportion は port「運ぶ」とは別系統。"
+     }
+    },
+    {
+     "w": "importation",
+     "pos": "n.",
+     "ipa": "/ˌɪmpɔːrˈteɪʃən/",
+     "zh": "进口；输入",
+     "ja": "輸入",
+     "ex": "The importation of fresh produce requires a special permit.",
+     "ex_zh": "进口新鲜农产品需要特别许可证。",
+     "ex_ja": "生鮮食品の輸入には特別な許可が必要だ。",
+     "parts": [
+      [
+       "im-",
+       "进入",
+       "中へ"
+      ],
+      [
+       "port",
+       "搬运",
+       "運ぶ"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "import (v./n.)",
+       "进口",
+       "輸入する；輸入"
+      ],
+      [
+       "importer (n.)",
+       "进口商",
+       "輸入業者"
+      ]
+     ],
+     "note": {
+      "zh": "im（进入）+ port（搬运）：把货物运进来。",
+      "ja": "im（中へ）+ port（運ぶ）：貨物を運び入れる。"
+     }
+    },
+    {
+     "w": "transportable",
+     "pos": "adj.",
+     "ipa": "/trænˈspɔːrtəbl/",
+     "zh": "可运输的；便于搬运的",
+     "ja": "運搬可能な",
+     "ex": "The new printer is small and easily transportable.",
+     "ex_zh": "这台新打印机体积小，便于搬运。",
+     "ex_ja": "新しいプリンターは小型で簡単に運べる。",
+     "parts": [
+      [
+       "trans-",
+       "横跨",
+       "越えて"
+      ],
+      [
+       "port",
+       "搬运",
+       "運ぶ"
+      ],
+      [
+       "-able",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "transport (v./n.)",
+       "运输",
+       "輸送する；輸送"
+      ],
+      [
+       "transportation (n.)",
+       "交通；运输",
+       "交通機関；輸送"
+      ]
+     ],
+     "note": {
+      "zh": "trans（跨越）+ port（搬运）+ -able（可以）。",
+      "ja": "trans（越えて）+ port（運ぶ）+ -able（できる）。"
+     }
+    },
+    {
+     "w": "deportation",
+     "pos": "n.",
+     "ipa": "/ˌdiːpɔːrˈteɪʃən/",
+     "zh": "驱逐出境",
+     "ja": "国外追放",
+     "ex": "The visa violation led to the employee's deportation.",
+     "ex_zh": "签证违规导致该员工被驱逐出境。",
+     "ex_ja": "ビザ違反によりその従業員は国外追放された。",
+     "parts": [
+      [
+       "de-",
+       "离开",
+       "離れて"
+      ],
+      [
+       "port",
+       "搬运",
+       "運ぶ"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "deport (v.)",
+       "驱逐出境",
+       "国外追放する"
+      ],
+      [
+       "deportee (n.)",
+       "被驱逐者",
+       "被追放者"
+      ]
+     ],
+     "note": {
+      "zh": "de（离开）+ port（搬运）：被运离国境。",
+      "ja": "de（離れて）+ port（運ぶ）：国外へ運び去る。"
+     }
+    },
+    {
+     "w": "reportage",
+     "pos": "n.",
+     "ipa": "/ˌrɛpɔːrˈtɑːʒ/",
+     "zh": "新闻报道；纪实报道",
+     "ja": "報道；ルポルタージュ",
+     "ex": "The magazine is known for its detailed reportage on trade policy.",
+     "ex_zh": "这本杂志以对贸易政策的详细报道闻名。",
+     "ex_ja": "その雑誌は貿易政策についての詳しい報道で知られている。",
+     "parts": [
+      [
+       "re-",
+       "回",
+       "戻して"
+      ],
+      [
+       "port",
+       "搬运",
+       "運ぶ"
+      ],
+      [
+       "-age",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "report (v./n.)",
+       "报告",
+       "報告する；報告"
+      ],
+      [
+       "reporter (n.)",
+       "记者",
+       "記者"
+      ]
+     ],
+     "note": {
+      "zh": "re（回）+ port（搬运）：把消息带回来。",
+      "ja": "re（戻して）+ port（運ぶ）：情報を持ち帰る。"
+     }
+    },
+    {
+     "w": "comport",
+     "pos": "v.",
+     "ipa": "/kəmˈpɔːrt/",
+     "zh": "举止；相称",
+     "ja": "振る舞う；合致する",
+     "ex": "Executives must comport themselves professionally at client events.",
+     "ex_zh": "管理人员在客户活动中必须举止专业。",
+     "ex_ja": "幹部は顧客向けイベントでプロらしく振る舞わなければならない。",
+     "parts": [
+      [
+       "com-",
+       "一起；完全",
+       "共に"
+      ],
+      [
+       "port",
+       "搬运",
+       "運ぶ"
+      ]
+     ],
+     "forms": [
+      [
+       "comportment (n.)",
+       "举止",
+       "振る舞い"
+      ],
+      [
+       "comport with",
+       "与……相符",
+       "〜と一致する"
+      ]
+     ],
+     "note": {
+      "zh": "com + port：把自己“带着走”，引申为行为举止。",
+      "ja": "com + port：自分を運ぶ、つまり振る舞う。"
+     }
+    },
+    {
+     "w": "opportunistic",
+     "pos": "adj.",
+     "ipa": "/ˌɑːpərtuːˈnɪstɪk/",
+     "zh": "机会主义的；投机取巧的",
+     "ja": "日和見的；機会に乗じる",
+     "ex": "The firm made an opportunistic bid for its weakened rival.",
+     "ex_zh": "这家公司趁对手衰弱时提出了投机性收购。",
+     "ex_ja": "その会社は弱った競合に機に乗じて買収を提案した。",
+     "parts": [
+      [
+       "ob-",
+       "朝向",
+       "〜に向かって"
+      ],
+      [
+       "port",
+       "港口",
+       "港"
+      ],
+      [
+       "-unistic",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "opportunity (n.)",
+       "机会",
+       "機会"
+      ],
+      [
+       "opportunism (n.)",
+       "机会主义",
+       "日和見主義"
+      ]
+     ],
+     "note": {
+      "zh": "来自拉丁语 opportunus“朝港口吹的顺风”，其中 portus 是“港口”，与“搬运”的 port 不同源，仅作联想。",
+      "ja": "ラテン語 opportunus「港に向かう追い風」。portus は「港」で、「運ぶ」の port とは別語源（連想用）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "duc",
+   "title_zh": "词根 -duc- / -duct-：引导；带领",
+   "title_ja": "語根 -duc- / -duct-：導く",
+   "words": [
+    {
+     "w": "ductile",
+     "pos": "adj.",
+     "ipa": "/ˈdʌktl/",
+     "zh": "易延展的；可塑的",
+     "ja": "延性のある；柔軟な",
+     "ex": "Copper is ductile enough to be drawn into thin wire.",
+     "ex_zh": "铜的延展性足以被拉成细丝。",
+     "ex_ja": "銅は細い線に引き伸ばせるほど延性がある。",
+     "parts": [
+      [
+       "duct",
+       "引导；拉",
+       "導く"
+      ],
+      [
+       "-ile",
+       "易于……的",
+       "〜しやすい"
+      ]
+     ],
+     "forms": [
+      [
+       "ductility (n.)",
+       "延展性",
+       "延性"
+      ],
+      [
+       "ductile metal",
+       "延展性金属",
+       "延性のある金属"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 ducere“引导、拉”：可以被拉长的。",
+      "ja": "ラテン語 ducere「導く・引く」：引き伸ばせる。"
+     }
+    },
+    {
+     "w": "deducible",
+     "pos": "adj.",
+     "ipa": "/dɪˈduːsəbl/",
+     "zh": "可推断的；可推论的",
+     "ja": "推論できる",
+     "ex": "The cause of the delay is deducible from the shipping records.",
+     "ex_zh": "延误的原因可以从发货记录中推断出来。",
+     "ex_ja": "遅延の原因は出荷記録から推論できる。",
+     "parts": [
+      [
+       "de-",
+       "向下；离开",
+       "下へ"
+      ],
+      [
+       "duc",
+       "引导",
+       "導く"
+      ],
+      [
+       "-ible",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "deduce (v.)",
+       "推断",
+       "推論する"
+      ],
+      [
+       "deduction (n.)",
+       "推论；扣除",
+       "推論；控除"
+      ]
+     ],
+     "note": {
+      "zh": "de（向下）+ duc（引导）+ -ible：能被“引出”的结论。",
+      "ja": "de（下へ）+ duc（導く）+ -ible：導き出せる。"
+     }
+    },
+    {
+     "w": "inductive",
+     "pos": "adj.",
+     "ipa": "/ɪnˈdʌktɪv/",
+     "zh": "归纳的；感应的",
+     "ja": "帰納的な；誘導の",
+     "ex": "The analyst used inductive reasoning to forecast demand.",
+     "ex_zh": "分析师用归纳推理来预测需求。",
+     "ex_ja": "アナリストは帰納的推論で需要を予測した。",
+     "parts": [
+      [
+       "in-",
+       "进入",
+       "中へ"
+      ],
+      [
+       "duct",
+       "引导",
+       "導く"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "induction (n.)",
+       "归纳；就职",
+       "帰納；導入"
+      ],
+      [
+       "inductively (adv.)",
+       "归纳地",
+       "帰納的に"
+      ]
+     ],
+     "note": {
+      "zh": "in（进入）+ duct（引导）：从个案引向一般结论。",
+      "ja": "in（中へ）+ duct（導く）：個別例から一般へ導く。"
+     }
+    },
+    {
+     "w": "reproducible",
+     "pos": "adj.",
+     "ipa": "/ˌriːprəˈduːsəbl/",
+     "zh": "可重现的；可复制的",
+     "ja": "再現可能な",
+     "ex": "The lab results must be reproducible by an independent team.",
+     "ex_zh": "实验室结果必须能被独立团队重现。",
+     "ex_ja": "ラボの結果は独立したチームが再現できなければならない。",
+     "parts": [
+      [
+       "re-",
+       "再",
+       "再び"
+      ],
+      [
+       "pro-",
+       "向前",
+       "前へ"
+      ],
+      [
+       "duc",
+       "引导",
+       "導く"
+      ],
+      [
+       "-ible",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "reproduce (v.)",
+       "复制；重现",
+       "再現する；複製する"
+      ],
+      [
+       "reproduction (n.)",
+       "复制品",
+       "複製"
+      ]
+     ],
+     "note": {
+      "zh": "re（再）+ pro（向前）+ duc（引导）+ -ible：能再次产出的。",
+      "ja": "re（再び）+ pro（前へ）+ duc（導く）+ -ible：再び生み出せる。"
+     }
+    },
+    {
+     "w": "producer",
+     "pos": "n.",
+     "ipa": "/prəˈduːsər/",
+     "zh": "生产者；制作人",
+     "ja": "生産者；プロデューサー",
+     "ex": "The country is a leading producer of electronic components.",
+     "ex_zh": "该国是电子元件的主要生产国。",
+     "ex_ja": "その国は電子部品の主要生産国だ。",
+     "parts": [
+      [
+       "pro-",
+       "向前",
+       "前へ"
+      ],
+      [
+       "duc",
+       "引导",
+       "導く"
+      ],
+      [
+       "-er",
+       "……的人",
+       "〜する人"
+      ]
+     ],
+     "forms": [
+      [
+       "produce (v./n.)",
+       "生产；农产品",
+       "生産する；農産物"
+      ],
+      [
+       "producer price",
+       "生产者价格",
+       "生産者価格"
+      ]
+     ],
+     "note": {
+      "zh": "pro（向前）+ duc（引导）：把东西“引到前面来”，即生产。",
+      "ja": "pro（前へ）+ duc（導く）：前へ導き出す、つまり生産。"
+     }
+    },
+    {
+     "w": "byproduct",
+     "pos": "n.",
+     "ipa": "/ˈbaɪprɑːdʌkt/",
+     "zh": "副产品；附带结果",
+     "ja": "副産物",
+     "ex": "Sawdust is a byproduct of furniture manufacturing.",
+     "ex_zh": "锯末是家具制造的副产品。",
+     "ex_ja": "おがくずは家具製造の副産物だ。",
+     "parts": [
+      [
+       "by-",
+       "附带",
+       "ついでの"
+      ],
+      [
+       "pro-",
+       "向前",
+       "前へ"
+      ],
+      [
+       "duct",
+       "引导",
+       "導く"
+      ]
+     ],
+     "forms": [
+      [
+       "product (n.)",
+       "产品",
+       "製品"
+      ],
+      [
+       "by-product recycling",
+       "副产品回收",
+       "副産物のリサイクル"
+      ]
+     ],
+     "note": {
+      "zh": "by（附带）+ product（pro + duct 产出物）。",
+      "ja": "by（ついでの）+ product（pro + duct 生み出されたもの）。"
+     }
+    },
+    {
+     "w": "seductive",
+     "pos": "adj.",
+     "ipa": "/sɪˈdʌktɪv/",
+     "zh": "诱人的；有诱惑力的",
+     "ja": "魅力的な；誘惑する",
+     "ex": "The seductive discount hid several extra fees.",
+     "ex_zh": "诱人的折扣背后藏着几项额外费用。",
+     "ex_ja": "魅力的な割引の裏にはいくつかの追加料金が隠れていた。",
+     "parts": [
+      [
+       "se-",
+       "分开；离开",
+       "離れて"
+      ],
+      [
+       "duct",
+       "引导",
+       "導く"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "seduce (v.)",
+       "诱惑",
+       "誘惑する"
+      ],
+      [
+       "seduction (n.)",
+       "诱惑",
+       "誘惑"
+      ]
+     ],
+     "note": {
+      "zh": "se（离开）+ duct（引导）：把人引离正道。",
+      "ja": "se（離れて）+ duct（導く）：正道から引き離す。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "script",
+   "title_zh": "词根 -scrib- / -script-：写",
+   "title_ja": "語根 -scrib- / -script-：書く",
+   "words": [
+    {
+     "w": "subscript",
+     "pos": "n.",
+     "ipa": "/ˈsʌbskrɪpt/",
+     "zh": "下标",
+     "ja": "下付き文字",
+     "ex": "In the formula, the subscript shows the year of the figure.",
+     "ex_zh": "公式中，下标表示该数字所属的年份。",
+     "ex_ja": "その式では、下付き文字が数値の年を示している。",
+     "parts": [
+      [
+       "sub-",
+       "在下",
+       "下に"
+      ],
+      [
+       "script",
+       "写",
+       "書く"
+      ]
+     ],
+     "forms": [
+      [
+       "subscripted (adj.)",
+       "带下标的",
+       "下付きの"
+      ],
+      [
+       "superscript (n.)",
+       "上标",
+       "上付き文字"
+      ]
+     ],
+     "note": {
+      "zh": "sub（在下）+ script（写）：写在下面的字。",
+      "ja": "sub（下に）+ script（書く）：下に書いた文字。"
+     }
+    },
+    {
+     "w": "scripted",
+     "pos": "adj.",
+     "ipa": "/ˈskrɪptɪd/",
+     "zh": "照稿的；事先写好的",
+     "ja": "台本どおりの；事前に書かれた",
+     "ex": "The spokesperson gave a scripted answer and avoided details.",
+     "ex_zh": "发言人照着稿子回答，回避了细节。",
+     "ex_ja": "広報担当者は台本どおりに答え、詳細を避けた。",
+     "parts": [
+      [
+       "script",
+       "写",
+       "書く"
+      ],
+      [
+       "-ed",
+       "过去分词后缀",
+       "過去分詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "script (n./v.)",
+       "脚本；写脚本",
+       "台本；台本を書く"
+      ],
+      [
+       "scripted response",
+       "照本宣科的回应",
+       "台本どおりの返答"
+      ]
+     ],
+     "note": {
+      "zh": "script 来自拉丁语 scribere“写”。",
+      "ja": "script はラテン語 scribere「書く」から。"
+     }
+    },
+    {
+     "w": "proscribe",
+     "pos": "v.",
+     "ipa": "/proʊˈskraɪb/",
+     "zh": "禁止；明令禁止",
+     "ja": "禁止する；排斥する",
+     "ex": "Company policy proscribes the use of personal devices in the lab.",
+     "ex_zh": "公司规定禁止在实验室使用个人设备。",
+     "ex_ja": "社内規定は研究室での私物端末の使用を禁じている。",
+     "parts": [
+      [
+       "pro-",
+       "在前；公开",
+       "公に"
+      ],
+      [
+       "scribe",
+       "写",
+       "書く"
+      ]
+     ],
+     "forms": [
+      [
+       "proscription (n.)",
+       "禁令",
+       "禁止"
+      ],
+      [
+       "proscribed (adj.)",
+       "被禁止的",
+       "禁止された"
+      ]
+     ],
+     "note": {
+      "zh": "pro（公开）+ scribe（写）：把名字公开写在名单上，即被宣布禁止。",
+      "ja": "pro（公に）+ scribe（書く）：名前を公示して排斥する。"
+     }
+    },
+    {
+     "w": "circumscribed",
+     "pos": "adj.",
+     "ipa": "/ˈsɝːkəmskraɪbd/",
+     "zh": "受限制的；有限定的",
+     "ja": "限定された",
+     "ex": "The intern's role was narrowly circumscribed.",
+     "ex_zh": "实习生的职责被严格限定。",
+     "ex_ja": "インターンの役割は狭く限定されていた。",
+     "parts": [
+      [
+       "circum-",
+       "周围",
+       "周りに"
+      ],
+      [
+       "scribe",
+       "写",
+       "書く"
+      ],
+      [
+       "-ed",
+       "过去分词后缀",
+       "過去分詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "circumscribe (v.)",
+       "限制",
+       "制限する"
+      ],
+      [
+       "circumscription (n.)",
+       "限制",
+       "制限"
+      ]
+     ],
+     "note": {
+      "zh": "circum（周围）+ scribe（写）：在周围画线，即限定范围。",
+      "ja": "circum（周り）+ scribe（書く）：周囲に線を引く、つまり限定する。"
+     }
+    },
+    {
+     "w": "describable",
+     "pos": "adj.",
+     "ipa": "/dɪˈskraɪbəbl/",
+     "zh": "可描述的",
+     "ja": "言い表せる",
+     "ex": "The defect was hardly describable over the phone.",
+     "ex_zh": "这个缺陷很难在电话里描述清楚。",
+     "ex_ja": "その欠陥は電話ではほとんど説明できなかった。",
+     "parts": [
+      [
+       "de-",
+       "向下",
+       "下へ"
+      ],
+      [
+       "scrib",
+       "写",
+       "書く"
+      ],
+      [
+       "-able",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "describe (v.)",
+       "描述",
+       "描写する"
+      ],
+      [
+       "indescribable (adj.)",
+       "难以形容的",
+       "言葉にできない"
+      ]
+     ],
+     "note": {
+      "zh": "de（向下）+ scrib（写）+ -able：能够写下来。",
+      "ja": "de（下へ）+ scrib（書く）+ -able：書き記せる。"
+     }
+    },
+    {
+     "w": "nondescript",
+     "pos": "adj.",
+     "ipa": "/ˌnɑːndɪˈskrɪpt/",
+     "zh": "平淡无奇的；不起眼的",
+     "ja": "特徴のない；ぱっとしない",
+     "ex": "The firm operates from a nondescript office near the station.",
+     "ex_zh": "这家公司在车站附近一间不起眼的办公室里运营。",
+     "ex_ja": "その会社は駅近くのぱっとしないオフィスで営業している。",
+     "parts": [
+      [
+       "non-",
+       "不",
+       "〜でない"
+      ],
+      [
+       "de-",
+       "向下",
+       "下へ"
+      ],
+      [
+       "script",
+       "写",
+       "書く"
+      ]
+     ],
+     "forms": [
+      [
+       "nondescript building",
+       "不起眼的建筑",
+       "特徴のない建物"
+      ],
+      [
+       "non-descript (adj.)",
+       "不起眼的（另拼）",
+       "ぱっとしない（別表記）"
+      ]
+     ],
+     "note": {
+      "zh": "non（不）+ describe 的词根 script：没什么可写、可描述的。",
+      "ja": "non（否定）+ describe の script：書き表すほどの特徴がない。"
+     }
+    },
+    {
+     "w": "scribbled",
+     "pos": "adj.",
+     "ipa": "/ˈskrɪbld/",
+     "zh": "潦草写下的",
+     "ja": "走り書きの",
+     "ex": "He handed over a scribbled note instead of a formal memo.",
+     "ex_zh": "他递过来一张潦草的便条，而不是正式备忘录。",
+     "ex_ja": "彼は正式なメモの代わりに走り書きを渡した。",
+     "parts": [
+      [
+       "scrib",
+       "写",
+       "書く"
+      ],
+      [
+       "-ble",
+       "反复动作后缀",
+       "反復を表す語尾"
+      ],
+      [
+       "-ed",
+       "过去分词后缀",
+       "過去分詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "scribble (v./n.)",
+       "潦草书写",
+       "走り書きする；走り書き"
+      ],
+      [
+       "scribbled signature",
+       "潦草的签名",
+       "走り書きの署名"
+      ]
+     ],
+     "note": {
+      "zh": "scribble 源自拉丁语 scribere“写”，加反复动作后缀，表示随手乱写。",
+      "ja": "scribble はラテン語 scribere「書く」に反復の語尾が付き、殴り書きの意。"
+     }
+    },
+    {
+     "w": "scripture",
+     "pos": "n.",
+     "ipa": "/ˈskrɪptʃər/",
+     "zh": "经文；圣典",
+     "ja": "聖典；経典",
+     "ex": "Several companies quote scripture-like mission statements in their reports.",
+     "ex_zh": "有些公司在报告中引用近乎经文般的使命宣言。",
+     "ex_ja": "いくつかの企業は報告書に聖典のような使命声明を引用している。",
+     "parts": [
+      [
+       "script",
+       "写",
+       "書く"
+      ],
+      [
+       "-ure",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "scriptural (adj.)",
+       "经文的",
+       "聖典の"
+      ],
+      [
+       "scriptures (n.)",
+       "经典",
+       "聖典"
+      ]
+     ],
+     "note": {
+      "zh": "script（写）+ -ure：写下来的东西，即经典。",
+      "ja": "script（書く）+ -ure：書かれたもの、つまり聖典。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vert",
+   "title_zh": "词根 -vert- / -vers-：转",
+   "title_ja": "語根 -vert- / -vers-：回す・向きを変える",
+   "words": [
+    {
+     "w": "versatility",
+     "pos": "n.",
+     "ipa": "/ˌvɝːsəˈtɪləti/",
+     "zh": "多功能性；多才多艺",
+     "ja": "多用途性；融通性",
+     "ex": "The software's versatility lets it serve both sales and support teams.",
+     "ex_zh": "这款软件的多功能性使其能同时服务销售和客服团队。",
+     "ex_ja": "そのソフトは多用途性があり、営業とサポートの両チームで使える。",
+     "parts": [
+      [
+       "vers",
+       "转",
+       "向きを変える"
+      ],
+      [
+       "-atile",
+       "易于……的",
+       "〜しやすい"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "versatile (adj.)",
+       "多用途的",
+       "多用途の"
+      ],
+      [
+       "versatile employee",
+       "多面手员工",
+       "何でもこなせる社員"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 versare“转动”：易于转向各种用途。",
+      "ja": "ラテン語 versare「回す」：いろいろな用途へ向きを変えやすい。"
+     }
+    },
+    {
+     "w": "conversely",
+     "pos": "adv.",
+     "ipa": "/kənˈvɝːsli/",
+     "zh": "相反地；反过来说",
+     "ja": "逆に；反対に",
+     "ex": "Sales rose in Asia; conversely, they fell in Europe.",
+     "ex_zh": "亚洲销量上升；相反，欧洲销量下降。",
+     "ex_ja": "アジアの売上は伸びた。逆に、欧州では落ち込んだ。",
+     "parts": [
+      [
+       "con-",
+       "一起；完全",
+       "共に"
+      ],
+      [
+       "vers",
+       "转",
+       "向きを変える"
+      ],
+      [
+       "-ely",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "converse (adj.)",
+       "相反的",
+       "逆の"
+      ],
+      [
+       "inverse (adj.)",
+       "反向的",
+       "逆の"
+      ]
+     ],
+     "note": {
+      "zh": "con + vers（转）：整个转过来，即反过来说。",
+      "ja": "con + vers（回す）：ひっくり返して、つまり逆に。"
+     }
+    },
+    {
+     "w": "controvert",
+     "pos": "v.",
+     "ipa": "/ˈkɑːntrəvɝːt/",
+     "zh": "反驳；对……提出异议",
+     "ja": "反論する；異議を唱える",
+     "ex": "Few auditors dared to controvert the CEO's figures.",
+     "ex_zh": "很少有审计员敢对首席执行官的数字提出异议。",
+     "ex_ja": "CEOの数字に異議を唱える監査人はほとんどいなかった。",
+     "parts": [
+      [
+       "contro-",
+       "相对（contra）",
+       "反対に"
+      ],
+      [
+       "vert",
+       "转",
+       "向きを変える"
+      ]
+     ],
+     "forms": [
+      [
+       "controversy (n.)",
+       "争议",
+       "論争"
+      ],
+      [
+       "controversial (adj.)",
+       "有争议的",
+       "議論を呼ぶ"
+      ]
+     ],
+     "note": {
+      "zh": "contro（相对）+ vert（转）：转向对立面。",
+      "ja": "contro（反対）+ vert（回す）：反対側へ向ける。"
+     }
+    },
+    {
+     "w": "introverted",
+     "pos": "adj.",
+     "ipa": "/ˈɪntrəvɝːtɪd/",
+     "zh": "内向的",
+     "ja": "内向的な",
+     "ex": "Some introverted employees prefer written updates to meetings.",
+     "ex_zh": "一些内向的员工更喜欢书面汇报而不是开会。",
+     "ex_ja": "内向的な社員の中には、会議より文書での報告を好む人もいる。",
+     "parts": [
+      [
+       "intro-",
+       "向内",
+       "内側へ"
+      ],
+      [
+       "vert",
+       "转",
+       "向きを変える"
+      ],
+      [
+       "-ed",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "introvert (n.)",
+       "内向的人",
+       "内向的な人"
+      ],
+      [
+       "introversion (n.)",
+       "内向",
+       "内向性"
+      ]
+     ],
+     "note": {
+      "zh": "intro（向内）+ vert（转）：心思转向内部。",
+      "ja": "intro（内側へ）+ vert（回す）：関心が内側へ向く。"
+     }
+    },
+    {
+     "w": "subversive",
+     "pos": "adj.",
+     "ipa": "/səbˈvɝːsɪv/",
+     "zh": "颠覆性的；破坏性的",
+     "ja": "破壊的な；体制を覆す",
+     "ex": "The leaked memo had a subversive effect on morale.",
+     "ex_zh": "泄露的备忘录对士气起到了破坏作用。",
+     "ex_ja": "流出したメモは士気に破壊的な影響を与えた。",
+     "parts": [
+      [
+       "sub-",
+       "在下",
+       "下から"
+      ],
+      [
+       "vers",
+       "转",
+       "向きを変える"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "subvert (v.)",
+       "颠覆",
+       "覆す"
+      ],
+      [
+       "subversion (n.)",
+       "颠覆",
+       "破壊活動"
+      ]
+     ],
+     "note": {
+      "zh": "sub（在下）+ vers（转）：从下面把它翻过来。",
+      "ja": "sub（下から）+ vers（回す）：下からひっくり返す。"
+     }
+    },
+    {
+     "w": "universally",
+     "pos": "adv.",
+     "ipa": "/ˌjuːnɪˈvɝːsəli/",
+     "zh": "普遍地；一致地",
+     "ja": "普遍的に；一様に",
+     "ex": "The new safety rule was universally welcomed by staff.",
+     "ex_zh": "新的安全规定受到全体员工的普遍欢迎。",
+     "ex_ja": "新しい安全規則は従業員に広く歓迎された。",
+     "parts": [
+      [
+       "uni-",
+       "一",
+       "一つ"
+      ],
+      [
+       "vers",
+       "转",
+       "向きを変える"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ly",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "universal (adj.)",
+       "普遍的",
+       "普遍的な"
+      ],
+      [
+       "universality (n.)",
+       "普遍性",
+       "普遍性"
+      ]
+     ],
+     "note": {
+      "zh": "uni（一）+ vers（转）：转向同一个方向，即全体、普遍。",
+      "ja": "uni（一つ）+ vers（回す）：一つの方向へ向く、つまり全体。"
+     }
+    },
+    {
+     "w": "irreversible",
+     "pos": "adj.",
+     "ipa": "/ˌɪrɪˈvɝːsəbl/",
+     "zh": "不可逆的；无法挽回的",
+     "ja": "元に戻せない",
+     "ex": "Deleting the master file is an irreversible step.",
+     "ex_zh": "删除主文件是无法挽回的一步。",
+     "ex_ja": "マスターファイルの削除は元に戻せない操作だ。",
+     "parts": [
+      [
+       "ir-",
+       "不（im/in 的变体）",
+       "〜でない"
+      ],
+      [
+       "re-",
+       "回",
+       "戻して"
+      ],
+      [
+       "vers",
+       "转",
+       "向きを変える"
+      ],
+      [
+       "-ible",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "reverse (v./n.)",
+       "逆转；相反",
+       "逆にする；反対"
+      ],
+      [
+       "reversal (n.)",
+       "逆转",
+       "逆転"
+      ]
+     ],
+     "note": {
+      "zh": "ir（不）+ re（回）+ vers（转）+ -ible：不能转回去。",
+      "ja": "ir（否定）+ re（戻す）+ vers（回す）+ -ible：元へ戻せない。"
+     }
+    },
+    {
+     "w": "averse",
+     "pos": "adj.",
+     "ipa": "/əˈvɝːs/",
+     "zh": "反对的；厌恶的",
+     "ja": "嫌って；反対で",
+     "ex": "Investors are averse to risk in a falling market.",
+     "ex_zh": "在下跌的市场中，投资者规避风险。",
+     "ex_ja": "下落相場では投資家はリスクを嫌う。",
+     "parts": [
+      [
+       "a-（ab-）",
+       "离开",
+       "離れて"
+      ],
+      [
+       "vers",
+       "转",
+       "向きを変える"
+      ]
+     ],
+     "forms": [
+      [
+       "averse to",
+       "不愿；反对",
+       "〜を嫌う"
+      ],
+      [
+       "aversion (n.)",
+       "厌恶",
+       "嫌悪"
+      ]
+     ],
+     "note": {
+      "zh": "a（离开）+ vers（转）：把脸转开，即厌恶、回避。",
+      "ja": "a（離れて）+ vers（回す）：顔を背ける、つまり嫌う。"
+     }
+    },
+    {
+     "w": "adversarial",
+     "pos": "adj.",
+     "ipa": "/ˌædvərˈsɛriəl/",
+     "zh": "对抗性的；敌对的",
+     "ja": "対立的な",
+     "ex": "The two departments have an adversarial relationship over budgets.",
+     "ex_zh": "两个部门在预算问题上关系对立。",
+     "ex_ja": "両部署は予算をめぐって対立的な関係にある。",
+     "parts": [
+      [
+       "ad-",
+       "朝向",
+       "〜に向かって"
+      ],
+      [
+       "vers",
+       "转",
+       "向きを変える"
+      ],
+      [
+       "-ary",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ial",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "adversary (n.)",
+       "对手",
+       "敵対者"
+      ],
+      [
+       "adversarial process",
+       "对抗程序",
+       "対立的手続き"
+      ]
+     ],
+     "note": {
+      "zh": "ad（朝向）+ vers（转）：脸朝向对方，即对立。",
+      "ja": "ad（〜に向かって）+ vers（回す）：相手に顔を向ける、つまり対立。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nego",
+   "title_zh": "主题：谈判、分歧与妥协",
+   "title_ja": "テーマ：交渉・意見の相違・妥協",
+   "words": [
+    {
+     "w": "rapprochement",
+     "pos": "n.",
+     "ipa": "/ˌræproʊʃˈmɑːn/",
+     "zh": "重修旧好；关系缓和",
+     "ja": "和解；関係改善",
+     "ex": "The two rivals reached a rapprochement after months of tension.",
+     "ex_zh": "经过数月紧张后，两家对手关系得到缓和。",
+     "ex_ja": "数か月の緊張の後、両社は関係を改善した。",
+     "parts": [],
+     "forms": [
+      [
+       "rapprochement between",
+       "……之间的和解",
+       "〜間の和解"
+      ],
+      [
+       "seek a rapprochement",
+       "寻求缓和",
+       "和解を図る"
+      ]
+     ],
+     "note": {
+      "zh": "法语借词，意为“拉近”。",
+      "ja": "フランス語からの借用語で「近づけること」。"
+     }
+    },
+    {
+     "w": "conciliatory",
+     "pos": "adj.",
+     "ipa": "/kənˈsɪliətɔːri/",
+     "zh": "安抚的；调和的",
+     "ja": "なだめるような；融和的な",
+     "ex": "She struck a conciliatory tone in the closing remarks.",
+     "ex_zh": "她在结束语中采取了缓和的语气。",
+     "ex_ja": "彼女は締めの発言で融和的な口調をとった。",
+     "parts": [
+      [
+       "con-",
+       "一起",
+       "共に"
+      ],
+      [
+       "cili",
+       "召集",
+       "呼ぶ"
+      ],
+      [
+       "-atory",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "conciliate (v.)",
+       "安抚",
+       "なだめる"
+      ],
+      [
+       "conciliation (n.)",
+       "调解",
+       "調停"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 conciliare“召集在一起、使和睦”。",
+      "ja": "ラテン語 conciliare「集める・和解させる」。"
+     }
+    },
+    {
+     "w": "acquiesce",
+     "pos": "v.",
+     "ipa": "/ˌækwiˈɛs/",
+     "zh": "默许；勉强同意",
+     "ja": "黙認する；しぶしぶ従う",
+     "ex": "The supplier finally acquiesced to the revised terms.",
+     "ex_zh": "供应商最终默许了修改后的条款。",
+     "ex_ja": "サプライヤーはついに改定条件に黙って従った。",
+     "parts": [
+      [
+       "ac-",
+       "向",
+       "〜へ"
+      ],
+      [
+       "quiesc",
+       "安静",
+       "静まる"
+      ]
+     ],
+     "forms": [
+      [
+       "acquiescence (n.)",
+       "默许",
+       "黙認"
+      ],
+      [
+       "acquiesce in",
+       "默许",
+       "〜に黙って従う"
+      ]
+     ],
+     "note": {
+      "zh": "ac（向）+ quiesc（安静）：安静下来不再反对。",
+      "ja": "ac（〜へ）+ quiesc（静まる）：静かになり反対をやめる。"
+     }
+    },
+    {
+     "w": "intransigent",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtrænsɪdʒənt/",
+     "zh": "不妥协的；强硬的",
+     "ja": "頑として譲らない",
+     "ex": "The union remained intransigent on the pay issue.",
+     "ex_zh": "工会在薪酬问题上依然不肯妥协。",
+     "ex_ja": "組合は賃金問題で頑として譲らなかった。",
+     "parts": [
+      [
+       "in-",
+       "不",
+       "〜でない"
+      ],
+      [
+       "trans",
+       "越过",
+       "越えて"
+      ],
+      [
+       "ig（ag）",
+       "行动",
+       "行う"
+      ],
+      [
+       "-ent",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "intransigence (n.)",
+       "不妥协",
+       "強硬さ"
+      ],
+      [
+       "intransigent stance",
+       "强硬立场",
+       "強硬な姿勢"
+      ]
+     ],
+     "note": {
+      "zh": "in（不）+ trans + ig（行动）：不肯“过去”，即不让步。",
+      "ja": "in（否定）+ trans + ig（行う）：譲歩へ進まない。"
+     }
+    },
+    {
+     "w": "impasse",
+     "pos": "n.",
+     "ipa": "/ˈɪmpæs/",
+     "zh": "僵局；死胡同",
+     "ja": "行き詰まり",
+     "ex": "Talks reached an impasse over delivery dates.",
+     "ex_zh": "谈判在交货日期问题上陷入僵局。",
+     "ex_ja": "交渉は納期をめぐって行き詰まった。",
+     "parts": [
+      [
+       "im-",
+       "不",
+       "〜ない"
+      ],
+      [
+       "passe",
+       "通过",
+       "通る"
+      ]
+     ],
+     "forms": [
+      [
+       "break the impasse",
+       "打破僵局",
+       "行き詰まりを打開する"
+      ],
+      [
+       "reach an impasse",
+       "陷入僵局",
+       "行き詰まる"
+      ]
+     ],
+     "note": {
+      "zh": "法语 impasse：无路可通之处。",
+      "ja": "フランス語 impasse：通り抜けられない所。"
+     }
+    },
+    {
+     "w": "bargaining",
+     "pos": "n.",
+     "ipa": "/ˈbɑːrɡənɪŋ/",
+     "zh": "讨价还价；协商",
+     "ja": "交渉；駆け引き",
+     "ex": "Collective bargaining continues between management and staff.",
+     "ex_zh": "劳资之间的集体谈判仍在继续。",
+     "ex_ja": "経営側と従業員の間で団体交渉が続いている。",
+     "parts": [],
+     "forms": [
+      [
+       "collective bargaining",
+       "集体谈判",
+       "団体交渉"
+      ],
+      [
+       "bargaining power",
+       "谈判筹码",
+       "交渉力"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，bargain 来自古法语 bargaigner“讨价还价”。",
+      "ja": "信頼できる語根分解はない。bargain は古フランス語 bargaigner「値切る」。"
+     }
+    },
+    {
+     "w": "nonnegotiable",
+     "pos": "adj.",
+     "ipa": "/ˌnɑːnnɪˈɡoʊʃiəbl/",
+     "zh": "不可协商的",
+     "ja": "交渉の余地のない",
+     "ex": "Safety standards are nonnegotiable in this contract.",
+     "ex_zh": "安全标准在本合同中没有商量余地。",
+     "ex_ja": "この契約では安全基準は交渉の余地がない。",
+     "parts": [
+      [
+       "non-",
+       "不",
+       "〜でない"
+      ],
+      [
+       "negoti",
+       "做生意",
+       "取引する"
+      ],
+      [
+       "-able",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "negotiate (v.)",
+       "谈判",
+       "交渉する"
+      ],
+      [
+       "negotiable (adj.)",
+       "可协商的",
+       "交渉可能な"
+      ]
+     ],
+     "note": {
+      "zh": "non（不）+ negotiate（谈判，源自拉丁语 neg-otium“不闲暇，即做生意”）+ -able。",
+      "ja": "non（否定）+ negotiate（ラテン語 negotium「暇でないこと＝商売」）+ -able。"
+     }
+    },
+    {
+     "w": "arbitrate",
+     "pos": "v.",
+     "ipa": "/ˈɑːrbɪtreɪt/",
+     "zh": "仲裁；裁决",
+     "ja": "仲裁する",
+     "ex": "An outside panel will arbitrate the payment dispute.",
+     "ex_zh": "外部小组将对付款纠纷进行仲裁。",
+     "ex_ja": "外部の委員会が支払い紛争を仲裁する。",
+     "parts": [
+      [
+       "arbitr",
+       "裁判者",
+       "裁定者"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "arbitration (n.)",
+       "仲裁",
+       "仲裁"
+      ],
+      [
+       "arbitrator (n.)",
+       "仲裁人",
+       "仲裁人"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 arbiter“裁判、见证人”。",
+      "ja": "ラテン語 arbiter「裁定者・立会人」。"
+     }
+    },
+    {
+     "w": "concur",
+     "pos": "v.",
+     "ipa": "/kənˈkɝː/",
+     "zh": "同意；意见一致",
+     "ja": "同意する；一致する",
+     "ex": "Both reviewers concur that the proposal is sound.",
+     "ex_zh": "两位评审都认同这份提案是可靠的。",
+     "ex_ja": "両審査員とも提案は妥当だという点で一致している。",
+     "parts": [
+      [
+       "con-",
+       "一起",
+       "共に"
+      ],
+      [
+       "cur",
+       "跑",
+       "走る"
+      ]
+     ],
+     "forms": [
+      [
+       "concurrence (n.)",
+       "一致",
+       "同意"
+      ],
+      [
+       "concur with",
+       "同意……",
+       "〜に同意する"
+      ]
+     ],
+     "note": {
+      "zh": "con（一起）+ cur（跑）：朝同一方向跑，即意见一致。",
+      "ja": "con（共に）+ cur（走る）：同じ方向へ走る、つまり一致する。"
+     }
+    },
+    {
+     "w": "dissenting",
+     "pos": "adj.",
+     "ipa": "/dɪˈsɛntɪŋ/",
+     "zh": "持异议的",
+     "ja": "反対意見の",
+     "ex": "One dissenting director voted against the merger.",
+     "ex_zh": "一位持异议的董事投票反对合并。",
+     "ex_ja": "反対意見を持つ取締役が1人、合併に反対票を投じた。",
+     "parts": [
+      [
+       "dis-",
+       "分开",
+       "別々に"
+      ],
+      [
+       "sent",
+       "感觉",
+       "感じる"
+      ],
+      [
+       "-ing",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "dissent (n./v.)",
+       "异议；持异议",
+       "異議；異議を唱える"
+      ],
+      [
+       "dissenter (n.)",
+       "持异议者",
+       "反対者"
+      ]
+     ],
+     "note": {
+      "zh": "dis（分开）+ sent（感觉）：感觉不一样。",
+      "ja": "dis（別々に）+ sent（感じる）：感じ方が違う。"
+     }
+    },
+    {
+     "w": "contentious",
+     "pos": "adj.",
+     "ipa": "/kənˈtɛnʃəs/",
+     "zh": "有争议的；爱争论的",
+     "ja": "議論を呼ぶ；争いを好む",
+     "ex": "The pricing clause was the most contentious item on the agenda.",
+     "ex_zh": "定价条款是议程上争议最大的一项。",
+     "ex_ja": "価格条項は議題の中で最も議論を呼ぶ項目だった。",
+     "parts": [
+      [
+       "con-",
+       "一起；相对",
+       "共に"
+      ],
+      [
+       "tent",
+       "拉；伸",
+       "引っ張る"
+      ],
+      [
+       "-ious",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "contention (n.)",
+       "争论",
+       "論争"
+      ],
+      [
+       "contentiously (adv.)",
+       "争论地",
+       "議論を呼ぶ形で"
+      ]
+     ],
+     "note": {
+      "zh": "con（相对）+ tent（拉）：互相拉扯，即争执。",
+      "ja": "con（互いに）+ tent（引っ張る）：引っ張り合う、つまり争う。"
+     }
+    },
+    {
+     "w": "amicable",
+     "pos": "adj.",
+     "ipa": "/ˈæmɪkəbl/",
+     "zh": "友好的；和平的",
+     "ja": "友好的な；円満な",
+     "ex": "The partners reached an amicable settlement.",
+     "ex_zh": "合伙人达成了友好的和解。",
+     "ex_ja": "パートナー同士は円満な和解に至った。",
+     "parts": [
+      [
+       "amic",
+       "朋友",
+       "友"
+      ],
+      [
+       "-able",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "amicably (adv.)",
+       "友好地",
+       "円満に"
+      ],
+      [
+       "amicable divorce",
+       "和平离婚",
+       "円満な離婚"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 amicus“朋友”。",
+      "ja": "ラテン語 amicus「友」。"
+     }
+    },
+    {
+     "w": "parity",
+     "pos": "n.",
+     "ipa": "/ˈpærəti/",
+     "zh": "对等；平价",
+     "ja": "同等；平価",
+     "ex": "Staff demanded pay parity with the other branches.",
+     "ex_zh": "员工要求与其他分公司薪酬对等。",
+     "ex_ja": "従業員は他の支店との賃金の同等性を求めた。",
+     "parts": [
+      [
+       "par",
+       "相等",
+       "等しい"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "par (n.)",
+       "同等；标准",
+       "同等；基準"
+      ],
+      [
+       "on a par with",
+       "与……同等",
+       "〜と同等"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 par“相等”。",
+      "ja": "ラテン語 par「等しい」。"
+     }
+    },
+    {
+     "w": "brinkmanship",
+     "pos": "n.",
+     "ipa": "/ˈbrɪŋkmənʃɪp/",
+     "zh": "边缘政策；极限施压",
+     "ja": "瀬戸際戦術",
+     "ex": "Corporate brinkmanship nearly ended the supplier talks.",
+     "ex_zh": "企业间的极限施压几乎终结了与供应商的谈判。",
+     "ex_ja": "企業の瀬戸際戦術でサプライヤーとの交渉が決裂しかけた。",
+     "parts": [
+      [
+       "brink",
+       "边缘",
+       "縁"
+      ],
+      [
+       "-man-",
+       "人",
+       "人"
+      ],
+      [
+       "-ship",
+       "状态",
+       "状態"
+      ]
+     ],
+     "forms": [
+      [
+       "brink (n.)",
+       "边缘",
+       "瀬戸際"
+      ],
+      [
+       "on the brink of",
+       "濒临",
+       "〜の瀬戸際で"
+      ]
+     ],
+     "note": {
+      "zh": "brink（边缘）+ man + -ship：把局势推到崩溃边缘的手法，本族词拼合。",
+      "ja": "brink（縁）+ man + -ship：崖っぷちまで押す手法。ゲルマン系語の合成。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "title_zh": "主题：预算、节俭与浪费",
+   "title_ja": "テーマ：予算・倹約・浪費",
+   "words": [
+    {
+     "w": "frugality",
+     "pos": "n.",
+     "ipa": "/fruːˈɡæləti/",
+     "zh": "节俭",
+     "ja": "倹約",
+     "ex": "The firm's frugality kept its overhead remarkably low.",
+     "ex_zh": "公司的节俭使其管理费用保持在很低水平。",
+     "ex_ja": "その会社の倹約ぶりのおかげで間接費は非常に低く抑えられた。",
+     "parts": [
+      [
+       "frug",
+       "果实；有益",
+       "実り"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "frugal (adj.)",
+       "节俭的",
+       "倹約家の"
+      ],
+      [
+       "frugally (adv.)",
+       "节俭地",
+       "質素に"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 frugalis，源自 frux“果实”，引申为朴实有益。",
+      "ja": "ラテン語 frux「実り」から frugalis「質素な」。"
+     }
+    },
+    {
+     "w": "thrifty",
+     "pos": "adj.",
+     "ipa": "/ˈθrɪfti/",
+     "zh": "节约的；精打细算的",
+     "ja": "倹約家の；やりくり上手な",
+     "ex": "Thrifty travelers book flights months in advance.",
+     "ex_zh": "精打细算的旅客会提前几个月订机票。",
+     "ex_ja": "やりくり上手な旅行者は何か月も前に航空券を予約する。",
+     "parts": [
+      [
+       "thrift",
+       "节约",
+       "倹約"
+      ],
+      [
+       "-y",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "thrift (n.)",
+       "节约",
+       "倹約"
+      ],
+      [
+       "thrift store",
+       "旧货店",
+       "リサイクルショップ"
+      ]
+     ],
+     "note": {
+      "zh": "thrift 源自古诺尔斯语 thrift“繁荣”，非拉丁词根。",
+      "ja": "thrift は古ノルド語「繁栄」から。ラテン語根ではない。"
+     }
+    },
+    {
+     "w": "lavish",
+     "pos": "adj.",
+     "ipa": "/ˈlævɪʃ/",
+     "zh": "奢华的；大方的",
+     "ja": "豪華な；惜しみない",
+     "ex": "The company cut back on lavish year-end parties.",
+     "ex_zh": "公司削减了奢华的年终聚会。",
+     "ex_ja": "会社は豪華な忘年会を縮小した。",
+     "parts": [],
+     "forms": [
+      [
+       "lavishly (adv.)",
+       "奢华地",
+       "惜しみなく"
+      ],
+      [
+       "lavish spending",
+       "挥霍性开支",
+       "惜しみない出費"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，来自古法语 lavasse“倾盆大雨”。",
+      "ja": "信頼できる語根分解はない。古フランス語 lavasse「どしゃ降り」から。"
+     }
+    },
+    {
+     "w": "miserly",
+     "pos": "adj.",
+     "ipa": "/ˈmaɪzərli/",
+     "zh": "吝啬的",
+     "ja": "けちな",
+     "ex": "A miserly budget left no room for training.",
+     "ex_zh": "吝啬的预算让培训没有了空间。",
+     "ex_ja": "けちな予算では研修に回す余地がなかった。",
+     "parts": [
+      [
+       "miser",
+       "吝啬鬼",
+       "守銭奴"
+      ],
+      [
+       "-ly",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "miser (n.)",
+       "守财奴",
+       "守銭奴"
+      ],
+      [
+       "miserliness (n.)",
+       "吝啬",
+       "けち"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 miser“可怜的、悲惨的”，后指吝啬的人。",
+      "ja": "ラテン語 miser「惨めな」から、のちに守銭奴を指す。"
+     }
+    },
+    {
+     "w": "parsimonious",
+     "pos": "adj.",
+     "ipa": "/ˌpɑːrsəˈmoʊniəs/",
+     "zh": "过分节省的；小气的",
+     "ja": "極端に倹約する",
+     "ex": "The parsimonious manager refused to replace the old copier.",
+     "ex_zh": "小气的经理不肯更换旧复印机。",
+     "ex_ja": "ケチな部長は古いコピー機の交換を拒んだ。",
+     "parts": [
+      [
+       "pars",
+       "节省",
+       "節約する"
+      ],
+      [
+       "-imony",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-ious",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "parsimony (n.)",
+       "过分节俭",
+       "極端な倹約"
+      ],
+      [
+       "parsimoniously (adv.)",
+       "吝啬地",
+       "けちけちと"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 parcere“节省”（pars- 为其变形）。",
+      "ja": "ラテン語 parcere「節約する」（pars- はその変形）。"
+     }
+    },
+    {
+     "w": "outlays",
+     "pos": "n.",
+     "ipa": "/ˈaʊtleɪz/",
+     "zh": "支出；经费",
+     "ja": "支出；経費",
+     "ex": "Capital outlays rose sharply after the factory upgrade.",
+     "ex_zh": "工厂升级后，资本性支出大幅上升。",
+     "ex_ja": "工場の改修後、設備投資の支出が大きく増えた。",
+     "parts": [
+      [
+       "out",
+       "出",
+       "出"
+      ],
+      [
+       "lay",
+       "放",
+       "置く"
+      ]
+     ],
+     "forms": [
+      [
+       "outlay (n./v.)",
+       "支出；花费",
+       "支出；支出する"
+      ],
+      [
+       "capital outlay",
+       "资本支出",
+       "資本的支出"
+      ]
+     ],
+     "note": {
+      "zh": "out（出）+ lay（放）：拿出去的钱。本族词合成。",
+      "ja": "out（出）+ lay（置く）：出ていくお金。ゲルマン系語の合成。"
+     }
+    },
+    {
+     "w": "disburse",
+     "pos": "v.",
+     "ipa": "/dɪsˈbɝːs/",
+     "zh": "支付；拨款",
+     "ja": "支払う；支出する",
+     "ex": "The fund will disburse the grant in two installments.",
+     "ex_zh": "基金会将分两期拨付这笔补助。",
+     "ex_ja": "基金は助成金を2回に分けて支払う。",
+     "parts": [
+      [
+       "dis-",
+       "分开",
+       "分けて"
+      ],
+      [
+       "burse",
+       "钱袋",
+       "財布"
+      ]
+     ],
+     "forms": [
+      [
+       "disbursement (n.)",
+       "支付；支出",
+       "支払い"
+      ],
+      [
+       "disburse funds",
+       "拨款",
+       "資金を支出する"
+      ]
+     ],
+     "note": {
+      "zh": "dis（分开）+ burse（钱袋，源自希腊语 byrsa“皮革”）：从钱包里分出钱。",
+      "ja": "dis（分けて）+ burse（財布）：財布から出す。"
+     }
+    },
+    {
+     "w": "expenditures",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɛndɪtʃərz/",
+     "zh": "支出；开销",
+     "ja": "支出；歳出",
+     "ex": "Government expenditures on road repair increased this year.",
+     "ex_zh": "今年政府在道路维修上的开支增加了。",
+     "ex_ja": "今年は道路補修への政府支出が増えた。",
+     "parts": [
+      [
+       "ex-",
+       "出",
+       "外へ"
+      ],
+      [
+       "pend",
+       "称重；支付",
+       "量る；支払う"
+      ],
+      [
+       "-iture",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "expend (v.)",
+       "花费",
+       "費やす"
+      ],
+      [
+       "expenditure (n.)",
+       "支出",
+       "支出"
+      ]
+     ],
+     "note": {
+      "zh": "ex（出）+ pend（称重、支付）：称出去的钱。",
+      "ja": "ex（外へ）+ pend（量る・支払う）：量って払い出す。"
+     }
+    },
+    {
+     "w": "prudence",
+     "pos": "n.",
+     "ipa": "/ˈpruːdns/",
+     "zh": "审慎；精明",
+     "ja": "慎重さ；賢明さ",
+     "ex": "Financial prudence helped the firm survive the downturn.",
+     "ex_zh": "财务上的审慎帮助公司度过了低迷期。",
+     "ex_ja": "財務面の慎重さが不況を乗り切る助けになった。",
+     "parts": [
+      [
+       "pro-",
+       "向前",
+       "前へ"
+      ],
+      [
+       "vid",
+       "看",
+       "見る"
+      ],
+      [
+       "-ence",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "prudent (adj.)",
+       "审慎的",
+       "慎重な"
+      ],
+      [
+       "prudently (adv.)",
+       "审慎地",
+       "慎重に"
+      ]
+     ],
+     "note": {
+      "zh": "pru- 是 providentia“远见”的缩略：能向前看。",
+      "ja": "pru- は providentia「先見」の短縮形：先を見通す。"
+     }
+    },
+    {
+     "w": "profligate",
+     "pos": "adj.",
+     "ipa": "/ˈprɑːflɪɡət/",
+     "zh": "挥霍的；放荡的",
+     "ja": "浪費的な",
+     "ex": "The profligate department overspent its budget by half.",
+     "ex_zh": "这个挥霍的部门超支了一半预算。",
+     "ex_ja": "その浪費的な部署は予算を5割超過した。",
+     "parts": [
+      [
+       "pro-",
+       "向前",
+       "前へ"
+      ],
+      [
+       "flig",
+       "打击；驱赶",
+       "打つ"
+      ],
+      [
+       "-ate",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "profligacy (n.)",
+       "挥霍",
+       "浪費"
+      ],
+      [
+       "profligate spending",
+       "挥霍性支出",
+       "放漫な支出"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 profligare“击倒、毁掉”：把钱财击垮。",
+      "ja": "ラテン語 profligare「打ち倒す」：財産を使い果たす。"
+     }
+    },
+    {
+     "w": "squander",
+     "pos": "v.",
+     "ipa": "/ˈskwɑːndər/",
+     "zh": "浪费；挥霍",
+     "ja": "浪費する",
+     "ex": "The firm squandered its cash reserves on failed projects.",
+     "ex_zh": "公司把现金储备浪费在失败的项目上。",
+     "ex_ja": "その会社は失敗したプロジェクトに現金準備を浪費した。",
+     "parts": [],
+     "forms": [
+      [
+       "squander an opportunity",
+       "浪费机会",
+       "機会を無駄にする"
+      ],
+      [
+       "squandered (adj.)",
+       "被浪费的",
+       "浪費された"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，来源不明（16 世纪起使用）。",
+      "ja": "信頼できる語根分解はない。語源は不明（16世紀から使用）。"
+     }
+    },
+    {
+     "w": "wasteful",
+     "pos": "adj.",
+     "ipa": "/ˈweɪstfl/",
+     "zh": "浪费的",
+     "ja": "無駄の多い",
+     "ex": "Printing every draft is wasteful and costly.",
+     "ex_zh": "每份草稿都打印既浪费又昂贵。",
+     "ex_ja": "下書きを全部印刷するのは無駄が多く高くつく。",
+     "parts": [
+      [
+       "waste",
+       "浪费",
+       "無駄"
+      ],
+      [
+       "-ful",
+       "充满",
+       "〜に満ちた"
+      ]
+     ],
+     "forms": [
+      [
+       "waste (n./v.)",
+       "浪费",
+       "無駄；浪費する"
+      ],
+      [
+       "wastefully (adv.)",
+       "浪费地",
+       "無駄に"
+      ]
+     ],
+     "note": {
+      "zh": "waste 来自拉丁语 vastus“空的、荒芜的”（经古法语）。",
+      "ja": "waste はラテン語 vastus「空の・荒れた」から（古フランス語経由）。"
+     }
+    },
+    {
+     "w": "overspend",
+     "pos": "v.",
+     "ipa": "/ˌoʊvərˈspɛnd/",
+     "zh": "超支；过度花费",
+     "ja": "使いすぎる",
+     "ex": "Several teams overspend in the final quarter.",
+     "ex_zh": "几个团队在最后一个季度超支。",
+     "ex_ja": "いくつかのチームが最終四半期に予算を使いすぎる。",
+     "parts": [
+      [
+       "over-",
+       "过度",
+       "超えて"
+      ],
+      [
+       "spend",
+       "花费",
+       "使う"
+      ]
+     ],
+     "forms": [
+      [
+       "overspending (n.)",
+       "超支",
+       "使いすぎ"
+      ],
+      [
+       "overspend the budget",
+       "预算超支",
+       "予算を超過する"
+      ]
+     ],
+     "note": {
+      "zh": "over（过度）+ spend（花费）。spend 来自拉丁语 expendere（称出，同 pend）。",
+      "ja": "over（過度に）+ spend（使う）。spend はラテン語 expendere（量り出す、pend と同系）から。"
+     }
+    },
+    {
+     "w": "buffer",
+     "pos": "n.",
+     "ipa": "/ˈbʌfər/",
+     "zh": "缓冲；缓冲储备",
+     "ja": "緩衝；余裕",
+     "ex": "A small cash buffer protects the firm from sudden costs.",
+     "ex_zh": "少量现金缓冲能保护公司应对突发开支。",
+     "ex_ja": "少額の現金の余裕が突然の出費から会社を守る。",
+     "parts": [],
+     "forms": [
+      [
+       "buffer stock",
+       "缓冲库存",
+       "安全在庫"
+      ],
+      [
+       "buffer against",
+       "缓冲……",
+       "〜から守る緩衝材"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，拟声词，来自古法语 buffe“撞击”。",
+      "ja": "信頼できる語根分解はない。古フランス語 buffe「打撃」に由来する擬音的な語。"
+     }
+    }
+   ]
+  }
+ ]
+}

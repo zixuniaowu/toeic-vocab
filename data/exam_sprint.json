@@ -10497,6 +10497,416 @@
      "src": "ep24"
     }
    ]
+  },
+  "60": {
+   "date": "2026-12-02",
+   "focus_zh": "考后轻复习：Part 5 复习 8 题 + Part 7 两篇",
+   "focus_ja": "試験後の軽い復習：Part 5 復習8問＋Part 7 の2題",
+   "grammar": [
+    {
+     "id": "T3-Q108",
+     "label": "Test 3 · Q108",
+     "test": 3,
+     "no": 108,
+     "part": 5,
+     "q": "Employees are encouraged to update ------- in the shared calendar to avoid scheduling conflicts.",
+     "options": [
+      "appointing",
+      "appointments",
+      "appointed",
+      "appoint"
+     ],
+     "answer": "B",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "及物动词 update + 宾语名词 appointments",
+     "tip_ja": "他動詞 update + 目的語の名詞 appointments",
+     "src": "ep51",
+     "exp_zh": "update 是及物动词，空格作宾语需要名词，选 (B) appointments（预约、约会）。",
+     "exp_ja": "他動詞 update の目的語なので名詞 (B) appointments（予定、約束）。",
+     "vocab_zh": [
+      "scheduling conflict 日程冲突"
+     ],
+     "vocab_ja": [
+      "scheduling conflict 予定の重複"
+     ]
+    },
+    {
+     "id": "T3-Q110",
+     "label": "Test 3 · Q110",
+     "test": 3,
+     "no": 110,
+     "part": 5,
+     "q": "Connie's Adhesives is best known for manufacturing ------- multipurpose glues for automotive use.",
+     "options": [
+      "excel",
+      "excellent",
+      "excelled",
+      "excels"
+     ],
+     "answer": "B",
+     "topic_zh": "词性",
+     "topic_ja": "品詞",
+     "tip_zh": "形容词修饰名词短语 multipurpose glues → excellent",
+     "tip_ja": "形容詞が名詞句 multipurpose glues を修飾 → excellent",
+     "src": "ep51",
+     "exp_zh": "空格修饰名词 multipurpose glues，需要形容词，选 (B) excellent（优秀的）。",
+     "exp_ja": "名詞 multipurpose glues を修飾する形容詞が必要。(B) excellent。",
+     "vocab_zh": [
+      "adhesive 黏合剂",
+      "multipurpose 多用途的"
+     ],
+     "vocab_ja": [
+      "adhesive 接着剤",
+      "multipurpose 多目的の"
+     ]
+    },
+    {
+     "id": "T1-Q102",
+     "label": "Test 1 · Q102",
+     "test": 1,
+     "no": 102,
+     "part": 5,
+     "q": "Dr. Ko ------- his partners have a special interest in rehabilitative medicine.",
+     "options": [
+      "and",
+      "but",
+      "so",
+      "both"
+     ],
+     "answer": "A",
+     "topic_zh": "介词 vs 连词",
+     "topic_ja": "前置詞 vs 接続詞",
+     "tip_zh": "连接两个名词作主语 + 复数动词 have → and",
+     "tip_ja": "2つの名詞をつないで主語に + 複数の動詞 have → and",
+     "src": "ep53",
+     "exp_zh": "主语“Dr. Ko ___ his partners”连接两个名词，动词用复数 have，说明是并列主语“A and B”，A正确。but/so 不连接这种复数主语，both 需写成 both A and B。",
+     "exp_ja": "主語「Dr. Ko ___ his partners」は2つの名詞をつなぎ、動詞が複数形の have なので、「A and B」の並列主語だとわかる。Aが正解。but/so はこのような複数主語を作らず、both は both A and B の形が必要。",
+     "vocab_zh": "partner 合伙人；rehabilitative medicine 康复医学",
+     "vocab_ja": "partner 共同経営者；rehabilitative medicine リハビリテーション医学"
+    },
+    {
+     "id": "T1-Q111",
+     "label": "Test 1 · Q111",
+     "test": 1,
+     "no": 111,
+     "part": 5,
+     "q": "New residents should contact the Ewing Water Department ------- by e-mail or phone to activate their account.",
+     "options": [
+      "than",
+      "either",
+      "besides",
+      "as if"
+     ],
+     "answer": "B",
+     "topic_zh": "介词 vs 连词",
+     "topic_ja": "前置詞 vs 接続詞",
+     "tip_zh": "看到后面的 or → 成对连词 either A or B",
+     "tip_ja": "後ろの or に注目 → 相関接続詞 either A or B",
+     "src": "ep53",
+     "exp_zh": "与后面的 or 构成 either A or B“要么…要么…”，B正确。than 用于比较，besides“除…之外”，as if“好像”，都不能与 or 搭配。",
+     "exp_ja": "後ろの or と組み合わせて either A or B「AかBのどちらか」となるので、Bが正解。than は比較、besides は「～に加えて」、as if は「まるで～のように」で、いずれも or と組み合わせられない。",
+     "vocab_zh": "contact 联系；activate an account 激活账户",
+     "vocab_ja": "contact 連絡する；activate an account アカウントを有効にする"
+    },
+    {
+     "id": "T1-Q112",
+     "label": "Test 1 · Q112",
+     "test": 1,
+     "no": 112,
+     "part": 5,
+     "q": "Applications for the software engineer position ------- online at vntsystems.net.",
+     "options": [
+      "submitted",
+      "are submitting",
+      "must submit",
+      "must be submitted"
+     ],
+     "answer": "D",
+     "topic_zh": "时态 · 语态",
+     "topic_ja": "時制 · 態",
+     "tip_zh": "申请“被提交” → 被动；后无宾语 → must be submitted",
+     "tip_ja": "申請書は「提出される」→ 受動態；目的語なし → must be submitted",
+     "src": "ep52",
+     "exp_zh": "主语 Applications（申请）是被提交的对象，需用被动语态，must be submitted 正确。submitted 单独作谓语是主动过去式，are submitting 和 must submit 都是主动，后面也缺宾语。",
+     "exp_ja": "主語 Applications（応募書類）は提出される側なので受動態が必要。must be submitted が正解。submitted 単独では能動の過去形になり、are submitting と must submit も能動態で、しかも目的語が欠けている。",
+     "vocab_zh": "application 申请；position 职位；submit 提交",
+     "vocab_ja": "application 応募（書類）；position 職；submit 提出する"
+    },
+    {
+     "id": "T2-Q106",
+     "label": "Test 2 · Q106",
+     "test": 2,
+     "no": 106,
+     "part": 5,
+     "q": "All silverware orders ------- before midnight tonight will be shipped free of charge.",
+     "options": [
+      "place",
+      "places",
+      "placed",
+      "is placing"
+     ],
+     "answer": "C",
+     "topic_zh": "时态 · 语态",
+     "topic_ja": "時制 · 態",
+     "tip_zh": "已有谓语 will be shipped → 过去分词作后置定语 placed（= that are placed）",
+     "tip_ja": "述語 will be shipped がある → 過去分詞の後置修飾 placed（= that are placed）",
+     "src": "ep52",
+     "exp_zh": "第三组，句子已经有谓语了，空格就不能再放谓语，要用非谓语形式。Test 2 第106题。主语是 All silverware orders，“所有银餐具订单”，空格后面 before midnight tonight，“今晚午夜前”，然后是 will be shipped free of charge，“将免运费发货”。will be shipped 就是整个句子的谓语，所以A place、B places、D is placing 这些谓语形式都不行。空格要修饰 orders：订单是“被下的”，place an order 是“下订单”，订单和 place 是被动关系，用过去分词C placed 放在名词后面，相当于 orders that are placed，“被下的订单”。整句意思是：今晚午夜前下的所有银餐具订单都免运费。一个句子一般只有一个谓语，看到已经有谓语，就在分词、不定式里选。",
+     "exp_ja": "3つ目のグループは、文にすでに述語がある場合です。そのときは空所に述語は入らず、述語以外の形を使います。Test 2 第106問。主語は All silverware orders「銀食器の注文すべて」、空所の後ろは before midnight tonight「今夜0時までに」、そして will be shipped free of charge「送料無料で発送される」が続きます。この will be shipped が文全体の述語なので、A place、B places、D is placing のような述語の形はどれも入りません。空所は orders を修飾します。注文は「出される」ものです。place an order は「注文する」で、注文と place は受け身の関係なので、過去分詞のC placed を名詞の後ろに置きます。orders that are placed「出された注文」と同じ意味です。文全体の意味は「今夜0時までに出された銀食器の注文は、すべて送料無料で発送される」です。1つの文には普通、述語は1つだけです。すでに述語があれば、分詞や不定詞の中から選びましょう。"
+    },
+    {
+     "id": "T2-Q110",
+     "label": "Test 2 · Q110",
+     "test": 2,
+     "no": 110,
+     "part": 5,
+     "q": "Read the application guidelines carefully ------- submitting your résumé and cover letter.",
+     "options": [
+      "over",
+      "within",
+      "before",
+      "across"
+     ],
+     "answer": "C",
+     "topic_zh": "介词 vs 连词",
+     "topic_ja": "前置詞 vs 接続詞",
+     "tip_zh": "后面是动名词 submitting → 介词 before（“提交之前”）",
+     "tip_ja": "後ろが動名詞 submitting → 前置詞 before（「提出する前に」）",
+     "src": "ep53",
+     "exp_zh": "Test 2 第110题。Read the application guidelines carefully，“请仔细阅读申请须知”，空格后面是 submitting your résumé and cover letter，“提交简历和求职信”。submitting 是动名词，相当于名词，前面用介词。四个选项都是介词，所以看意思：先看须知，再交材料，“在提交之前”，选C before。A over“在……上方、超过”，B within“在……之内”，D across“横穿、遍及”，都表达不了时间先后。before 和 after 很特别，既能当介词，后面接名词或动名词，也能当连词，后面接句子，比如 before you submit your résumé 也对。résumé 是“简历”，cover letter 是“求职信”。",
+     "exp_ja": "Test 2 第110問。Read the application guidelines carefully「応募要項をよく読んでください」、空所の後ろは submitting your résumé and cover letter「履歴書とカバーレターを提出すること」です。submitting は動名詞で名詞と同じ働きをするので、前には前置詞を置きます。選択肢は4つとも前置詞なので意味で選びます。まず要項を読み、それから書類を出す、「提出する前に」なので、正解はC before です。A over「…の上に、…を超えて」、B within「…以内に」、D across「…を横切って、…全体に」は、どれも時間の前後を表せません。before と after は特別で、前置詞として名詞や動名詞を続けることも、接続詞として文を続けることもできます。たとえば before you submit your résumé も正しい形です。résumé は「履歴書」、cover letter は「カバーレター、添え状」です。"
+    },
+    {
+     "id": "T2-Q114",
+     "label": "Test 2 · Q114",
+     "test": 2,
+     "no": 114,
+     "part": 5,
+     "q": "The director of product marketing is confident ------- brand awareness in the eastern region will continue to grow.",
+     "options": [
+      "that",
+      "also",
+      "about",
+      "of"
+     ],
+     "answer": "A",
+     "topic_zh": "介词 vs 连词",
+     "topic_ja": "前置詞 vs 接続詞",
+     "tip_zh": "be confident + 完整句子 → 连词 that（about / of 后面只能接名词）",
+     "tip_ja": "be confident + 完全な文 → 接続詞 that（about / of の後ろは名詞だけ）",
+     "src": "ep53",
+     "exp_zh": "Test 2 第114题，最后一题是介词和连词的正面对决。The director of product marketing is confident，“产品营销总监很有信心”，空格后面是 brand awareness in the eastern region will continue to grow，主语 brand awareness，“品牌知名度”，谓语 will continue to grow，“会继续增长”，是完整的句子。C about 和D of 是介词，be confident of 和 be confident about 后面只能接名词，比如 be confident of success，不能接整个句子；B also 是副词。所以用连词 that，be confident that 加句子，“确信……”，选A。整句意思是：产品营销总监确信，东部地区的品牌知名度会继续提升。同样的道理，because 后面接句子，because of 后面接名词；although 接句子，despite 接名词。",
+     "exp_ja": "Test 2 第114問、最後は前置詞と接続詞の直接対決です。The director of product marketing is confident「製品マーケティング部長は自信を持っている」、空所の後ろは brand awareness in the eastern region will continue to grow で、主語は brand awareness「ブランド認知度」、述語は will continue to grow「伸び続ける」の完全な文です。C about と D of は前置詞で、be confident of や be confident about の後ろには be confident of success のように名詞しか置けず、文を丸ごと続けることはできません。B also は副詞です。ですから接続詞 that を使い、be confident that と文で「…と確信している」となり、正解はAです。文全体の意味は「製品マーケティング部長は、東部地域でのブランド認知度が伸び続けると確信している」です。同じ考え方で、because の後ろは文、because of の後ろは名詞、although の後ろは文、despite の後ろは名詞です。"
+    }
+   ],
+   "reading": [
+    {
+     "id": "T3-Q186-190",
+     "label": "Test 3 · Q186–190",
+     "test": 3,
+     "part": 7,
+     "intro": "Questions 186-190 refer to the following flyer, letter, and advertisement.",
+     "docs": [
+      [
+       {
+        "t": "p",
+        "x": "Join us on June 23 to say goodbye to Tom's Food Palace, a landmark in the Knoxville community since it first opened over 40 years ago! Free commemorative T-shirts will be given away to the first 40 people who arrive between 4 and 6 P.M. at the restaurant's parking area."
+       },
+       {
+        "t": "p",
+        "x": "You can also go online at www.tomsfoodpalace.com and purchase a brightly colored T-shirt. The front of the shirt reads \"Tom's Food Palace\" and the back reads \"Happy Retirement, Tom!\" Proceeds from the T-shirt sales will go to Tom's favorite charity, Cooking with Kids, an educational program supporting children in Knoxville schools."
+       },
+       {
+        "t": "p",
+        "x": "[Picture: a T-shirt printed with \"Tom's Food Palace\"]"
+       }
+      ],
+      [
+       {
+        "t": "p",
+        "x": "East Tennessee Herald"
+       },
+       {
+        "t": "p",
+        "x": "Dear Editor:"
+       },
+       {
+        "t": "p",
+        "x": "I have been visiting Tom Hensley's restaurant for breakfast since I was a child. Last week, I brought my granddaughter with me. My favorite waitress, Ms. Rita, wore a T-shirt displaying a surprising message. She explained that Mr. Hensley had sold the business and that a barbeque restaurant will be taking its place. While I like barbeque, nothing will replace the warm atmosphere of Tom's Food Palace, especially at breakfast time! Ever the gracious host, Mr. Hensley customarily greets his morning guests at each table while making sure that their coffee cups are always full."
+       },
+       {
+        "t": "p",
+        "x": "Your chance to visit this restaurant is quickly diminishing. Yesterday I was honored to be one of the first guests who attended Tom's retirement celebration outside of the restaurant. Readers of your newspaper should know they have limited time to enjoy one last meal there!"
+       },
+       {
+        "t": "sign",
+        "x": "Tiffani Chester"
+       }
+      ],
+      [
+       {
+        "t": "title",
+        "x": "Brindel's Barbeque"
+       },
+       {
+        "t": "p",
+        "x": "(formerly Tom's Food Palace)\nSpecializing in chicken and ribs\nGrand opening of our newest location:\n1192 West River Road, Knoxville"
+       },
+       {
+        "t": "p",
+        "x": "Opening July 17\nOpening-day proceeds will be donated to Cooking with Kids."
+       },
+       {
+        "t": "p",
+        "x": "Mention this advertisement and get a free soft drink at any Brindel's Barbecue location, including:\n2300 Park Circle, Oak Ridge\n4049 Swedesford Mall, Corryton\n5 Lantern Lane, Maryville"
+       }
+      ]
+     ],
+     "questions": [
+      {
+       "no": 186,
+       "label": "Test 3 · Q186",
+       "q": "What is the purpose of the flyer?",
+       "options": [
+        "To bring attention to a new charity",
+        "To invite people to a retirement event",
+        "To invite restaurant staff to an anniversary celebration",
+        "To introduce a marketing campaign for a business"
+       ],
+       "answer": "B",
+       "exp_zh": "传单邀请大家 6 月 23 日来与 Tom's Food Palace 告别，T 恤背面写着“Happy Retirement, Tom!”，是邀请参加退休活动，选 (B)。",
+       "exp_ja": "チラシは6月23日に Tom's Food Palace に別れを告げる集まりへの招待で、Tシャツには「Happy Retirement, Tom!」とある。引退イベントへの招待なので (B)。"
+      },
+      {
+       "no": 187,
+       "label": "Test 3 · Q187",
+       "q": "What is most likely true about Ms. Chester?",
+       "options": [
+        "She owns a catering business.",
+        "She used to be employed at Tom's Food Palace.",
+        "She received a free T-shirt on June 23.",
+        "She has organized an event."
+       ],
+       "answer": "C",
+       "exp_zh": "多篇联系：信中说她“昨天”是最早参加 Tom 退休庆祝会的客人之一；传单称 6 月 23 日最早到场的 40 人可获免费纪念 T 恤，所以她很可能拿到了 T 恤，选 (C)。",
+       "exp_ja": "複数文書参照：手紙で彼女は「昨日」引退祝いに最初に来た客の一人だったと書いている。チラシでは6月23日に先着40名に無料Tシャツが配られるので (C)。"
+      },
+      {
+       "no": 188,
+       "label": "Test 3 · Q188",
+       "q": "What does the letter suggest about Mr. Hensley?",
+       "options": [
+        "He has greeted Ms. Chester on multiple occasions.",
+        "He is moving to another town.",
+        "He is transferring his restaurant's ownership to a family member.",
+        "He shared some breakfast recipes with Ms. Chester."
+       ],
+       "answer": "A",
+       "exp_zh": "Chester 从小就来这家店吃早餐，而 Hensley 先生习惯在每桌问候早餐客人，可推知他多次问候过她，选 (A)。店是卖给了烧烤店，(C) 错。",
+       "exp_ja": "Chester さんは子どもの頃から朝食に通っており、Hensley さんはいつも朝の客の各テーブルに挨拶して回る。何度も彼女に挨拶したと考えられるので (A)。店はバーベキュー店に売却されたので (C) は誤り。"
+      },
+      {
+       "no": 189,
+       "label": "Test 3 · Q189",
+       "q": "What do Tom's Food Palace and Brindel's Barbeque have in common?",
+       "options": [
+        "Both support an educational program.",
+        "Both sell gifts online.",
+        "Both were founded in Knoxville.",
+        "Both have been in business for 40 years."
+       ],
+       "answer": "A",
+       "exp_zh": "多篇联系：传单中 T 恤收益捐给 Cooking with Kids（支持学校儿童的教育项目）；广告中 Brindel's 开业当天收益也捐给 Cooking with Kids，选 (A)。",
+       "exp_ja": "複数文書参照：Tシャツの収益は教育プログラム Cooking with Kids に寄付され、広告では Brindel's の開店日の収益も Cooking with Kids に寄付される。(A)。"
+      },
+      {
+       "no": 190,
+       "label": "Test 3 · Q190",
+       "q": "What does the advertisement promote?",
+       "options": [
+        "A festival on West River Road",
+        "The opening of a new business location",
+        "An offer for a discounted meal",
+        "A hiring event for restaurant workers"
+       ],
+       "answer": "B",
+       "exp_zh": "广告宣传 Brindel's 在 West River Road 新店的盛大开业（Grand opening of our newest location），选 (B)。赠送的是免费饮料而非打折餐，(C) 错。",
+       "exp_ja": "広告は West River Road の新店舗のグランドオープン（Grand opening of our newest location）を宣伝しているので (B)。特典は無料ソフトドリンクで割引食事ではない。"
+      }
+     ],
+     "src": "site+ep33"
+    },
+    {
+     "id": "T2-Q164-167",
+     "label": "Test 2 · Q164–167",
+     "test": 2,
+     "part": 7,
+     "intro": "Questions 164-167 refer to the following article.",
+     "text_docs": [
+      "Legurian Responds to Lagging Sales\n\nLongtime customers of Legurian may notice something different when they read through the company's autumn catalog next month. Instead of the big heavy-duty suitcases that the brand is known for, the catalog will feature smaller items, such as briefcases and shoulder bags. This change marks a dramatic shift for a company that once ran advertisements boasting that one Legurian suitcase can hold everything in a person's closet.\n\nLegurian's change in strategy is due more to evolving travel patterns than to the latest fashion magazine trends.\n\n\"Simply put, people are taking fewer long trips, but more short trips,\" said Legurian CEO Gena Morelli. \"People now have an easier time taking a couple of days off work, so they'll take advantage of the cheaper flights now being offered.\"\n\n\"Because of technology, they no longer have to travel to see family, so they're traveling more as tourists,\" she added. \"The two-week trip is becoming rarer, so there's simply less need for large suitcases.\"\n\nA few years ago, industry experts predicted that high airline luggage fees would depress sales of travel accessories. But that prediction turned out to be wrong. Instead, customers appear to be motivated more by convenience than by cost.\n\n\"Our new Peralta shoulder bag is a good example of what customers want,\" said Ms. Morelli. \"It has a sleek, modern design and many small compartments. But what people really love is the fact that it's lightweight and has an ergonomic shoulder strap. They can walk around with it all day in complete comfort.\""
+     ],
+     "questions": [
+      {
+       "no": 164,
+       "label": "Test 2 · Q164",
+       "q": "What is suggested in the article about Legurian?",
+       "options": [
+        "It no longer specializes in oversized luggage.",
+        "It now produces closet storage systems.",
+        "It provides time off for its employees to travel.",
+        "It is not publishing an autumn catalog this year."
+       ],
+       "answer": "A",
+       "exp_zh": "第164题问报道暗示了 Legurian 的什么。第一段说：秋季目录里，不再是这个品牌出名的那种又大又结实的行李箱，而是公文包、单肩包这类小件商品，这对一个曾经打广告吹嘘“一个箱子能装下衣柜里所有东西”的公司来说是个巨大转变。所以它不再专做超大行李箱了，A正确，big heavy-duty suitcases 换成了 oversized luggage。B衣柜收纳系统是由 closet 联想出来的陷阱；D不出秋季目录也错，下个月就会出。lagging 是“下滑的、落后的”，heavy-duty 是“结实耐用的”，briefcase 是“公文包”，boast 是“吹嘘”。",
+       "exp_ja": "第164問は記事から Legurian について何がわかるかを問います。第1段落に、秋のカタログではこのブランドで有名な大きく頑丈なスーツケースではなく、ブリーフケースやショルダーバッグなどの小さな商品を載せるとあり、かつて「Legurian のスーツケース1つでクローゼットの中身が全部入る」と自慢する広告を出していた会社にとって大きな転換だと書かれています。つまり大型スーツケースが専門ではなくなったので、正解はA。big heavy-duty suitcases が oversized luggage に言い換えられています。B のクローゼット収納システムは closet からの連想を狙ったひっかけで、D の秋のカタログを出さないも誤りで、来月出ます。lagging は「伸び悩む」、heavy-duty は「頑丈な」、briefcase は「ブリーフケース」、boast は「自慢する」です。"
+      },
+      {
+       "no": 165,
+       "label": "Test 2 · Q165",
+       "q": "What trend is mentioned in the article?",
+       "options": [
+        "The cost of travel has increased significantly this year.",
+        "Fashion magazines are promoting a wider variety of styles.",
+        "Consumers are becoming more interested in trying different brands.",
+        "Travelers are going on more trips for shorter periods of time."
+       ],
+       "answer": "D",
+       "exp_zh": "第165题问文中提到了什么趋势。CEO Morelli 说：简单来说，人们的长途旅行变少了，短途旅行变多了(people are taking fewer long trips, but more short trips)，两周的旅行越来越少，选D Travelers are going on more trips for shorter periods of time。A旅行费用大涨是陷阱：原文说的是机票更便宜了(cheaper flights)；B时尚杂志也错：原文明说转变更多是因为旅行方式变化，而不是时尚杂志的潮流。evolving 是“不断变化的”，simply put 是“简单来说”，take advantage of 是“利用”，rare 是“少见的”。",
+       "exp_ja": "第165問は記事で述べられている傾向を問います。CEO の Morelli は、簡単に言えば長旅は減り、短い旅行が増えている(people are taking fewer long trips, but more short trips)と言い、2週間の旅行は少なくなっているとも述べているので、正解はD Travelers are going on more trips for shorter periods of time。A の旅費の大幅な上昇はひっかけで、本文では航空券が安くなっている(cheaper flights)とあります。B のファッション誌も誤りで、本文ははっきりと、転換はファッション誌の流行より旅行の仕方の変化によるものだと言っています。evolving は「変化していく」、simply put は「簡単に言えば」、take advantage of は「利用する」、rare は「まれな」です。"
+      },
+      {
+       "no": 166,
+       "label": "Test 2 · Q166",
+       "q": "The word \"depress\" in paragraph 5, line 3, is closest in meaning to",
+       "options": [
+        "reject",
+        "sadden",
+        "reduce",
+        "force"
+       ],
+       "answer": "C",
+       "exp_zh": "第166题是同义词题。原句是“业内专家曾预测，航空公司高昂的行李费会压低旅行配件的销量”，depress 的宾语是 sales“销量”，意思是“使减少、压低”，最接近的是C reduce。B sadden“使悲伤”是 depress 的另一个常见意思，“使沮丧”，但销量不会悲伤，这是最典型的陷阱。accessory 是“配件”，后一句的 convenience 是“方便”。",
+       "exp_ja": "第166問は同義語問題です。元の文は「業界の専門家は、航空会社の高い手荷物料金が旅行用品の売上を落ち込ませると予測した」で、depress の目的語は sales「売上」なので「減らす、押し下げる」の意味です。最も近いのはC reduce。B sadden「悲しませる」は depress のもう1つのよく知られた意味「落ち込ませる」ですが、売上が悲しむことはないので、典型的なひっかけです。accessory は「付属品、小物」、次の文の convenience は「便利さ」です。"
+      },
+      {
+       "no": 167,
+       "label": "Test 2 · Q167",
+       "q": "According to Ms. Morelli, what do customers like most about the Peralta bag?",
+       "options": [
+        "It is affordable.",
+        "It is easy to carry.",
+        "It is visually attractive.",
+        "It contains several pockets."
+       ],
+       "answer": "B",
+       "exp_zh": "第167题问顾客最喜欢 Peralta 包的哪一点。Morelli 先说这款包设计时尚、有很多小隔层，接着用 But 转折：但人们真正喜欢的是它很轻，肩带符合人体工学，背一整天都很舒服。题目问 like most，答案在 what people really love 后面，选B It is easy to carry。C外观好看和D有很多口袋，原文都提到了，但在 But 之前，不是“最喜欢的”，这是本题的陷阱。sleek 是“时尚流线型的”，compartment 是“隔层”，lightweight 是“轻便的”，ergonomic 是“符合人体工学的”。",
+       "exp_ja": "第167問は、お客様が Peralta のバッグの何を一番気に入っているかを問います。Morelli は、まず洗練されたデザインで小さな仕切りが多いと言い、続けて But で、でも本当に好まれているのは軽くて人間工学に基づいた肩ひもがあり、一日中快適に持ち歩けることだと言っています。設問は like most で、答えは what people really love の後ろにあるので、正解はB It is easy to carry。C の見た目の良さと D のポケットの多さも本文に出てきますが But の前で、「一番」ではないので、これがこの問題のひっかけです。sleek は「洗練された」、compartment は「仕切り」、lightweight は「軽量の」、ergonomic は「人間工学に基づいた」です。"
+      }
+     ],
+     "src": "ep23"
+    }
+   ]
   }
  },
  "warmup": {
