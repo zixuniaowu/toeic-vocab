@@ -10907,6 +10907,450 @@
      "src": "ep23"
     }
    ]
+  },
+  "61": {
+   "date": "2026-12-03",
+   "focus_zh": "考后轻复习：Part 5 复习 8 题 + Part 7 两篇",
+   "focus_ja": "試験後の軽い復習：Part 5 復習8問＋Part 7 の2題",
+   "grammar": [
+    {
+     "id": "T3-Q113",
+     "label": "Test 3 · Q113",
+     "test": 3,
+     "no": 113,
+     "part": 5,
+     "q": "Employees must notify the human resources department of any address changes ------- ten days of moving.",
+     "options": [
+      "since",
+      "under",
+      "before",
+      "within"
+     ],
+     "answer": "D",
+     "topic_zh": "介词 vs 连词",
+     "topic_ja": "前置詞 vs 接続詞",
+     "tip_zh": "固定搭配 within ten days of + 动名词（搬家后十天内）",
+     "tip_ja": "決まった形 within ten days of + 動名詞（引っ越してから10日以内）",
+     "src": "ep53",
+     "exp_zh": "within ten days of moving“搬家后十天内”。介词 of 引出起点，只有 within 能构成此结构，选 (D)。",
+     "exp_ja": "within ten days of ...「～から10日以内に」。of と結びつくのは within。(D)。",
+     "vocab_zh": [
+      "notify A of B 通知 A 关于 B"
+     ],
+     "vocab_ja": [
+      "notify A of B A に B を知らせる"
+     ]
+    },
+    {
+     "id": "T3-Q123",
+     "label": "Test 3 · Q123",
+     "test": 3,
+     "no": 123,
+     "part": 5,
+     "q": "It is possible to buy repurposed construction components, ------- it is not recommended.",
+     "options": [
+      "then",
+      "similarly",
+      "because",
+      "though"
+     ],
+     "answer": "D",
+     "topic_zh": "介词 vs 连词",
+     "topic_ja": "前置詞 vs 接続詞",
+     "tip_zh": "两个完整句子 + 让步（可以买，但不推荐）→ 连词 though",
+     "tip_ja": "2つの完全な文 + 譲歩（買えるが勧められない）→ 接続詞 though",
+     "src": "ep53",
+     "exp_zh": "“可以买……，尽管不推荐”是让步关系，连接两个分句用连词 though，选 (D)。",
+     "exp_ja": "「買うことはできるが、推奨はされない」という譲歩関係。接続詞 though (D)。",
+     "vocab_zh": [
+      "repurposed 改作他用的，回收再利用的"
+     ],
+     "vocab_ja": [
+      "repurposed 再利用された"
+     ]
+    },
+    {
+     "id": "T1-Q101",
+     "label": "Test 1 · Q101",
+     "test": 1,
+     "no": 101,
+     "part": 5,
+     "q": "Known for ------- outdoor sculptures, Irina Reyes also creates artwork on paper.",
+     "options": [
+      "her",
+      "she",
+      "hers",
+      "herself"
+     ],
+     "answer": "A",
+     "topic_zh": "关系词 · 代词",
+     "topic_ja": "関係詞 · 代名詞",
+     "tip_zh": "形容词 + 名词前 → 所有格 her",
+     "tip_ja": "形容詞 + 名詞の前 → 所有格 her",
+     "src": "ep54",
+     "exp_zh": "空格在名词短语 outdoor sculptures 前，需要所有格限定词 her，A正确。she 是主格，hers 是名词性物主代词（不能修饰名词），herself 是反身代词。",
+     "exp_ja": "空所は名詞句 outdoor sculptures の前なので、所有格の限定詞 her が必要。Aが正解。she は主格、hers は所有代名詞（名詞を修飾できない）、herself は再帰代名詞。",
+     "vocab_zh": "known for 以…闻名；sculpture 雕塑；artwork 艺术作品",
+     "vocab_ja": "known for ～で知られる；sculpture 彫刻；artwork 芸術作品"
+    },
+    {
+     "id": "T1-Q103",
+     "label": "Test 1 · Q103",
+     "test": 1,
+     "no": 103,
+     "part": 5,
+     "q": "Freshly made sandwiches can be purchased from the food truck ------- the rear of the parking lot.",
+     "options": [
+      "even",
+      "do",
+      "get",
+      "at"
+     ],
+     "answer": "D",
+     "topic_zh": "综合：介词 · 副词 · 连接",
+     "topic_ja": "総まとめ：前置詞 · 副詞 · つなぎ",
+     "tip_zh": "地点介词 at：at the rear of …“在……的后部”",
+     "tip_ja": "場所の前置詞 at：at the rear of …「…の奥に、後方に」",
+     "src": "ep57",
+     "exp_zh": "空格后是地点名词 the rear of the parking lot，需要介词，at（在…处）正确。even 是副词，do/get 是动词，都不能接名词作地点状语。",
+     "exp_ja": "空所の後は場所を表す名詞 the rear of the parking lot なので前置詞が必要。at（～で）が正解。even は副詞、do/get は動詞で、名詞を続けて場所を表すことはできない。",
+     "vocab_zh": "freshly made 新鲜制作的；rear 后部；parking lot 停车场",
+     "vocab_ja": "freshly made 作りたての；rear 後方；parking lot 駐車場"
+    },
+    {
+     "id": "T1-Q105",
+     "label": "Test 1 · Q105",
+     "test": 1,
+     "no": 105,
+     "part": 5,
+     "q": "The Mildorn Processing Plant ------- Nelson City upgraded its equipment for faster production.",
+     "options": [
+      "for",
+      "in",
+      "as",
+      "to"
+     ],
+     "answer": "B",
+     "topic_zh": "综合：介词 · 副词 · 连接",
+     "topic_ja": "総まとめ：前置詞 · 副詞 · つなぎ",
+     "tip_zh": "城市用 in：the plant in Nelson City",
+     "tip_ja": "都市には in：the plant in Nelson City",
+     "src": "ep57",
+     "exp_zh": "“位于 Nelson City 的加工厂”，表示地点的介词 in 正确。for/as/to 都不能表示“在某城市”。",
+     "exp_ja": "「Nelson City にある加工工場」なので、場所を表す前置詞 in が正解。for/as/to はいずれも「ある都市で」を表せない。",
+     "vocab_zh": "processing plant 加工厂；upgrade 升级；equipment 设备",
+     "vocab_ja": "processing plant 加工工場；upgrade 改良する；equipment 設備"
+    },
+    {
+     "id": "T2-Q102",
+     "label": "Test 2 · Q102",
+     "test": 2,
+     "no": 102,
+     "part": 5,
+     "q": "Use of the parking garage is limited to store employees ------- building residents.",
+     "options": [
+      "so",
+      "for",
+      "and",
+      "until"
+     ],
+     "answer": "C",
+     "topic_zh": "介词 vs 连词",
+     "topic_ja": "前置詞 vs 接続詞",
+     "tip_zh": "连接两个名词 store employees / building residents → and",
+     "tip_ja": "2つの名詞 store employees / building residents をつなぐ → and",
+     "src": "ep53",
+     "exp_zh": "Test 2 第102题，和上一题同一个考点。Use of the parking garage is limited to store employees，“停车楼只限商店员工使用”，空格后面是 building residents，“楼里的住户”。空格两边是两个同类的名词，要用并列连词 and 连起来：商店员工和住户都可以用，选C and。A so“所以”连接的是两个句子，表示结果；B for 作介词是“为了、给”，作连词是“因为”，意思都不对；D until“直到”表示时间。be limited to 是“仅限于”，后面接名词。整句意思是：停车楼仅供商店员工和楼内住户使用。",
+     "exp_ja": "Test 2 第102問は、前の問題と同じポイントです。Use of the parking garage is limited to store employees「立体駐車場の利用は店の従業員に限られる」、空所の後ろは building residents「建物の居住者」です。空所の両側は同じ種類の名詞が2つなので、等位接続詞 and でつなぎます。店の従業員と居住者の両方が使えるということで、正解はC and です。A so「だから」は2つの文をつないで結果を表します。B for は前置詞なら「…のために、…に」、接続詞なら「というのは」で、どちらも意味が合いません。D until「…まで」は時間を表します。be limited to は「…に限られる」で、後ろに名詞が来ます。文全体の意味は「立体駐車場は、店の従業員と建物の居住者だけが利用できる」です。"
+    },
+    {
+     "id": "T2-Q112",
+     "label": "Test 2 · Q112",
+     "test": 2,
+     "no": 112,
+     "part": 5,
+     "q": "Please let me know ------- I am eligible to receive a discount on my next purchase from your Web site.",
+     "options": [
+      "then",
+      "often",
+      "except",
+      "whether"
+     ],
+     "answer": "D",
+     "topic_zh": "介词 vs 连词",
+     "topic_ja": "前置詞 vs 接続詞",
+     "tip_zh": "let me know + 宾语从句 → whether（是否）",
+     "tip_ja": "let me know + 目的語の名詞節 → whether（…かどうか）",
+     "src": "ep53",
+     "exp_zh": "Test 2 第112题。连词不只连接两个句子，还能把一个句子变成名词，做宾语。Please let me know，“请告诉我”，know 后面要一个宾语，空格后面是 I am eligible to receive a discount on my next purchase，“我下次购物是否有资格享受折扣”，这是完整的句子。要把这个句子变成 know 的宾语，用连词 whether，“是否”，选D。A then“然后”和B often“经常”是副词，不能引导从句；C except“除了”意思不通。whether 和 if 都能表示“是否”，let me know whether 和 let me know if 都很常见。be eligible to do 是“有资格做某事”，purchase 是“购买、购买的东西”。",
+     "exp_ja": "Test 2 第112問。接続詞は2つの文をつなぐだけでなく、1つの文を名詞のまとまりにして目的語にすることもできます。Please let me know「教えてください」の know の後ろには目的語が必要で、空所の後ろの I am eligible to receive a discount on my next purchase「次回の購入で割引を受けられる資格がある」は完全な文です。この文を know の目的語にするには接続詞 whether「…かどうか」を使うので、正解はDです。A then「それから」と B often「よく」は副詞で節を導けません。C except「…を除いて」は意味が通りません。whether も if も「…かどうか」を表せて、let me know whether も let me know if もよく使います。be eligible to do は「…する資格がある」、purchase は「購入、購入品」です。"
+    },
+    {
+     "id": "T3-Q103",
+     "label": "Test 3 · Q103",
+     "test": 3,
+     "no": 103,
+     "part": 5,
+     "q": "Mr. Noe enjoys listening to audiobooks, ------- he does not mind his long commute to work.",
+     "options": [
+      "for",
+      "but",
+      "so",
+      "or"
+     ],
+     "answer": "C",
+     "topic_zh": "介词 vs 连词",
+     "topic_ja": "前置詞 vs 接続詞",
+     "tip_zh": "两个完整句子 + 因果关系（喜欢听书 → 不介意通勤）→ so",
+     "tip_ja": "2つの完全な文 + 因果関係（オーディオブックが好き → 通勤が苦にならない）→ so",
+     "src": "ep53",
+     "exp_zh": "【解析册 p.181】空格连接前后两个分句。“喜欢听有声书，所以不介意长时间通勤”是因果关系，选表示“所以”的并列连词 (C) so。A for 意为“因为”，因果方向相反；B but、D or 意思不通。",
+     "exp_ja": "【解説冊子 p.181】前後の節をつなぐ等位接続詞。「オーディオブックが好きなので、長い通勤も気にならない」という因果関係なので (C) so。(A) for は「なぜなら」で因果が逆、(B) but と (D) or は文意に合わない。",
+     "vocab_zh": [
+      "mind 介意",
+      "commute 通勤"
+     ],
+     "vocab_ja": [
+      "mind 気にする",
+      "commute 通勤"
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "id": "T2-Q168-171",
+     "label": "Test 2 · Q168–171",
+     "test": 2,
+     "part": 7,
+     "intro": "Questions 168-171 refer to the following e-mail.",
+     "text_docs": [
+      "To: All employees\nFrom: Sunita Dahl\nDate: April 15\nSubject: Important information\n\nDear Employees,\n\nOur company has grown significantly in the five years since its founding, and our current office space no longer meets our needs. — [1] —. Therefore, Urlane Technology will move its headquarters in June to the Goldman-Poole Building downtown. Our new office will be large enough for everyone to have an individual work space, and there will still be room for the company to expand. To facilitate this undertaking, I will hold weekly move update meetings for all department managers. — [2] —.\n\nProfessional movers will be handling the transport of furniture and boxed materials, but employees will be responsible for taking their laptops and confidential materials with them to our new location. — [3] —. On May 15, our public relations department will issue a press release to industry publications and send letters and e-mails to our business partners and key customers announcing our upcoming move. — [4] —. At that time, please inform your customers and important contacts of our new address. All other contact information, including your telephone extension numbers, will remain the same.\n\nSunita Dahl, Office Manager / Moving Coordinator"
+     ],
+     "questions": [
+      {
+       "no": 168,
+       "label": "Test 2 · Q168",
+       "q": "What is the purpose of the e-mail?",
+       "options": [
+        "To schedule a meeting",
+        "To describe an upcoming change",
+        "To welcome a new customer",
+        "To announce a new product"
+       ],
+       "answer": "B",
+       "exp_zh": "第168题问邮件的目的。整封邮件都在讲公司六月要把总部搬到市中心的 Goldman-Poole 大楼，以及搬家怎么安排，选B To describe an upcoming change，搬迁就是一个即将到来的变化。A安排会议是陷阱：文中提到每周开搬迁进度会，但那只是细节。founding 是“创立”。",
+       "exp_ja": "第168問はメールの目的を問います。メール全体が、6月に本社を中心街の Goldman-Poole Building に移すことと、その移転の段取りについてなので、正解はB To describe an upcoming change。移転が今後の変化です。A の会議の予定はひっかけで、毎週の移転の進捗会議は出てきますが、それは細かい情報です。founding は「創業」です。"
+      },
+      {
+       "no": 169,
+       "label": "Test 2 · Q169",
+       "q": "What is indicated about Urlane Technology?",
+       "options": [
+        "It has been operating for five years.",
+        "It has offices in more than one city.",
+        "It employs fewer than 100 people.",
+        "It recently purchased new laptops."
+       ],
+       "answer": "A",
+       "exp_zh": "第169题问关于 Urlane Technology 表明了什么。第一句说：公司成立五年来发展很快(in the five years since its founding)，也就是已经经营五年了，选A It has been operating for five years。D最近买了新笔记本电脑是陷阱：文中只说员工要自己带笔记本电脑去新办公室；C少于一百人，文中没有提人数。",
+       "exp_ja": "第169問は Urlane Technology について何が示されているかを問います。最初の文に、創業から5年で大きく成長した(in the five years since its founding)とあり、つまり5年営業しているので、正解はA It has been operating for five years。D の新しいノートパソコンの購入はひっかけで、本文には社員が自分のノートパソコンを新オフィスに持っていくとあるだけです。C の100人未満は、人数の記載がありません。"
+      },
+      {
+       "no": 170,
+       "label": "Test 2 · Q170",
+       "q": "According to the e-mail, what will the public relations department do on May 15?",
+       "options": [
+        "Hold a meeting with department managers",
+        "Transport boxed materials to another location",
+        "Share information with company business partners",
+        "Send an updated listing of telephone extension numbers to customers"
+       ],
+       "answer": "C",
+       "exp_zh": "第170题问公关部五月十五日要做什么。原文说：五月十五日，公关部会向行业刊物发新闻稿，并给商业伙伴和重要客户发信件和邮件，宣布即将搬迁，选C Share information with company business partners。A和经理开会是 Dahl 本人每周做的事；B运送箱子是专业搬家工人的工作；D发新的分机号码表也错，原文说分机号码保持不变(will remain the same)。press release 是“新闻稿”，publication 是“刊物”，extension 是“分机号”。",
+       "exp_ja": "第170問は5月15日に広報部が何をするかを問います。本文に、5月15日に広報部が業界誌にプレスリリースを出し、取引先と主要顧客に移転を知らせる手紙とメールを送るとあるので、正解はC Share information with company business partners。A の部長たちとの会議は Dahl さん自身が毎週行うこと、B の箱の運搬はプロの引っ越し業者の仕事です。D の新しい内線番号一覧の送付も誤りで、内線番号は変わらない(will remain the same)とあります。press release は「報道発表」、publication は「出版物、刊行物」、extension は「内線番号」です。"
+      },
+      {
+       "no": 171,
+       "label": "Test 2 · Q171",
+       "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Right now, many employees are sharing office space meant for one person.\"",
+       "options": [
+        "[1]",
+        "[2]",
+        "[3]",
+        "[4]"
+       ],
+       "answer": "A",
+       "exp_zh": "第171题是句子插入题：“现在，很多员工在共用本来给一个人用的办公空间。”这是在具体说明“现在的办公室不够用”。[1] 前面一句正好说“目前的办公空间已经满足不了我们的需要”，插入后举例说明，后面 Therefore“因此”要搬家，逻辑通顺；而且后面还说新办公室每个人都会有独立的工作空间(an individual work space)，和“现在共用”形成对比，选A [1]。facilitate 是“促进、使便利”，undertaking 是“任务、工程”，confidential 是“机密的”。",
+       "exp_ja": "第171問は文挿入問題で、「今は多くの社員が1人用のオフィススペースを共有している」という文です。これは「今のオフィスでは足りない」ことの具体例です。[1] の前の文はちょうど「現在のオフィスはもう必要を満たしていない」で、そこにこの例を入れると、後ろの Therefore「そのため」移転する、という流れが自然です。さらに後ろには新しいオフィスでは全員が個別の作業スペース(an individual work space)を持てるとあり、「今は共有している」と対比になっているので、正解はA [1]。facilitate は「円滑にする」、undertaking は「事業、取り組み」、confidential は「機密の」です。"
+      }
+     ],
+     "src": "ep23"
+    },
+    {
+     "id": "T3-Q191-195",
+     "label": "Test 3 · Q191–195",
+     "test": 3,
+     "part": 7,
+     "intro": "Questions 191-195 refer to the following advertisement, e-mail, and profile.",
+     "docs": [
+      [
+       {
+        "t": "title",
+        "x": "Simpleze Business Solutions"
+       },
+       {
+        "t": "p",
+        "x": "Being a marketing manager means taking on the responsibilities of two jobs at once. You must develop a winning marketing strategy. At the same time, you must support team members' creativity and productivity. We offer a live online course for marketing managers that will help you understand how to balance these demands and sharpen your research and communication skills. Our one-day class highlights the most essential skills for your success. The course instructor is Mr. Ananth Roy, Chief Marketing Officer at Batesole Industries. Participation is capped at twelve registrants for each course date."
+       },
+       {
+        "t": "p",
+        "x": "Online course dates (choose one): April 4; April 8; April 13; May 3"
+       },
+       {
+        "t": "p",
+        "x": "Cost:"
+       },
+       {
+        "t": "list",
+        "items": [
+         "Early-bird Registration (by March 10): $299",
+         "Regular Registration (by March 25): $349"
+        ]
+       }
+      ],
+      [
+       {
+        "t": "meta",
+        "rows": [
+         [
+          "From",
+          "Marek Novotny <mnovotny@simplezebusinesssolutions.com>"
+         ],
+         [
+          "To",
+          "Pablo Espinoza <pespinoza@piscesmail.mx>"
+         ],
+         [
+          "Date",
+          "March 9"
+         ],
+         [
+          "Subject",
+          "Training course"
+         ],
+         [
+          "Attachment",
+          "Profile"
+         ]
+        ]
+       },
+       {
+        "t": "p",
+        "x": "Dear Mr. Espinoza,"
+       },
+       {
+        "t": "p",
+        "x": "I am writing about the course you registered for earlier today. Unfortunately, the regular instructor, Mr. Roy, is unable to lead the course meeting on April 8 due to a scheduling conflict. The April 8 course will be taught by Elena Zamora instead. Ms. Zamora has extensive experience teaching marketing courses, and she has a weekly podcast about her work in the publishing industry. I have attached a profile of Ms. Zamora so that you can learn more about her."
+       },
+       {
+        "t": "p",
+        "x": "If you prefer to take the course with Mr. Roy, I can change your registration to the class that meets on April 13. Please let us know if this option is acceptable to you."
+       },
+       {
+        "t": "sign",
+        "x": "Marek Novotny, Training Coordinator"
+       }
+      ],
+      [
+       {
+        "t": "title",
+        "x": "Business Profile"
+       },
+       {
+        "t": "p",
+        "x": "Elena Zamora, Corporate Trainer"
+       },
+       {
+        "t": "p",
+        "x": "Ms. Zamora is a leading figure in the marketing field. After earning a degree in marketing from the University of Western Maine, she was hired as an analyst by Edgeware Products, a food manufacturer. In later years, she held positions as Chief Marketing Manager in several distinct industries. Five years ago, Ms. Zamora started her own business as a corporate trainer. When she is not facilitating business courses, she hosts her popular podcast Paper Planes."
+       }
+      ]
+     ],
+     "questions": [
+      {
+       "no": 191,
+       "label": "Test 3 · Q191",
+       "q": "According to the advertisement, why is a marketing manager job uniquely challenging?",
+       "options": [
+        "Marketing teams are hard to assemble.",
+        "Marketing campaigns run for a long time.",
+        "The job requires skills in multiple areas.",
+        "The marketing industry is constantly changing."
+       ],
+       "answer": "C",
+       "exp_zh": "广告开头：做营销经理相当于同时承担两份工作——既要制定营销策略，又要支持团队成员，即需要多方面的能力，选 (C)。",
+       "exp_ja": "広告の冒頭：マーケティングマネージャーは2つの仕事を同時に担う（戦略立案とチーム支援）とあり、複数分野のスキルが必要なので (C)。"
+      },
+      {
+       "no": 192,
+       "label": "Test 3 · Q192",
+       "q": "What is suggested in the advertisement?",
+       "options": [
+        "Successful marketing cannot be taught online.",
+        "Managers should be creative in their hiring decisions.",
+        "Designing a good marketing plan takes several weeks.",
+        "Developing effective communication strategies is important."
+       ],
+       "answer": "D",
+       "exp_zh": "课程帮助提高调研和沟通能力，并称这些是成功最重要的技能（the most essential skills），暗示有效沟通很重要，选 (D)。",
+       "exp_ja": "講座はリサーチ力とコミュニケーション力を磨くもので、それが成功に最も重要なスキルだとしているので (D)。"
+      },
+      {
+       "no": 193,
+       "label": "Test 3 · Q193",
+       "q": "What is true about the course for which Mr. Espinoza registered?",
+       "options": [
+        "He paid $299 for it.",
+        "It already had twelve registrants.",
+        "His employer required him to take it.",
+        "Its cost can be refunded."
+       ],
+       "answer": "A",
+       "exp_zh": "多篇联系：邮件日期 3 月 9 日，说他“今天早些时候”报名；广告中 3 月 10 日前为早鸟价 $299，所以他付了 $299，选 (A)。",
+       "exp_ja": "複数文書参照：メールは3月9日付で「本日」申し込んだとある。広告では3月10日までの早期登録は $299 なので (A)。"
+      },
+      {
+       "no": 194,
+       "label": "Test 3 · Q194",
+       "q": "What is indicated about Ms. Zamora?",
+       "options": [
+        "She teaches at the University of Western Maine.",
+        "She founded Edgeware Products.",
+        "She is a flight instructor.",
+        "She is self-employed."
+       ],
+       "answer": "D",
+       "exp_zh": "简介：五年前 Zamora 自己创业当企业培训师（started her own business），即自雇，选 (D)。她只是在该大学取得学位、在 Edgeware 当过分析师。",
+       "exp_ja": "プロフィール：5年前に企業研修講師として独立した（started her own business）ので自営業。(D)。大学は学位を取った所、Edgeware はアナリストとして勤めた会社。"
+      },
+      {
+       "no": 195,
+       "label": "Test 3 · Q195",
+       "q": "What is the topic of Paper Planes ?",
+       "options": [
+        "Publishing",
+        "The food industry",
+        "Corporate training",
+        "Travel"
+       ],
+       "answer": "A",
+       "exp_zh": "多篇联系：简介说她主持播客 Paper Planes；邮件说她每周有一档关于她在出版业工作的播客，因此主题是出版，选 (A)。",
+       "exp_ja": "複数文書参照：プロフィールでポッドキャスト名は Paper Planes。メールでは出版業界での仕事についての週刊ポッドキャストとあるので (A)。"
+      }
+     ],
+     "src": "site+ep33"
+    }
+   ]
   }
  },
  "warmup": {

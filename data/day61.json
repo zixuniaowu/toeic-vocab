@@ -1,0 +1,2638 @@
+{
+ "day": 61,
+ "date": "2026-12-03",
+ "title_zh": "四大词根 + 供应中断与物流延误 + 会议表决与决策",
+ "title_ja": "4つの語根＋供給の中断と物流の遅れ＋会議での採決と意思決定",
+ "intro_zh": "今天的词根是 -ject-（投）、-press-（压）、-clud-（关闭）、-rupt-（破）；主题是供应中断与物流延误，以及会议表决与决策。",
+ "intro_ja": "今日の語根は -ject-（投げる）、-press-（押す）、-clud-（閉じる）、-rupt-（破る）。テーマは供給の中断と物流の遅れ、会議での採決と意思決定。",
+ "voice": "en-US-AriaNeural",
+ "roots": [
+  {
+   "root": "-ject-",
+   "origin": "Latin jacere, jectus",
+   "zh": "投；扔",
+   "ja": "投げる",
+   "exp_zh": "来自拉丁语 jacere（投、扔）及其过去分词 jectus。投进去 → injectable；投向对面 → objectionable；投到中间 → interjection；投到一起 → conjectural；投在下面 → subjectivity；投到前方 → projectors。",
+   "exp_ja": "ラテン語 jacere（投げる）とその過去分詞 jectus から。中へ投げ入れる → injectable；向かって投げる → objectionable；合間に投げ入れる → interjection；投げ集める → conjectural；下に置く → subjectivity；前へ投げる → projectors。",
+   "examples": [
+    "injectable",
+    "objectionable",
+    "interjection",
+    "conjectural",
+    "subjectivity",
+    "objectivity",
+    "trajectories",
+    "projectors"
+   ]
+  },
+  {
+   "root": "-press-",
+   "origin": "Latin premere, pressus",
+   "zh": "压",
+   "ja": "押す",
+   "exp_zh": "来自拉丁语 premere（压）及其过去分词 pressus。压回去 → repressive；从上压住 → oppressive；压上印记 → impressionable；压到一起 → compressed；解除压缩 → decompression；使处于压力下 → pressurized；压下去 → suppressant。",
+   "exp_ja": "ラテン語 premere（押す）とその過去分詞 pressus から。押し戻す → repressive；上から押さえる → oppressive；印を押す → impressionable；まとめて押す → compressed；圧縮を解く → decompression；圧力をかける → pressurized；押さえ込む → suppressant。",
+   "examples": [
+    "repressive",
+    "oppressive",
+    "impressionable",
+    "compressed",
+    "decompression",
+    "unimpressive",
+    "pressurized",
+    "suppressant"
+   ]
+  },
+  {
+   "root": "-clud- / -clus-",
+   "origin": "Latin claudere, clausus（复合词中为 -cludere, -clusus）",
+   "zh": "关闭；封闭",
+   "ja": "閉じる；閉ざす",
+   "exp_zh": "来自拉丁语 claudere（关闭），在复合词中变为 -cludere / -clusus。分开关起来 → secluded；完全关上 → inconclusive / conclusively；关在门外 → exclusionary / exclusively；堵上 → occlusion；预先堵死 → preclusion。",
+   "exp_ja": "ラテン語 claudere（閉じる）から。複合語では -cludere / -clusus の形になる。切り離して閉じる → secluded；すっかり閉じる → inconclusive / conclusively；外に閉め出す → exclusionary / exclusively；ふさぐ → occlusion；前もってふさぐ → preclusion。",
+   "examples": [
+    "secluded",
+    "inconclusive",
+    "exclusionary",
+    "occlusion",
+    "preclusion",
+    "conclusively",
+    "exclusively"
+   ]
+  },
+  {
+   "root": "-rupt-",
+   "origin": "Latin rumpere, ruptus",
+   "zh": "断；破",
+   "ja": "破る；断つ",
+   "exp_zh": "来自拉丁语 rumpere（打破）及其过去分词 ruptus。彻底破坏 → corruptible；折断离开 → abruptness；破土而出 → erupted；破裂 → ruptured；打散 → disruptions；中途折断 → interruptions；bankruptcies 来自意大利语 banca rotta“破掉的长凳”。",
+   "exp_ja": "ラテン語 rumpere（破る）とその過去分詞 ruptus から。すっかり壊す → corruptible；断ち切って離す → abruptness；突き破って出る → erupted；破れる → ruptured；ばらばらにする → disruptions；途中で断つ → interruptions；bankruptcies はイタリア語 banca rotta「壊れた台」から。",
+   "examples": [
+    "corruptible",
+    "abruptness",
+    "bankruptcies",
+    "erupted",
+    "ruptured",
+    "disruptions",
+    "interruptions"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "ject",
+   "title_zh": "词根 -ject-：投；扔",
+   "title_ja": "語根 -ject-：投げる",
+   "words": [
+    {
+     "w": "injectable",
+     "pos": "adj.",
+     "ipa": "/ɪnˈdʒɛktəbl/",
+     "zh": "可注射的；可注入的",
+     "ja": "注射可能な",
+     "ex": "The clinic stocks an injectable form of the vaccine.",
+     "ex_zh": "诊所备有该疫苗的注射剂型。",
+     "ex_ja": "そのクリニックはワクチンの注射剤を常備している。",
+     "parts": [
+      [
+       "in-",
+       "进入",
+       "中へ"
+      ],
+      [
+       "ject",
+       "投；扔",
+       "投げる"
+      ],
+      [
+       "-able",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "inject (v.)",
+       "注射；注入",
+       "注射する；注入する"
+      ],
+      [
+       "injection (n.)",
+       "注射",
+       "注射"
+      ]
+     ],
+     "note": {
+      "zh": "in（进入）+ ject（投）+ -able（可以）：可以被“投进”体内的。",
+      "ja": "in（中へ）+ ject（投げる）+ -able（できる）：体内へ「投げ入れ」られる。"
+     }
+    },
+    {
+     "w": "objectionable",
+     "pos": "adj.",
+     "ipa": "/əbˈdʒɛkʃənəbl/",
+     "zh": "令人反感的；不妥的",
+     "ja": "不快な；好ましくない",
+     "ex": "Any objectionable content must be removed from the website.",
+     "ex_zh": "任何令人反感的内容都必须从网站上删除。",
+     "ex_ja": "不適切な内容はすべてウェブサイトから削除しなければならない。",
+     "parts": [
+      [
+       "ob-",
+       "相对；反对",
+       "向かって"
+      ],
+      [
+       "ject",
+       "投；扔",
+       "投げる"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-able",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "object to (v.)",
+       "反对",
+       "〜に反対する"
+      ],
+      [
+       "objection (n.)",
+       "异议",
+       "異議"
+      ]
+     ],
+     "note": {
+      "zh": "ob（相对）+ ject（投）：“把话扔过去反对”，即提出异议；-able 使其成为“会招来异议的”。",
+      "ja": "ob（向かって）+ ject（投げる）：異議を投げかける。-able で「異議を招きうる」の意。"
+     }
+    },
+    {
+     "w": "interjection",
+     "pos": "n.",
+     "ipa": "/ˌɪntərˈdʒɛkʃən/",
+     "zh": "插话；感叹词",
+     "ja": "口出し；感嘆詞",
+     "ex": "Her brief interjection kept the meeting on schedule.",
+     "ex_zh": "她简短的插话让会议按时进行。",
+     "ex_ja": "彼女の短い口出しのおかげで会議は予定どおり進んだ。",
+     "parts": [
+      [
+       "inter-",
+       "在……之间",
+       "間に"
+      ],
+      [
+       "ject",
+       "投；扔",
+       "投げる"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "interject (v.)",
+       "插话",
+       "口を挟む"
+      ],
+      [
+       "interjection of a comment",
+       "插入评论",
+       "コメントを挟むこと"
+      ]
+     ],
+     "note": {
+      "zh": "inter（之间）+ ject（投）：在别人的话之间“扔”进一句。",
+      "ja": "inter（間に）+ ject（投げる）：人の話の合間に投げ入れる一言。"
+     }
+    },
+    {
+     "w": "conjectural",
+     "pos": "adj.",
+     "ipa": "/kənˈdʒɛktʃərəl/",
+     "zh": "推测的；猜测性的",
+     "ja": "推測に基づく",
+     "ex": "The forecast is purely conjectural at this stage.",
+     "ex_zh": "现阶段这份预测纯属推测。",
+     "ex_ja": "現段階ではその予測はまったくの推測にすぎない。",
+     "parts": [
+      [
+       "con-",
+       "一起",
+       "共に"
+      ],
+      [
+       "ject",
+       "投；扔",
+       "投げる"
+      ],
+      [
+       "-ure",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "conjecture (n.)",
+       "推测",
+       "推測"
+      ],
+      [
+       "conjecturally (adv.)",
+       "推测地",
+       "推測で"
+      ]
+     ],
+     "note": {
+      "zh": "con（一起）+ ject（投）：把各种线索“扔到一起”得出的猜想。",
+      "ja": "con（共に）+ ject（投げる）：手がかりを「投げ集めて」得る推測。"
+     }
+    },
+    {
+     "w": "subjectivity",
+     "pos": "n.",
+     "ipa": "/ˌsʌbdʒɛkˈtɪvəti/",
+     "zh": "主观性",
+     "ja": "主観性",
+     "ex": "Subjectivity can distort the results of performance reviews.",
+     "ex_zh": "主观性可能扭曲绩效考核的结果。",
+     "ex_ja": "主観性は人事評価の結果をゆがめることがある。",
+     "parts": [
+      [
+       "sub-",
+       "在下",
+       "下に"
+      ],
+      [
+       "ject",
+       "投；扔",
+       "投げる"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "subjective (adj.)",
+       "主观的",
+       "主観的な"
+      ],
+      [
+       "subjectively (adv.)",
+       "主观地",
+       "主観的に"
+      ]
+     ],
+     "note": {
+      "zh": "sub（在下）+ ject（投）：“置于下面的”，引申为属于思考者本人的。",
+      "ja": "sub（下に）+ ject（投げる）：「下に置かれたもの」から、考える本人に属するの意へ。"
+     }
+    },
+    {
+     "w": "objectivity",
+     "pos": "n.",
+     "ipa": "/ˌɑːbdʒɛkˈtɪvəti/",
+     "zh": "客观性",
+     "ja": "客観性",
+     "ex": "Auditors must maintain objectivity when reviewing the accounts.",
+     "ex_zh": "审计人员在审查账目时必须保持客观。",
+     "ex_ja": "監査人は会計を調べる際に客観性を保たなければならない。",
+     "parts": [
+      [
+       "ob-",
+       "相对",
+       "向かって"
+      ],
+      [
+       "ject",
+       "投；扔",
+       "投げる"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "objective (adj./n.)",
+       "客观的；目标",
+       "客観的な；目標"
+      ],
+      [
+       "objectively (adv.)",
+       "客观地",
+       "客観的に"
+      ]
+     ],
+     "note": {
+      "zh": "ob（相对）+ ject（投）：“摆在面前的东西”，引申为不带个人色彩的。",
+      "ja": "ob（向かって）+ ject（投げる）：「目の前に置かれたもの」から、個人の感情を交えないの意へ。"
+     }
+    },
+    {
+     "w": "trajectories",
+     "pos": "n.",
+     "ipa": "/trəˈdʒɛktəriz/",
+     "zh": "轨迹；发展轨道",
+     "ja": "軌道；たどる道筋",
+     "ex": "The two divisions have very different growth trajectories.",
+     "ex_zh": "这两个部门的增长轨迹截然不同。",
+     "ex_ja": "その2つの部門はまったく異なる成長の軌跡をたどっている。",
+     "parts": [
+      [
+       "tra-",
+       "越过（trans- 的变体）",
+       "越えて"
+      ],
+      [
+       "ject",
+       "投；扔",
+       "投げる"
+      ],
+      [
+       "-ory",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "trajectory (n.)",
+       "轨迹",
+       "軌道"
+      ],
+      [
+       "career trajectory",
+       "职业发展轨迹",
+       "キャリアの道筋"
+      ]
+     ],
+     "note": {
+      "zh": "tra（越过）+ ject（投）：被“投”过空中所划出的路线。",
+      "ja": "tra（越えて）+ ject（投げる）：投げられて空中に描く経路。"
+     }
+    },
+    {
+     "w": "projectors",
+     "pos": "n.",
+     "ipa": "/prəˈdʒɛktərz/",
+     "zh": "投影仪",
+     "ja": "プロジェクター",
+     "ex": "Two projectors are available in the main conference room.",
+     "ex_zh": "主会议室里有两台投影仪。",
+     "ex_ja": "メインの会議室にはプロジェクターが2台ある。",
+     "parts": [
+      [
+       "pro-",
+       "向前",
+       "前へ"
+      ],
+      [
+       "ject",
+       "投；扔",
+       "投げる"
+      ],
+      [
+       "-or",
+       "表示物或人",
+       "〜するもの"
+      ]
+     ],
+     "forms": [
+      [
+       "projector (n.)",
+       "投影仪",
+       "プロジェクター"
+      ],
+      [
+       "project (v.)",
+       "投射；预计",
+       "映す；見積もる"
+      ]
+     ],
+     "note": {
+      "zh": "pro（向前）+ ject（投）+ -or：把影像向前“投”出去的设备。",
+      "ja": "pro（前へ）+ ject（投げる）+ -or：映像を前へ投げ出す機器。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "press",
+   "title_zh": "词根 -press-：压",
+   "title_ja": "語根 -press-：押す",
+   "words": [
+    {
+     "w": "repressive",
+     "pos": "adj.",
+     "ipa": "/rɪˈprɛsɪv/",
+     "zh": "压制性的；高压的",
+     "ja": "抑圧的な",
+     "ex": "The new rules were criticized as repressive by many staff.",
+     "ex_zh": "许多员工批评新规定过于压制。",
+     "ex_ja": "新しい規則は多くの社員から抑圧的だと批判された。",
+     "parts": [
+      [
+       "re-",
+       "向后；压回",
+       "押し戻して"
+      ],
+      [
+       "press",
+       "压",
+       "押す"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "repress (v.)",
+       "压抑；镇压",
+       "抑え込む"
+      ],
+      [
+       "repression (n.)",
+       "压制",
+       "抑圧"
+      ]
+     ],
+     "note": {
+      "zh": "re（压回）+ press（压）：把人“压回去”的。",
+      "ja": "re（押し戻して）+ press（押す）：押さえつけて抑え込むような。"
+     }
+    },
+    {
+     "w": "oppressive",
+     "pos": "adj.",
+     "ipa": "/əˈprɛsɪv/",
+     "zh": "压迫的；繁重的；闷热的",
+     "ja": "重苦しい；過酷な",
+     "ex": "Workers struggled in the oppressive heat of the warehouse.",
+     "ex_zh": "工人们在仓库闷热的高温中苦苦支撑。",
+     "ex_ja": "作業員たちは倉庫の息苦しい暑さの中で苦労した。",
+     "parts": [
+      [
+       "op-",
+       "向着；对着（ob- 的变体）",
+       "向かって"
+      ],
+      [
+       "press",
+       "压",
+       "押す"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "oppress (v.)",
+       "压迫",
+       "虐げる"
+      ],
+      [
+       "oppression (n.)",
+       "压迫",
+       "抑圧"
+      ]
+     ],
+     "note": {
+      "zh": "op（对着）+ press（压）：从上向下压住，令人喘不过气。",
+      "ja": "op（向かって）+ press（押す）：上から押さえつけて息苦しくさせる。"
+     }
+    },
+    {
+     "w": "impressionable",
+     "pos": "adj.",
+     "ipa": "/ɪmˈprɛʃənəbl/",
+     "zh": "易受影响的",
+     "ja": "影響を受けやすい",
+     "ex": "Advertisements aimed at impressionable teenagers are tightly regulated.",
+     "ex_zh": "针对易受影响的青少年的广告受到严格监管。",
+     "ex_ja": "影響を受けやすい10代向けの広告は厳しく規制されている。",
+     "parts": [
+      [
+       "im-",
+       "在……上；进入",
+       "中へ；上に"
+      ],
+      [
+       "press",
+       "压",
+       "押す"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-able",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "impress (v.)",
+       "给人留下印象",
+       "印象づける"
+      ],
+      [
+       "impression (n.)",
+       "印象",
+       "印象"
+      ]
+     ],
+     "note": {
+      "zh": "im（在上）+ press（压）：容易被“压上印记”的，即容易被影响。",
+      "ja": "im（上に）+ press（押す）：印を押されやすい、つまり影響されやすい。"
+     }
+    },
+    {
+     "w": "compressed",
+     "pos": "adj.",
+     "ipa": "/kəmˈprɛst/",
+     "zh": "压缩的；紧缩的",
+     "ja": "圧縮された",
+     "ex": "The file is sent as a compressed attachment to save space.",
+     "ex_zh": "文件以压缩附件的形式发送以节省空间。",
+     "ex_ja": "容量を節約するため、ファイルは圧縮した添付ファイルとして送られる。",
+     "parts": [
+      [
+       "com-",
+       "一起；完全",
+       "共に；すっかり"
+      ],
+      [
+       "press",
+       "压",
+       "押す"
+      ],
+      [
+       "-ed",
+       "过去分词后缀",
+       "過去分詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "compress (v.)",
+       "压缩",
+       "圧縮する"
+      ],
+      [
+       "compression (n.)",
+       "压缩",
+       "圧縮"
+      ]
+     ],
+     "note": {
+      "zh": "com（一起）+ press（压）：压到一起，变小。",
+      "ja": "com（共に）+ press（押す）：まとめて押し縮める。"
+     }
+    },
+    {
+     "w": "decompression",
+     "pos": "n.",
+     "ipa": "/ˌdiːkəmˈprɛʃən/",
+     "zh": "减压；解压",
+     "ja": "減圧；解凍",
+     "ex": "Decompression of the archive takes only a few seconds.",
+     "ex_zh": "解压这个压缩包只需几秒钟。",
+     "ex_ja": "そのアーカイブの解凍には数秒しかかからない。",
+     "parts": [
+      [
+       "de-",
+       "去除；相反",
+       "取り除いて"
+      ],
+      [
+       "com-",
+       "一起",
+       "共に"
+      ],
+      [
+       "press",
+       "压",
+       "押す"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "decompress (v.)",
+       "解压；减压",
+       "解凍する；減圧する"
+      ],
+      [
+       "decompression chamber",
+       "减压舱",
+       "減圧室"
+      ]
+     ],
+     "note": {
+      "zh": "de（去除）+ compress（压缩）+ -ion：把压缩的状态解除。",
+      "ja": "de（取り除く）+ compress（圧縮する）+ -ion：圧縮状態を解くこと。"
+     }
+    },
+    {
+     "w": "unimpressive",
+     "pos": "adj.",
+     "ipa": "/ˌʌnɪmˈprɛsɪv/",
+     "zh": "不给人留下深刻印象的；平庸的",
+     "ja": "印象に残らない；ぱっとしない",
+     "ex": "The firm's quarterly results were unimpressive.",
+     "ex_zh": "公司的季度业绩平平无奇。",
+     "ex_ja": "その会社の四半期業績はぱっとしなかった。",
+     "parts": [
+      [
+       "un-",
+       "不",
+       "〜でない"
+      ],
+      [
+       "im-",
+       "在上",
+       "上に"
+      ],
+      [
+       "press",
+       "压",
+       "押す"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "impressive (adj.)",
+       "令人印象深刻的",
+       "印象的な"
+      ],
+      [
+       "unimpressed (adj.)",
+       "不为所动的",
+       "感心しない"
+      ]
+     ],
+     "note": {
+      "zh": "un（不）+ impress（给人留下印象）+ -ive：不能“压上印记”的。",
+      "ja": "un（否定）+ impress（印象づける）+ -ive：印を残せない。"
+     }
+    },
+    {
+     "w": "pressurized",
+     "pos": "adj.",
+     "ipa": "/ˈprɛʃəraɪzd/",
+     "zh": "加压的；承受压力的",
+     "ja": "加圧された",
+     "ex": "Cargo is carried in a pressurized compartment.",
+     "ex_zh": "货物放在加压舱内运送。",
+     "ex_ja": "貨物は与圧された区画で運ばれる。",
+     "parts": [
+      [
+       "press",
+       "压",
+       "押す"
+      ],
+      [
+       "-ure",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-ize",
+       "使变成",
+       "〜にする"
+      ],
+      [
+       "-ed",
+       "过去分词后缀",
+       "過去分詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "pressurize (v.)",
+       "加压；施压",
+       "加圧する；圧力をかける"
+      ],
+      [
+       "pressure (n.)",
+       "压力",
+       "圧力"
+      ]
+     ],
+     "note": {
+      "zh": "press（压）+ -ure + -ize：使处于压力之下。",
+      "ja": "press（押す）+ -ure + -ize：圧力のかかった状態にする。"
+     }
+    },
+    {
+     "w": "suppressant",
+     "pos": "n.",
+     "ipa": "/səˈprɛsənt/",
+     "zh": "抑制剂",
+     "ja": "抑制剤",
+     "ex": "The report lists a new fire suppressant approved for use in offices.",
+     "ex_zh": "报告列出了一种获准在办公室使用的新型灭火抑制剂。",
+     "ex_ja": "報告書には、オフィスでの使用が認められた新しい消火剤が載っている。",
+     "parts": [
+      [
+       "sup-",
+       "在下（sub- 的变体）",
+       "下に"
+      ],
+      [
+       "press",
+       "压",
+       "押す"
+      ],
+      [
+       "-ant",
+       "表示物",
+       "〜するもの"
+      ]
+     ],
+     "forms": [
+      [
+       "suppress (v.)",
+       "抑制；镇压",
+       "抑える"
+      ],
+      [
+       "suppression (n.)",
+       "抑制",
+       "抑制"
+      ]
+     ],
+     "note": {
+      "zh": "sup（在下）+ press（压）+ -ant：把东西“压下去”的物质。",
+      "ja": "sup（下に）+ press（押す）+ -ant：押さえ込む物質。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "clud",
+   "title_zh": "词根 -clud- / -clus-：关闭",
+   "title_ja": "語根 -clud- / -clus-：閉じる",
+   "words": [
+    {
+     "w": "secluded",
+     "pos": "adj.",
+     "ipa": "/sɪˈkluːdɪd/",
+     "zh": "僻静的；与世隔绝的",
+     "ja": "人里離れた",
+     "ex": "The retreat is held at a secluded lodge in the mountains.",
+     "ex_zh": "这次静修在山中一处僻静的小屋举行。",
+     "ex_ja": "その研修合宿は山あいの人里離れた山荘で行われる。",
+     "parts": [
+      [
+       "se-",
+       "分开",
+       "分けて"
+      ],
+      [
+       "clud",
+       "关闭",
+       "閉じる"
+      ],
+      [
+       "-ed",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "seclude (v.)",
+       "使隔绝",
+       "隔離する"
+      ],
+      [
+       "seclusion (n.)",
+       "隐居；僻静",
+       "隠遁"
+      ]
+     ],
+     "note": {
+      "zh": "se（分开）+ clude（关闭）：被关起来与外界分开的。",
+      "ja": "se（分けて）+ clude（閉じる）：外から切り離されて閉じられた。"
+     }
+    },
+    {
+     "w": "inconclusive",
+     "pos": "adj.",
+     "ipa": "/ˌɪnkənˈkluːsɪv/",
+     "zh": "无定论的；不确定的",
+     "ja": "決定的でない；結論の出ない",
+     "ex": "The test results were inconclusive, so a second trial was ordered.",
+     "ex_zh": "测试结果无定论，因此又安排了第二次试验。",
+     "ex_ja": "テスト結果は決定的でなかったため、2回目の試験が指示された。",
+     "parts": [
+      [
+       "in-",
+       "不",
+       "〜でない"
+      ],
+      [
+       "con-",
+       "完全",
+       "すっかり"
+      ],
+      [
+       "clud",
+       "关闭",
+       "閉じる"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "conclusive (adj.)",
+       "决定性的",
+       "決定的な"
+      ],
+      [
+       "conclude (v.)",
+       "得出结论；结束",
+       "結論づける"
+      ]
+     ],
+     "note": {
+      "zh": "in（不）+ con（完全）+ clude（关闭）+ -ive：没有“完全收尾”的。",
+      "ja": "in（否定）+ con（すっかり）+ clude（閉じる）+ -ive：きちんと「閉じ」られていない。"
+     }
+    },
+    {
+     "w": "exclusionary",
+     "pos": "adj.",
+     "ipa": "/ɪkˈskluːʒənɛri/",
+     "zh": "排他的；排斥性的",
+     "ja": "排他的な",
+     "ex": "The policy was revised because it was seen as exclusionary.",
+     "ex_zh": "该政策因被认为具有排他性而被修订。",
+     "ex_ja": "その方針は排他的だと見なされたため改定された。",
+     "parts": [
+      [
+       "ex-",
+       "向外",
+       "外へ"
+      ],
+      [
+       "clud",
+       "关闭",
+       "閉じる"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-ary",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "exclude (v.)",
+       "排除",
+       "除外する"
+      ],
+      [
+       "exclusion (n.)",
+       "排除",
+       "除外"
+      ]
+     ],
+     "note": {
+      "zh": "ex（向外）+ clude（关闭）：把人关在门外。",
+      "ja": "ex（外へ）+ clude（閉じる）：人を外に閉め出す。"
+     }
+    },
+    {
+     "w": "occlusion",
+     "pos": "n.",
+     "ipa": "/əˈkluːʒən/",
+     "zh": "堵塞；闭合",
+     "ja": "閉塞；詰まり",
+     "ex": "An occlusion in the pipe stopped the flow of coolant.",
+     "ex_zh": "管道堵塞使冷却液停止流动。",
+     "ex_ja": "配管の詰まりで冷却液の流れが止まった。",
+     "parts": [
+      [
+       "oc-",
+       "朝着（ob- 的变体）",
+       "向かって"
+      ],
+      [
+       "clud",
+       "关闭",
+       "閉じる"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "occlude (v.)",
+       "堵塞",
+       "ふさぐ"
+      ],
+      [
+       "occluded (adj.)",
+       "被堵住的",
+       "ふさがれた"
+      ]
+     ],
+     "note": {
+      "zh": "oc（对着）+ clude（关闭）：把通路堵上。",
+      "ja": "oc（向かって）+ clude（閉じる）：通路をふさぐ。"
+     }
+    },
+    {
+     "w": "preclusion",
+     "pos": "n.",
+     "ipa": "/prɪˈkluːʒən/",
+     "zh": "排除；阻止",
+     "ja": "排除；妨げ",
+     "ex": "The contract's preclusion of subletting surprised the tenant.",
+     "ex_zh": "合同对转租的禁止让租户感到意外。",
+     "ex_ja": "契約が転貸を禁じていたことに借主は驚いた。",
+     "parts": [
+      [
+       "pre-",
+       "预先",
+       "前もって"
+      ],
+      [
+       "clud",
+       "关闭",
+       "閉じる"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "preclude (v.)",
+       "阻止；排除",
+       "妨げる"
+      ],
+      [
+       "preclusive (adj.)",
+       "排除性的",
+       "排除する"
+      ]
+     ],
+     "note": {
+      "zh": "pre（预先）+ clude（关闭）：提前把路堵死。",
+      "ja": "pre（前もって）+ clude（閉じる）：前もって道をふさぐ。"
+     }
+    },
+    {
+     "w": "conclusively",
+     "pos": "adv.",
+     "ipa": "/kənˈkluːsɪvli/",
+     "zh": "决定性地；确凿地",
+     "ja": "決定的に；確実に",
+     "ex": "The audit conclusively showed that no funds were missing.",
+     "ex_zh": "审计确凿地表明没有资金丢失。",
+     "ex_ja": "監査は、失われた資金がないことを決定的に示した。",
+     "parts": [
+      [
+       "con-",
+       "完全",
+       "すっかり"
+      ],
+      [
+       "clud",
+       "关闭",
+       "閉じる"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ly",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "conclusive (adj.)",
+       "决定性的",
+       "決定的な"
+      ],
+      [
+       "conclusion (n.)",
+       "结论",
+       "結論"
+      ]
+     ],
+     "note": {
+      "zh": "con（完全）+ clude（关闭）+ -ive + -ly：彻底“收尾”地。",
+      "ja": "con（すっかり）+ clude（閉じる）+ -ive + -ly：完全に「閉じて」決着をつけるように。"
+     }
+    },
+    {
+     "w": "exclusively",
+     "pos": "adv.",
+     "ipa": "/ɪkˈskluːsɪvli/",
+     "zh": "专门地；仅仅",
+     "ja": "もっぱら；独占的に",
+     "ex": "The lounge is reserved exclusively for premium members.",
+     "ex_zh": "这间休息室专供高级会员使用。",
+     "ex_ja": "そのラウンジはプレミアム会員専用になっている。",
+     "parts": [
+      [
+       "ex-",
+       "向外",
+       "外へ"
+      ],
+      [
+       "clud",
+       "关闭",
+       "閉じる"
+      ],
+      [
+       "-ive",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ly",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "exclusive (adj.)",
+       "独家的；专属的",
+       "独占的な；専用の"
+      ],
+      [
+       "exclusivity (n.)",
+       "独占性",
+       "独占権"
+      ]
+     ],
+     "note": {
+      "zh": "ex（向外）+ clude（关闭）+ -ive + -ly：把其他人关在门外，只留给特定对象。",
+      "ja": "ex（外へ）+ clude（閉じる）+ -ive + -ly：他を閉め出して特定の対象だけに限る。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rupt",
+   "title_zh": "词根 -rupt-：断；破",
+   "title_ja": "語根 -rupt-：破る・断つ",
+   "words": [
+    {
+     "w": "corruptible",
+     "pos": "adj.",
+     "ipa": "/kəˈrʌptəbl/",
+     "zh": "易腐败的；可收买的",
+     "ja": "買収されやすい；堕落しやすい",
+     "ex": "No official should be corruptible by gifts or favors.",
+     "ex_zh": "任何官员都不应被礼物或好处收买。",
+     "ex_ja": "いかなる職員も贈り物や便宜で買収されてはならない。",
+     "parts": [
+      [
+       "com-",
+       "完全",
+       "すっかり"
+      ],
+      [
+       "rupt",
+       "断；破",
+       "破る"
+      ],
+      [
+       "-ible",
+       "能够",
+       "〜できる"
+      ]
+     ],
+     "forms": [
+      [
+       "corrupt (adj./v.)",
+       "腐败的；使腐化",
+       "腐敗した；堕落させる"
+      ],
+      [
+       "corruption (n.)",
+       "腐败",
+       "腐敗"
+      ]
+     ],
+     "note": {
+      "zh": "com（完全）+ rupt（破）+ -ible：可以被“彻底破坏”（廉洁）的。",
+      "ja": "com（すっかり）+ rupt（破る）+ -ible：「すっかり壊され」うる。"
+     }
+    },
+    {
+     "w": "abruptness",
+     "pos": "n.",
+     "ipa": "/əˈbrʌptnəs/",
+     "zh": "突然；唐突",
+     "ja": "唐突さ",
+     "ex": "Staff were surprised by the abruptness of the announcement.",
+     "ex_zh": "员工对这一公告的突然感到吃惊。",
+     "ex_ja": "社員たちはその発表の唐突さに驚いた。",
+     "parts": [
+      [
+       "ab-",
+       "离开",
+       "離れて"
+      ],
+      [
+       "rupt",
+       "断；破",
+       "破る"
+      ],
+      [
+       "-ness",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "abrupt (adj.)",
+       "突然的",
+       "突然の"
+      ],
+      [
+       "abruptly (adv.)",
+       "突然地",
+       "突然"
+      ]
+     ],
+     "note": {
+      "zh": "ab（离开）+ rupt（断）：像被“折断”一样突然中止。",
+      "ja": "ab（離れて）+ rupt（破る）：ぷつりと断ち切られたように突然。"
+     }
+    },
+    {
+     "w": "bankruptcies",
+     "pos": "n.",
+     "ipa": "/ˈbæŋkrʌptsiz/",
+     "zh": "破产（复数）",
+     "ja": "倒産（複数）",
+     "ex": "Rising interest rates led to many small-business bankruptcies.",
+     "ex_zh": "利率上升导致许多小企业破产。",
+     "ex_ja": "金利の上昇が多くの中小企業の倒産を招いた。",
+     "parts": [
+      [
+       "bank",
+       "银行；长凳",
+       "銀行；台"
+      ],
+      [
+       "rupt",
+       "断；破",
+       "破る"
+      ],
+      [
+       "-cy",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "bankruptcy (n.)",
+       "破产",
+       "倒産"
+      ],
+      [
+       "bankrupt (adj./v.)",
+       "破产的；使破产",
+       "破産した；倒産させる"
+      ]
+     ],
+     "note": {
+      "zh": "bank + rupt：源自意大利语 banca rotta“破掉的长凳”，rotta 来自拉丁语 rupta（破）。",
+      "ja": "bank + rupt：イタリア語 banca rotta「壊れた台」から。rotta はラテン語 rupta（破る）に由来。"
+     }
+    },
+    {
+     "w": "erupted",
+     "pos": "v.",
+     "ipa": "/ɪˈrʌptɪd/",
+     "zh": "爆发；喷发（过去式）",
+     "ja": "噴出した；爆発した",
+     "ex": "Applause erupted when the winners were announced.",
+     "ex_zh": "宣布获奖者时掌声爆发。",
+     "ex_ja": "受賞者が発表されると拍手が沸き起こった。",
+     "parts": [
+      [
+       "e-",
+       "向外（ex- 的变体）",
+       "外へ"
+      ],
+      [
+       "rupt",
+       "断；破",
+       "破る"
+      ],
+      [
+       "-ed",
+       "过去式后缀",
+       "過去形語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "erupt (v.)",
+       "爆发",
+       "噴き出す"
+      ],
+      [
+       "eruption (n.)",
+       "喷发",
+       "噴火"
+      ]
+     ],
+     "note": {
+      "zh": "e（向外）+ rupt（破）：冲破表面喷涌而出。",
+      "ja": "e（外へ）+ rupt（破る）：表面を破って噴き出す。"
+     }
+    },
+    {
+     "w": "ruptured",
+     "pos": "adj.",
+     "ipa": "/ˈrʌptʃərd/",
+     "zh": "破裂的",
+     "ja": "破裂した",
+     "ex": "A ruptured pipe flooded the basement overnight.",
+     "ex_zh": "一根破裂的水管一夜之间淹了地下室。",
+     "ex_ja": "破裂した配管のせいで地下室が一晩で水浸しになった。",
+     "parts": [
+      [
+       "rupt",
+       "断；破",
+       "破る"
+      ],
+      [
+       "-ure",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-ed",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "rupture (n./v.)",
+       "破裂",
+       "破裂；破裂する"
+      ],
+      [
+       "ruptured pipe",
+       "破裂的管道",
+       "破裂した配管"
+      ]
+     ],
+     "note": {
+      "zh": "rupt（破）+ -ure + -ed：被“弄破”的。",
+      "ja": "rupt（破る）+ -ure + -ed：破られた。"
+     }
+    },
+    {
+     "w": "disruptions",
+     "pos": "n.",
+     "ipa": "/dɪsˈrʌpʃənz/",
+     "zh": "中断；扰乱（复数）",
+     "ja": "混乱；中断（複数）",
+     "ex": "Weather caused major disruptions to the delivery schedule.",
+     "ex_zh": "天气对配送日程造成了严重扰乱。",
+     "ex_ja": "天候が配送スケジュールに大きな混乱をもたらした。",
+     "parts": [
+      [
+       "dis-",
+       "分开",
+       "ばらばらに"
+      ],
+      [
+       "rupt",
+       "断；破",
+       "破る"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-s",
+       "复数",
+       "複数形"
+      ]
+     ],
+     "forms": [
+      [
+       "disrupt (v.)",
+       "扰乱",
+       "混乱させる"
+      ],
+      [
+       "disruptive (adj.)",
+       "破坏性的",
+       "混乱を招く"
+      ]
+     ],
+     "note": {
+      "zh": "dis（分开）+ rupt（破）：把原有的进程“打散、折断”。",
+      "ja": "dis（ばらばらに）+ rupt（破る）：進行を打ち砕く。"
+     }
+    },
+    {
+     "w": "interruptions",
+     "pos": "n.",
+     "ipa": "/ˌɪntərˈrʌpʃənz/",
+     "zh": "打断；中断（复数）",
+     "ja": "中断；邪魔（複数）",
+     "ex": "Frequent interruptions make it hard to finish the report.",
+     "ex_zh": "频繁的打断使报告很难完成。",
+     "ex_ja": "頻繁な中断のせいで報告書を仕上げるのが難しい。",
+     "parts": [
+      [
+       "inter-",
+       "在……之间",
+       "間に"
+      ],
+      [
+       "rupt",
+       "断；破",
+       "破る"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-s",
+       "复数",
+       "複数形"
+      ]
+     ],
+     "forms": [
+      [
+       "interrupt (v.)",
+       "打断",
+       "さえぎる"
+      ],
+      [
+       "uninterrupted (adj.)",
+       "不间断的",
+       "途切れない"
+      ]
+     ],
+     "note": {
+      "zh": "inter（之间）+ rupt（破）：在进行当中“折断”。",
+      "ja": "inter（間に）+ rupt（破る）：進行の途中を断ち切る。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "supply",
+   "title_zh": "主题：供应中断与物流延误",
+   "title_ja": "テーマ：供給の中断と物流の遅れ",
+   "words": [
+    {
+     "w": "stockout",
+     "pos": "n.",
+     "ipa": "/ˈstɑːkaʊt/",
+     "zh": "缺货；断货",
+     "ja": "在庫切れ",
+     "ex": "A stockout of key parts halted the assembly line.",
+     "ex_zh": "关键零件缺货使装配线停工。",
+     "ex_ja": "主要部品の在庫切れで組み立てラインが止まった。",
+     "parts": [],
+     "forms": [
+      [
+       "stock up (v.)",
+       "囤货",
+       "買いだめする"
+      ],
+      [
+       "out of stock",
+       "缺货",
+       "在庫切れ"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，是 stock 与 out 组成的复合词。",
+      "ja": "信頼できる語根分解はない。stock と out からなる複合語。"
+     }
+    },
+    {
+     "w": "stranded",
+     "pos": "adj.",
+     "ipa": "/ˈstrændɪd/",
+     "zh": "滞留的；搁浅的",
+     "ja": "立ち往生した",
+     "ex": "Hundreds of containers were left stranded at the port.",
+     "ex_zh": "数百个集装箱滞留在港口。",
+     "ex_ja": "数百個のコンテナが港で立ち往生したままになった。",
+     "parts": [],
+     "forms": [
+      [
+       "strand (v./n.)",
+       "使搁浅；海滩",
+       "立ち往生させる；浜辺"
+      ],
+      [
+       "stranded passengers",
+       "滞留的乘客",
+       "足止めされた乗客"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，由表示“岸、滩”的 strand 而来，不做进一步拆分。",
+      "ja": "信頼できる語根分解はない。「岸・浜」を意味する strand に由来し、それ以上は分けない。"
+     }
+    },
+    {
+     "w": "halted",
+     "pos": "v.",
+     "ipa": "/ˈhɔːltɪd/",
+     "zh": "停止；中止（过去式）",
+     "ja": "停止した；中断した",
+     "ex": "Shipments were halted until the customs issue was resolved.",
+     "ex_zh": "在海关问题解决之前，发运被暂停。",
+     "ex_ja": "通関の問題が解決するまで出荷は停止された。",
+     "parts": [],
+     "forms": [
+      [
+       "halt (v./n.)",
+       "停止",
+       "止める；停止"
+      ],
+      [
+       "come to a halt",
+       "停下来",
+       "止まる"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，本族词。",
+      "ja": "信頼できる語根分解はない。もともとの英語系の語。"
+     }
+    },
+    {
+     "w": "stoppage",
+     "pos": "n.",
+     "ipa": "/ˈstɑːpɪdʒ/",
+     "zh": "停工；中断",
+     "ja": "停止；作業中断",
+     "ex": "A power failure caused a two-hour stoppage at the plant.",
+     "ex_zh": "停电造成工厂停工两小时。",
+     "ex_ja": "停電により工場は2時間の操業停止となった。",
+     "parts": [
+      [
+       "stop",
+       "停止",
+       "止める"
+      ],
+      [
+       "-age",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "work stoppage",
+       "停工",
+       "作業停止"
+      ],
+      [
+       "stop (v.)",
+       "停止",
+       "止める"
+      ]
+     ],
+     "note": {
+      "zh": "stop（停止）+ -age：表示“停止的状态或事件”。",
+      "ja": "stop（止める）+ -age：止まった状態や出来事を表す。"
+     }
+    },
+    {
+     "w": "hiccup",
+     "pos": "n.",
+     "ipa": "/ˈhɪkʌp/",
+     "zh": "小故障；小插曲",
+     "ja": "ちょっとしたトラブル",
+     "ex": "A minor hiccup delayed the software launch by a day.",
+     "ex_zh": "一个小故障使软件发布推迟了一天。",
+     "ex_ja": "ちょっとしたトラブルでソフトの公開が1日遅れた。",
+     "parts": [],
+     "forms": [
+      [
+       "hiccups (n.)",
+       "小问题；打嗝",
+       "小さなトラブル；しゃっくり"
+      ],
+      [
+       "minor hiccup",
+       "小问题",
+       "軽微なトラブル"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，拟声词（模仿打嗝的声音）。",
+      "ja": "信頼できる語根分解はない。しゃっくりの音をまねた擬音的な語。"
+     }
+    },
+    {
+     "w": "snag",
+     "pos": "n.",
+     "ipa": "/snæg/",
+     "zh": "障碍；意外的麻烦",
+     "ja": "思わぬ障害",
+     "ex": "We hit a snag when the supplier changed its terms.",
+     "ex_zh": "供应商更改条款时，我们遇到了障碍。",
+     "ex_ja": "仕入先が条件を変えたとき、私たちは思わぬ障害にぶつかった。",
+     "parts": [],
+     "forms": [
+      [
+       "hit a snag",
+       "遇到障碍",
+       "壁にぶつかる"
+      ],
+      [
+       "snag (v.)",
+       "钩住；抢到",
+       "引っかける；手に入れる"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，词源不确定。",
+      "ja": "信頼できる語根分解はない。語源ははっきりしない。"
+     }
+    },
+    {
+     "w": "standstill",
+     "pos": "n.",
+     "ipa": "/ˈstændstɪl/",
+     "zh": "停滞；停顿",
+     "ja": "停止状態；行き詰まり",
+     "ex": "Traffic came to a standstill on the main highway.",
+     "ex_zh": "主干道上的车流陷入停滞。",
+     "ex_ja": "幹線道路の交通は完全に止まった。",
+     "parts": [
+      [
+       "stand",
+       "站",
+       "立つ"
+      ],
+      [
+       "still",
+       "静止",
+       "静止した"
+      ]
+     ],
+     "forms": [
+      [
+       "come to a standstill",
+       "陷入停滞",
+       "行き詰まる"
+      ],
+      [
+       "at a standstill",
+       "停滞中",
+       "停止状態で"
+      ]
+     ],
+     "note": {
+      "zh": "stand（站）+ still（静止）：直立不动的状态，由两个本族词组成。",
+      "ja": "stand（立つ）+ still（静止した）：立ったまま動かない状態。二つの英語系の語からなる。"
+     }
+    },
+    {
+     "w": "holdup",
+     "pos": "n.",
+     "ipa": "/ˈhoʊldʌp/",
+     "zh": "延误；耽搁",
+     "ja": "遅れ；停滞",
+     "ex": "A holdup at customs left the shipment waiting for days.",
+     "ex_zh": "海关的耽搁使货物等了好几天。",
+     "ex_ja": "税関での遅れで貨物は何日も待たされた。",
+     "parts": [
+      [
+       "hold",
+       "握住",
+       "保つ"
+      ],
+      [
+       "up",
+       "向上",
+       "上へ"
+      ]
+     ],
+     "forms": [
+      [
+       "hold up (v.)",
+       "耽搁",
+       "遅らせる"
+      ],
+      [
+       "holdup (n.)",
+       "延误",
+       "遅れ"
+      ]
+     ],
+     "note": {
+      "zh": "hold（握住）+ up：被“扣住”而无法前进。",
+      "ja": "hold（保つ）+ up：押さえ留められて進めない。"
+     }
+    },
+    {
+     "w": "rerouted",
+     "pos": "v.",
+     "ipa": "/riːˈruːtɪd/",
+     "zh": "改道；改变路线（过去式）",
+     "ja": "経路を変更した",
+     "ex": "All trucks were rerouted around the flooded area.",
+     "ex_zh": "所有卡车都绕开了被淹的区域改道行驶。",
+     "ex_ja": "すべてのトラックは冠水地域を避けて迂回させられた。",
+     "parts": [
+      [
+       "re-",
+       "再；重新",
+       "再び"
+      ],
+      [
+       "route",
+       "路线",
+       "経路"
+      ],
+      [
+       "-ed",
+       "过去式后缀",
+       "過去形語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "reroute (v.)",
+       "改道",
+       "経路を変える"
+      ],
+      [
+       "rerouting (n.)",
+       "改道",
+       "迂回"
+      ]
+     ],
+     "note": {
+      "zh": "re（重新）+ route（路线）：重新规划路线。",
+      "ja": "re（再び）+ route（経路）：経路を改めて決める。"
+     }
+    },
+    {
+     "w": "grounded",
+     "pos": "adj.",
+     "ipa": "/ˈgraʊndɪd/",
+     "zh": "停飞的；无法出行的",
+     "ja": "運航停止の；足止めされた",
+     "ex": "All flights were grounded because of the storm.",
+     "ex_zh": "由于风暴，所有航班都被停飞。",
+     "ex_ja": "嵐のためすべての便が運航停止になった。",
+     "parts": [
+      [
+       "ground",
+       "地面",
+       "地面"
+      ],
+      [
+       "-ed",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "ground (v.)",
+       "使停飞",
+       "飛べなくする"
+      ],
+      [
+       "grounded flights",
+       "停飞的航班",
+       "運航停止の便"
+      ]
+     ],
+     "note": {
+      "zh": "ground（地面）+ -ed：被“留在地面上”，不能起飞。",
+      "ja": "ground（地面）+ -ed：地面にとどめられて飛べない。"
+     }
+    },
+    {
+     "w": "slowdown",
+     "pos": "n.",
+     "ipa": "/ˈsloʊdaʊn/",
+     "zh": "放缓；减速",
+     "ja": "減速；停滞",
+     "ex": "A seasonal slowdown in orders is expected this winter.",
+     "ex_zh": "预计今年冬天订单将出现季节性放缓。",
+     "ex_ja": "今年の冬は注文の季節的な減速が見込まれる。",
+     "parts": [
+      [
+       "slow",
+       "慢",
+       "遅い"
+      ],
+      [
+       "down",
+       "向下",
+       "下へ"
+      ]
+     ],
+     "forms": [
+      [
+       "economic slowdown",
+       "经济放缓",
+       "景気減速"
+      ],
+      [
+       "slow down (v.)",
+       "放慢",
+       "減速する"
+      ]
+     ],
+     "note": {
+      "zh": "slow（慢）+ down：速度“降下来”，由两个本族词组成。",
+      "ja": "slow（遅い）+ down：速度が「下がる」こと。二つの英語系の語からなる。"
+     }
+    },
+    {
+     "w": "contingencies",
+     "pos": "n.",
+     "ipa": "/kənˈtɪndʒənsiz/",
+     "zh": "应急措施；突发情况",
+     "ja": "不測の事態；緊急時対策",
+     "ex": "The plan includes contingencies for port closures.",
+     "ex_zh": "该计划包含针对港口关闭的应急措施。",
+     "ex_ja": "その計画には港湾閉鎖に備えた緊急時対策が含まれている。",
+     "parts": [
+      [
+       "con-",
+       "共同",
+       "共に"
+      ],
+      [
+       "ting",
+       "接触",
+       "触れる"
+      ],
+      [
+       "-ency",
+       "名词后缀",
+       "名詞語尾"
+      ],
+      [
+       "-s",
+       "复数",
+       "複数形"
+      ]
+     ],
+     "forms": [
+      [
+       "contingency plan",
+       "应急预案",
+       "緊急時対応計画"
+      ],
+      [
+       "contingent (adj.)",
+       "视……而定的",
+       "〜次第の"
+      ]
+     ],
+     "note": {
+      "zh": "con（共同）+ ting（接触，同 tangere）：“碰到一起”，引申为偶然发生的事。",
+      "ja": "con（共に）+ ting（触れる、tangere に由来）：「触れ合う」から偶発的な出来事の意へ。"
+     }
+    },
+    {
+     "w": "backordered",
+     "pos": "adj.",
+     "ipa": "/ˈbækɔːrdərd/",
+     "zh": "延期交货的；缺货待补的",
+     "ja": "入荷待ちの",
+     "ex": "The item is backordered and will ship in two weeks.",
+     "ex_zh": "该商品缺货待补，两周后发货。",
+     "ex_ja": "その商品は入荷待ちで、2週間後に出荷される。",
+     "parts": [
+      [
+       "back",
+       "后面",
+       "後ろ"
+      ],
+      [
+       "order",
+       "订单",
+       "注文"
+      ],
+      [
+       "-ed",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "backorder (n./v.)",
+       "延期交货订单",
+       "入荷待ち注文"
+      ],
+      [
+       "on backorder",
+       "缺货待补",
+       "入荷待ちで"
+      ]
+     ],
+     "note": {
+      "zh": "back（后）+ order（订单）：订单被往后排，等货到再发。",
+      "ja": "back（後ろ）+ order（注文）：注文が後回しになり、入荷後に出荷される。"
+     }
+    },
+    {
+     "w": "bottlenecked",
+     "pos": "adj.",
+     "ipa": "/ˈbɑːtlnɛkt/",
+     "zh": "出现瓶颈的；堵塞的",
+     "ja": "ボトルネックになった",
+     "ex": "The process is bottlenecked at the inspection stage.",
+     "ex_zh": "这一流程在检验环节出现了瓶颈。",
+     "ex_ja": "その工程は検査の段階で滞っている。",
+     "parts": [
+      [
+       "bottle",
+       "瓶子",
+       "瓶"
+      ],
+      [
+       "neck",
+       "颈",
+       "首"
+      ],
+      [
+       "-ed",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "bottleneck (n.)",
+       "瓶颈",
+       "ボトルネック"
+      ],
+      [
+       "bottleneck in production",
+       "生产瓶颈",
+       "生産のボトルネック"
+      ]
+     ],
+     "note": {
+      "zh": "bottle（瓶）+ neck（颈）：像瓶颈一样狭窄导致流通受阻。",
+      "ja": "bottle（瓶）+ neck（首）：瓶の首のように狭くて流れが滞る。"
+     }
+    },
+    {
+     "w": "chokepoint",
+     "pos": "n.",
+     "ipa": "/ˈtʃoʊkpɔɪnt/",
+     "zh": "咽喉要道；瓶颈点",
+     "ja": "隘路；急所",
+     "ex": "The narrow canal is a chokepoint for global trade.",
+     "ex_zh": "这条狭窄的运河是全球贸易的咽喉要道。",
+     "ex_ja": "その狭い運河は世界貿易の隘路になっている。",
+     "parts": [
+      [
+       "choke",
+       "堵塞；窒息",
+       "詰まらせる"
+      ],
+      [
+       "point",
+       "点",
+       "点"
+      ]
+     ],
+     "forms": [
+      [
+       "choke (v.)",
+       "堵塞",
+       "詰まらせる"
+      ],
+      [
+       "chokepoint (n.)",
+       "关键隘口",
+       "要衝"
+      ]
+     ],
+     "note": {
+      "zh": "choke（堵塞）+ point（点）：一个容易被堵住的地点。",
+      "ja": "choke（詰まらせる）+ point（点）：詰まりやすい地点。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decide",
+   "title_zh": "主题：会议表决与决策",
+   "title_ja": "テーマ：会議での採決と意思決定",
+   "words": [
+    {
+     "w": "deliberation",
+     "pos": "n.",
+     "ipa": "/dɪˌlɪbəˈreɪʃən/",
+     "zh": "审议；深思熟虑",
+     "ja": "熟慮；審議",
+     "ex": "After long deliberation, the board approved the merger.",
+     "ex_zh": "经过长时间审议，董事会批准了合并。",
+     "ex_ja": "長い審議の末、取締役会は合併を承認した。",
+     "parts": [
+      [
+       "de-",
+       "完全",
+       "すっかり"
+      ],
+      [
+       "liber",
+       "称量（来自 libra 天平）",
+       "量る"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "deliberate (adj./v.)",
+       "慎重的；审议",
+       "慎重な；熟考する"
+      ],
+      [
+       "deliberately (adv.)",
+       "故意地",
+       "故意に"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 deliberare“仔细权衡”，与 libra（天平）有关；此处仅作词源提示。",
+      "ja": "ラテン語 deliberare「よく秤にかける」。libra（天秤）と関わる。語源の参考のみ。"
+     }
+    },
+    {
+     "w": "deliberate",
+     "pos": "v.",
+     "ipa": "/dɪˈlɪbəreɪt/",
+     "zh": "审议；仔细考虑",
+     "ja": "熟考する；審議する",
+     "ex": "The committee will deliberate on the proposal next week.",
+     "ex_zh": "委员会将在下周审议该提案。",
+     "ex_ja": "委員会は来週その提案について審議する。",
+     "parts": [
+      [
+       "de-",
+       "完全",
+       "すっかり"
+      ],
+      [
+       "liber",
+       "称量（来自 libra 天平）",
+       "量る"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "deliberation (n.)",
+       "审议",
+       "熟慮"
+      ],
+      [
+       "deliberate on",
+       "审议……",
+       "〜を審議する"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 deliberare“仔细权衡”，与 libra（天平）有关；此处仅作词源提示。",
+      "ja": "ラテン語 deliberare「よく秤にかける」。libra（天秤）と関わる。語源の参考のみ。"
+     }
+    },
+    {
+     "w": "veto",
+     "pos": "v.",
+     "ipa": "/ˈviːtoʊ/",
+     "zh": "否决；行使否决权",
+     "ja": "拒否する；拒否権を行使する",
+     "ex": "The chairman may veto any change to the budget.",
+     "ex_zh": "主席可以否决对预算的任何修改。",
+     "ex_ja": "議長は予算へのいかなる変更も拒否できる。",
+     "parts": [],
+     "forms": [
+      [
+       "veto power",
+       "否决权",
+       "拒否権"
+      ],
+      [
+       "exercise a veto",
+       "行使否决权",
+       "拒否権を行使する"
+      ]
+     ],
+     "note": {
+      "zh": "来自拉丁语 veto“我禁止”，没有可靠的词根拆分。",
+      "ja": "ラテン語 veto「私は禁じる」から。信頼できる語根分解はない。"
+     }
+    },
+    {
+     "w": "tabled",
+     "pos": "v.",
+     "ipa": "/ˈteɪbld/",
+     "zh": "搁置；提交讨论（过去式）",
+     "ja": "棚上げした；提出した",
+     "ex": "The proposal was tabled until the next meeting.",
+     "ex_zh": "该提案被搁置到下次会议。",
+     "ex_ja": "その提案は次の会議まで棚上げされた。",
+     "parts": [
+      [
+       "table",
+       "桌子；议程表",
+       "テーブル；議題一覧"
+      ],
+      [
+       "-ed",
+       "过去式后缀",
+       "過去形語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "table (v.)",
+       "搁置；提出",
+       "棚上げする；提出する"
+      ],
+      [
+       "table a motion",
+       "提出动议",
+       "動議を出す"
+      ]
+     ],
+     "note": {
+      "zh": "table（桌子）+ -ed：把议题“放到桌上”。",
+      "ja": "table（テーブル）+ -ed：議題を卓上に置く。"
+     }
+    },
+    {
+     "w": "postponement",
+     "pos": "n.",
+     "ipa": "/poʊstˈpoʊnmənt/",
+     "zh": "延期",
+     "ja": "延期",
+     "ex": "The postponement of the launch disappointed the sales team.",
+     "ex_zh": "发布会延期让销售团队很失望。",
+     "ex_ja": "発売の延期に営業チームはがっかりした。",
+     "parts": [
+      [
+       "post-",
+       "之后",
+       "後に"
+      ],
+      [
+       "pon",
+       "放置",
+       "置く"
+      ],
+      [
+       "-ment",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "postpone (v.)",
+       "延期",
+       "延期する"
+      ],
+      [
+       "postponed (adj.)",
+       "已延期的",
+       "延期された"
+      ]
+     ],
+     "note": {
+      "zh": "post（之后）+ pon（放置，同 ponere）+ -ment：往后放。",
+      "ja": "post（後に）+ pon（置く、ponere に由来）+ -ment：後ろに置くこと。"
+     }
+    },
+    {
+     "w": "adjournment",
+     "pos": "n.",
+     "ipa": "/əˈdʒɜːrnmənt/",
+     "zh": "休会；延期",
+     "ja": "休会；散会",
+     "ex": "The chair called for an adjournment at noon.",
+     "ex_zh": "主席宣布中午休会。",
+     "ex_ja": "議長は正午に休会を宣言した。",
+     "parts": [
+      [
+       "ad-",
+       "向",
+       "〜へ"
+      ],
+      [
+       "journ",
+       "日；天",
+       "日"
+      ],
+      [
+       "-ment",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "adjourn (v.)",
+       "休会",
+       "休会にする"
+      ],
+      [
+       "adjourned (adj.)",
+       "休会的",
+       "休会の"
+      ]
+     ],
+     "note": {
+      "zh": "ad（向）+ journ（日，古法语 jour）：“定到某一天”，即把会议延到另一天。",
+      "ja": "ad（〜へ）+ journ（日、古フランス語 jour）：別の日に定める、つまり持ち越す。"
+     }
+    },
+    {
+     "w": "overrule",
+     "pos": "v.",
+     "ipa": "/ˌoʊvərˈruːl/",
+     "zh": "驳回；否决",
+     "ja": "覆す；却下する",
+     "ex": "The manager chose to overrule the committee's decision.",
+     "ex_zh": "经理决定驳回委员会的决定。",
+     "ex_ja": "部長は委員会の決定を覆すことにした。",
+     "parts": [
+      [
+       "over-",
+       "在上；凌驾",
+       "上に"
+      ],
+      [
+       "rule",
+       "规则；裁定",
+       "規則；裁定"
+      ]
+     ],
+     "forms": [
+      [
+       "overruled (adj.)",
+       "被驳回的",
+       "却下された"
+      ],
+      [
+       "overrule an objection",
+       "驳回异议",
+       "異議を却下する"
+      ]
+     ],
+     "note": {
+      "zh": "over（凌驾）+ rule（裁定）：以更高的权力推翻裁定。rule 来自拉丁语 regula。",
+      "ja": "over（上に）+ rule（裁定）：より上の権限で裁定をくつがえす。rule はラテン語 regula から。"
+     }
+    },
+    {
+     "w": "vote",
+     "pos": "v.",
+     "ipa": "/voʊt/",
+     "zh": "投票；表决",
+     "ja": "投票する",
+     "ex": "Members will vote on the new policy on Friday.",
+     "ex_zh": "成员们将于周五就新政策进行表决。",
+     "ex_ja": "メンバーは金曜日に新方針について投票する。",
+     "parts": [],
+     "forms": [
+      [
+       "vote (n.)",
+       "投票",
+       "票"
+      ],
+      [
+       "vote on",
+       "就……表决",
+       "〜について投票する"
+      ]
+     ],
+     "note": {
+      "zh": "来自拉丁语 votum“誓愿”，没有可靠的词根拆分。",
+      "ja": "ラテン語 votum「誓い・願い」から。信頼できる語根分解はない。"
+     }
+    },
+    {
+     "w": "plurality",
+     "pos": "n.",
+     "ipa": "/plʊˈræləti/",
+     "zh": "相对多数；多数",
+     "ja": "相対多数；複数",
+     "ex": "The proposal passed with a plurality of the votes.",
+     "ex_zh": "该提案以相对多数票获得通过。",
+     "ex_ja": "その提案は相対多数の票で可決された。",
+     "parts": [
+      [
+       "plur",
+       "更多",
+       "より多い"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "plural (adj.)",
+       "复数的",
+       "複数の"
+      ],
+      [
+       "majority (n.)",
+       "过半数",
+       "過半数"
+      ]
+     ],
+     "note": {
+      "zh": "plur（更多，同 plus）+ -al + -ity：来自拉丁语 plus 的词根 plur-。",
+      "ja": "plur（より多い、plus の語幹）+ -al + -ity：ラテン語 plus に由来する語幹 plur-。"
+     }
+    },
+    {
+     "w": "abstain",
+     "pos": "v.",
+     "ipa": "/æbˈsteɪn/",
+     "zh": "弃权；戒除",
+     "ja": "棄権する；控える",
+     "ex": "Two directors chose to abstain from the vote.",
+     "ex_zh": "两名董事选择在投票中弃权。",
+     "ex_ja": "2人の取締役が投票を棄権することにした。",
+     "parts": [
+      [
+       "abs-",
+       "离开（ab- 的变体）",
+       "離れて"
+      ],
+      [
+       "tain",
+       "拿住",
+       "保つ"
+      ]
+     ],
+     "forms": [
+      [
+       "abstention (n.)",
+       "弃权",
+       "棄権"
+      ],
+      [
+       "abstain from",
+       "戒除；弃权",
+       "〜を控える"
+      ]
+     ],
+     "note": {
+      "zh": "abs（离开）+ tain（拿住，同 tenere）：把自己“拿开”，不参与。",
+      "ja": "abs（離れて）+ tain（保つ、tenere に由来）：自分を遠ざけて関わらない。"
+     }
+    },
+    {
+     "w": "abstention",
+     "pos": "n.",
+     "ipa": "/æbˈstɛnʃən/",
+     "zh": "弃权；戒除",
+     "ja": "棄権；自制",
+     "ex": "The motion passed with one abstention.",
+     "ex_zh": "动议在一票弃权的情况下获得通过。",
+     "ex_ja": "その動議は1票の棄権で可決された。",
+     "parts": [
+      [
+       "abs-",
+       "离开（ab- 的变体）",
+       "離れて"
+      ],
+      [
+       "tent",
+       "拿住",
+       "保つ"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "abstain (v.)",
+       "弃权",
+       "棄権する"
+      ],
+      [
+       "vote of abstention",
+       "弃权票",
+       "棄権票"
+      ]
+     ],
+     "note": {
+      "zh": "abs（离开）+ tent（拿住，同 tenere）+ -ion：不参与表决。",
+      "ja": "abs（離れて）+ tent（保つ、tenere に由来）+ -ion：採決に加わらないこと。"
+     }
+    },
+    {
+     "w": "undecided",
+     "pos": "adj.",
+     "ipa": "/ˌʌndɪˈsaɪdɪd/",
+     "zh": "未决定的；犹豫不决的",
+     "ja": "未決定の；迷っている",
+     "ex": "Several members remain undecided about the new schedule.",
+     "ex_zh": "几名成员对新日程仍未做决定。",
+     "ex_ja": "何人かのメンバーは新しいスケジュールについてまだ決めかねている。",
+     "parts": [
+      [
+       "un-",
+       "不",
+       "〜でない"
+      ],
+      [
+       "de-",
+       "离开",
+       "離れて"
+      ],
+      [
+       "cid",
+       "切",
+       "切る"
+      ],
+      [
+       "-ed",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "decide (v.)",
+       "决定",
+       "決める"
+      ],
+      [
+       "decision (n.)",
+       "决定",
+       "決定"
+      ]
+     ],
+     "note": {
+      "zh": "un（不）+ decide（决定）：decide 来自拉丁语 decidere“切断”，即把疑问“切掉”。",
+      "ja": "un（否定）+ decide（決める）：decide はラテン語 decidere「切り落とす」から。"
+     }
+    },
+    {
+     "w": "consensual",
+     "pos": "adj.",
+     "ipa": "/kənˈsɛnʃuəl/",
+     "zh": "经一致同意的",
+     "ja": "合意に基づく",
+     "ex": "The two firms reached a consensual settlement.",
+     "ex_zh": "两家公司达成了经双方同意的和解。",
+     "ex_ja": "両社は合意に基づく和解に達した。",
+     "parts": [
+      [
+       "con-",
+       "共同",
+       "共に"
+      ],
+      [
+       "sens",
+       "感觉；想法",
+       "感じる"
+      ],
+      [
+       "-ual",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "consensus (n.)",
+       "共识",
+       "合意"
+      ],
+      [
+       "consent (n./v.)",
+       "同意",
+       "同意"
+      ]
+     ],
+     "note": {
+      "zh": "con（共同）+ sens（感觉）：大家“感觉一致”，来自拉丁语 consentire。",
+      "ja": "con（共に）+ sens（感じる）：皆が同じように感じる。ラテン語 consentire から。"
+     }
+    },
+    {
+     "w": "unanimously",
+     "pos": "adv.",
+     "ipa": "/juˈnænɪməsli/",
+     "zh": "一致地；无异议地",
+     "ja": "満場一致で",
+     "ex": "The board unanimously approved the new budget.",
+     "ex_zh": "董事会一致批准了新预算。",
+     "ex_ja": "取締役会は新予算を満場一致で承認した。",
+     "parts": [
+      [
+       "un",
+       "一",
+       "一つの"
+      ],
+      [
+       "anim",
+       "心；意志",
+       "心"
+      ],
+      [
+       "-ous",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ly",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "unanimous (adj.)",
+       "一致的",
+       "満場一致の"
+      ],
+      [
+       "unanimity (n.)",
+       "全体一致",
+       "全員一致"
+      ]
+     ],
+     "note": {
+      "zh": "un（一，同 unus）+ anim（心，同 animus）：“一条心”。",
+      "ja": "un（一つの、unus に由来）+ anim（心、animus に由来）：「心が一つ」。"
+     }
+    },
+    {
+     "w": "indecision",
+     "pos": "n.",
+     "ipa": "/ˌɪndɪˈsɪʒən/",
+     "zh": "犹豫不决",
+     "ja": "優柔不断",
+     "ex": "The manager's indecision delayed the hiring process.",
+     "ex_zh": "经理的犹豫不决拖慢了招聘流程。",
+     "ex_ja": "部長の優柔不断のせいで採用手続きが遅れた。",
+     "parts": [
+      [
+       "in-",
+       "不",
+       "〜でない"
+      ],
+      [
+       "de-",
+       "离开",
+       "離れて"
+      ],
+      [
+       "cis",
+       "切",
+       "切る"
+      ],
+      [
+       "-ion",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "indecisive (adj.)",
+       "优柔寡断的",
+       "優柔不断な"
+      ],
+      [
+       "decisive (adj.)",
+       "果断的",
+       "決定的な"
+      ]
+     ],
+     "note": {
+      "zh": "in（不）+ decision（决定）：decision 来自 decidere“切断”，即没有“一刀切”。",
+      "ja": "in（否定）+ decision（決定）：decision は decidere「切り落とす」から。"
+     }
+    }
+   ]
+  }
+ ]
+}
