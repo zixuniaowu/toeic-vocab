@@ -1,0 +1,2518 @@
+{
+ "day": 62,
+ "date": "2026-12-04",
+ "title_zh": "四大词根 + 客户投诉与服务补救 + 会议活动与现场安排",
+ "title_ja": "4つの語根＋顧客の苦情とサービスの挽回＋会議・イベントと会場運営",
+ "intro_zh": "今天的词根是 -mort-（死）、-son-（声音）、-sper-（希望）、-crit-（判断）；主题是客户投诉与服务补救，以及会议活动与现场安排。",
+ "intro_ja": "今日の語根は -mort-（死）、-son-（音）、-sper-（希望）、-crit-（判断する）。テーマは顧客の苦情とサービスの挽回、会議・イベントと会場運営。",
+ "voice": "en-US-AriaNeural",
+ "roots": [
+  {
+   "root": "-mort-",
+   "origin": "Latin mors, mortis",
+   "zh": "死",
+   "ja": "死",
+   "exp_zh": "来自拉丁语 mors（死亡），属格 mortis。与死有关的状态 → mortality；不会死 → immortal；使羞得想死 → mortify；将死的 → moribund；死后的检查 → postmortem（职场里指项目复盘）。",
+   "exp_ja": "ラテン語 mors（死）、属格 mortis から。死に関わる状態 → mortality；死なない → immortal；死ぬほど恥ずかしくさせる → mortify；死にかけの → moribund；死後の検査 → postmortem（職場ではプロジェクトの振り返り）。",
+   "examples": [
+    "mortality",
+    "mortal",
+    "immortal",
+    "immortality",
+    "immortalize",
+    "mortify",
+    "moribund",
+    "mortally",
+    "postmortem",
+    "mortuary"
+   ]
+  },
+  {
+   "root": "-son-",
+   "origin": "Latin sonus",
+   "zh": "声音",
+   "ja": "音",
+   "exp_zh": "来自拉丁语 sonus（声音）。声音回响 → resonate；声音不合 → dissonance；声音一起 → consonant；一个声音 → unison；超出声音 → ultrasonic / supersonic。",
+   "exp_ja": "ラテン語 sonus（音）から。音が響き返す → resonate；音が合わない → dissonance；音が一緒に鳴る → consonant；一つの音 → unison；音を超える → ultrasonic / supersonic。",
+   "examples": [
+    "resonate",
+    "resonance",
+    "resonant",
+    "dissonance",
+    "consonant",
+    "unison",
+    "sonorous",
+    "ultrasonic",
+    "supersonic",
+    "sonic"
+   ]
+  },
+  {
+   "root": "-sper- / -spair-",
+   "origin": "Latin sperare, spes",
+   "zh": "希望",
+   "ja": "希望",
+   "exp_zh": "来自拉丁语 sperare（希望）和 spes（希望）。顺着希望发展 → prosper / prosperity / prosperous；失去希望 → desperate / despair / desperation。",
+   "exp_ja": "ラテン語 sperare（望む）、spes（希望）から。望みどおりに進む → prosper / prosperity / prosperous；希望を失う → desperate / despair / desperation。",
+   "examples": [
+    "prosper",
+    "prospering",
+    "prosperity",
+    "prosperous",
+    "prosperously",
+    "desperate",
+    "desperately",
+    "desperation",
+    "despair",
+    "despairing"
+   ]
+  },
+  {
+   "root": "-crit-",
+   "origin": "Greek krinein, kritikos",
+   "zh": "判断；分辨",
+   "ja": "判断する；見分ける",
+   "exp_zh": "来自希腊语 krinein（分辨、判断）和 kritikos（善于判断的）。做判断 → criticize / critique；判断的标准 → criteria；需要判断的关头 → critical；不做判断 → uncritical；判断过头 → hypercritical。",
+   "exp_ja": "ギリシャ語 krinein（見分ける・判断する）、kritikos（判断に長けた）から。判断を下す → criticize / critique；判断の基準 → criteria；判断が迫られる局面 → critical；判断しない → uncritical；判断が行き過ぎ → hypercritical。",
+   "examples": [
+    "critical",
+    "critically",
+    "criticize",
+    "criticism",
+    "critique",
+    "criteria",
+    "hypocritical",
+    "uncritical",
+    "hypercritical",
+    "noncritical"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "mort",
+   "title_zh": "词根 -mort-：死",
+   "title_ja": "語根 -mort-：死",
+   "words": [
+    {
+     "w": "mortality",
+     "pos": "n.",
+     "ipa": "/mɔrˈtæləti/",
+     "zh": "死亡率；必死性",
+     "ja": "死亡率；死すべき運命",
+     "ex": "The report compares infant mortality in several regions.",
+     "ex_zh": "报告比较了几个地区的婴儿死亡率。",
+     "ex_ja": "報告書は複数の地域の乳児死亡率を比較している。",
+     "parts": [
+      [
+       "mort",
+       "死",
+       "死"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "mortal (adj.)",
+       "会死的；致命的",
+       "死すべき；致命的な"
+      ],
+      [
+       "mortality rate",
+       "死亡率",
+       "死亡率"
+      ]
+     ],
+     "note": {
+      "zh": "mort（死）+ -al + -ity：与“死”有关的状态，即死亡率。",
+      "ja": "mort（死）+ -al + -ity：「死」に関わる状態、つまり死亡率。"
+     }
+    },
+    {
+     "w": "mortal",
+     "pos": "adj.",
+     "ipa": "/ˈmɔrtl/",
+     "zh": "终有一死的；致命的",
+     "ja": "死すべき；致命的な",
+     "ex": "The merger delivered a mortal blow to the smaller rival.",
+     "ex_zh": "这次合并对规模较小的对手是致命一击。",
+     "ex_ja": "その合併は小さな競合社に致命的な打撃を与えた。",
+     "parts": [
+      [
+       "mort",
+       "死",
+       "死"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "mortally (adv.)",
+       "致命地",
+       "致命的に"
+      ],
+      [
+       "mortality (n.)",
+       "死亡率",
+       "死亡率"
+      ]
+     ],
+     "note": {
+      "zh": "mort（死）+ -al：与死有关的，会死的。",
+      "ja": "mort（死）+ -al：死に関わる、死すべき。"
+     }
+    },
+    {
+     "w": "immortal",
+     "pos": "adj.",
+     "ipa": "/ɪˈmɔrtl/",
+     "zh": "不朽的；永生的",
+     "ja": "不滅の；永遠の",
+     "ex": "The founder's immortal slogan still appears on every package.",
+     "ex_zh": "创始人那句不朽的口号至今印在每个包装上。",
+     "ex_ja": "創業者の不朽のスローガンは今もすべての包装に印刷されている。",
+     "parts": [
+      [
+       "im-",
+       "不",
+       "否定"
+      ],
+      [
+       "mort",
+       "死",
+       "死"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "immortality (n.)",
+       "不朽",
+       "不滅"
+      ],
+      [
+       "immortalize (v.)",
+       "使不朽",
+       "不滅にする"
+      ]
+     ],
+     "note": {
+      "zh": "im（不）+ mort（死）+ -al：不会死的。",
+      "ja": "im（否定）+ mort（死）+ -al：死なない。"
+     }
+    },
+    {
+     "w": "immortality",
+     "pos": "n.",
+     "ipa": "/ˌɪmɔrˈtæləti/",
+     "zh": "不朽；永生",
+     "ja": "不死；不滅",
+     "ex": "The author achieved a kind of immortality through her bestselling novels.",
+     "ex_zh": "这位作家凭借畅销小说获得了某种不朽。",
+     "ex_ja": "その作家はベストセラー小説によって一種の不滅を手に入れた。",
+     "parts": [
+      [
+       "im-",
+       "不",
+       "否定"
+      ],
+      [
+       "mort",
+       "死",
+       "死"
+      ],
+      [
+       "-al-",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "immortal (adj.)",
+       "不朽的",
+       "不滅の"
+      ],
+      [
+       "mortality (n.)",
+       "死亡率",
+       "死亡率"
+      ]
+     ],
+     "note": {
+      "zh": "im（不）+ mort（死）+ -al + -ity：不会死的状态。",
+      "ja": "im（否定）+ mort（死）+ -al + -ity：死なない状態。"
+     }
+    },
+    {
+     "w": "immortalize",
+     "pos": "v.",
+     "ipa": "/ɪˈmɔrtlaɪz/",
+     "zh": "使不朽；使永垂不朽",
+     "ja": "不滅にする；永遠に残す",
+     "ex": "The company plans to immortalize its founder with a bronze statue.",
+     "ex_zh": "公司打算用一座铜像让创始人永垂不朽。",
+     "ex_ja": "会社は創業者を銅像で永遠に残すつもりだ。",
+     "parts": [
+      [
+       "im-",
+       "不",
+       "否定"
+      ],
+      [
+       "mort",
+       "死",
+       "死"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ize",
+       "使成为",
+       "〜にする"
+      ]
+     ],
+     "forms": [
+      [
+       "immortal (adj.)",
+       "不朽的",
+       "不滅の"
+      ],
+      [
+       "immortalized (adj.)",
+       "被铭记的",
+       "永遠に残された"
+      ]
+     ],
+     "note": {
+      "zh": "im（不）+ mort（死）+ -al + -ize：使其不死，即流传后世。",
+      "ja": "im（否定）+ mort（死）+ -al + -ize：死なないものにする。"
+     }
+    },
+    {
+     "w": "mortify",
+     "pos": "v.",
+     "ipa": "/ˈmɔrtəfaɪ/",
+     "zh": "使羞愧；使难堪",
+     "ja": "恥ずかしい思いをさせる",
+     "ex": "The manager was mortified when the typo appeared on the banner.",
+     "ex_zh": "横幅上出现错别字时，经理羞愧难当。",
+     "ex_ja": "横断幕に誤字があると分かり、部長は赤面した。",
+     "parts": [
+      [
+       "mort",
+       "死",
+       "死"
+      ],
+      [
+       "-ify",
+       "使成为",
+       "〜にする"
+      ]
+     ],
+     "forms": [
+      [
+       "mortified (adj.)",
+       "羞愧的",
+       "恥ずかしい"
+      ],
+      [
+       "mortifying (adj.)",
+       "令人难堪的",
+       "屈辱的な"
+      ]
+     ],
+     "note": {
+      "zh": "mort（死）+ -ify：本义“使死去”，引申为“羞得想死”。",
+      "ja": "mort（死）+ -ify：もとは「死なせる」、転じて「死ぬほど恥ずかしい」。"
+     }
+    },
+    {
+     "w": "moribund",
+     "pos": "adj.",
+     "ipa": "/ˈmɔrəbʌnd/",
+     "zh": "垂死的；停滞不前的",
+     "ja": "瀕死の；停滞した",
+     "ex": "The firm tried to revive its moribund product line.",
+     "ex_zh": "公司试图让濒临淘汰的产品线重新振作。",
+     "ex_ja": "その会社は瀕死の製品ラインを立て直そうとした。",
+     "parts": [
+      [
+       "mori",
+       "死",
+       "死"
+      ],
+      [
+       "-bund",
+       "状态形容词后缀",
+       "状態を表す語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "moribund economy",
+       "停滞的经济",
+       "停滞した経済"
+      ],
+      [
+       "revive (v.)",
+       "使复苏",
+       "復活させる"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 moribundus“将死的”，mori（死）是 mort- 的同族动词。",
+      "ja": "ラテン語 moribundus「死にかけの」。mori（死ぬ）は mort- と同系。"
+     }
+    },
+    {
+     "w": "mortally",
+     "pos": "adv.",
+     "ipa": "/ˈmɔrtəli/",
+     "zh": "致命地；极度地",
+     "ja": "致命的に；ひどく",
+     "ex": "The executive was mortally embarrassed by the leaked email.",
+     "ex_zh": "邮件泄露让这位高管极为尴尬。",
+     "ex_ja": "その幹部は流出したメールにひどく恥ずかしい思いをした。",
+     "parts": [
+      [
+       "mort",
+       "死",
+       "死"
+      ],
+      [
+       "-al",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ly",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "mortal (adj.)",
+       "致命的",
+       "致命的な"
+      ],
+      [
+       "mortally wounded",
+       "身受致命伤",
+       "致命傷を負った"
+      ]
+     ],
+     "note": {
+      "zh": "mort（死）+ -al + -ly：“到死的程度”地，常用来加强语气。",
+      "ja": "mort（死）+ -al + -ly：「死ぬほど」、強調に使う。"
+     }
+    },
+    {
+     "w": "postmortem",
+     "pos": "n.",
+     "ipa": "/ˌpoʊstˈmɔrtəm/",
+     "zh": "事后分析；复盘；尸检",
+     "ja": "事後検証；検死",
+     "ex": "The team held a postmortem after the failed product launch.",
+     "ex_zh": "产品发布失败后，团队召开了复盘会议。",
+     "ex_ja": "チームは製品発売の失敗後に事後検証を行った。",
+     "parts": [
+      [
+       "post-",
+       "之后",
+       "後"
+      ],
+      [
+       "mort",
+       "死",
+       "死"
+      ],
+      [
+       "-em",
+       "拉丁语词尾",
+       "ラテン語の語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "postmortem review",
+       "事后复盘",
+       "事後レビュー"
+      ],
+      [
+       "conduct a postmortem",
+       "做复盘",
+       "振り返りを行う"
+      ]
+     ],
+     "note": {
+      "zh": "post（之后）+ mort（死）：“死后”的检查，引申为项目结束后的复盘。",
+      "ja": "post（後）+ mort（死）：「死後」の検査、転じてプロジェクト後の振り返り。"
+     }
+    },
+    {
+     "w": "mortuary",
+     "pos": "n.",
+     "ipa": "/ˈmɔrtʃuɛri/",
+     "zh": "太平间；殡仪馆",
+     "ja": "霊安室；葬儀場",
+     "ex": "The hospital relocated its mortuary to the basement level.",
+     "ex_zh": "医院把太平间迁到了地下一层。",
+     "ex_ja": "病院は霊安室を地下階に移した。",
+     "parts": [
+      [
+       "mort",
+       "死",
+       "死"
+      ],
+      [
+       "-uary",
+       "场所后缀",
+       "場所を表す語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "mortician (n.)",
+       "殡葬师",
+       "葬儀屋"
+      ],
+      [
+       "mortuary services",
+       "殡葬服务",
+       "葬儀サービス"
+      ]
+     ],
+     "note": {
+      "zh": "mort（死）+ -uary：与死者有关的场所。",
+      "ja": "mort（死）+ -uary：死者に関わる場所。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "son",
+   "title_zh": "词根 -son-：声音",
+   "title_ja": "語根 -son-：音",
+   "words": [
+    {
+     "w": "resonate",
+     "pos": "v.",
+     "ipa": "/ˈrɛzəneɪt/",
+     "zh": "引起共鸣；回响",
+     "ja": "共鳴する；響く",
+     "ex": "Our new slogan seems to resonate with younger customers.",
+     "ex_zh": "我们的新口号似乎能引起年轻顾客的共鸣。",
+     "ex_ja": "新しいスローガンは若い顧客の共感を呼んでいるようだ。",
+     "parts": [
+      [
+       "re-",
+       "再；回",
+       "再び"
+      ],
+      [
+       "son",
+       "声音",
+       "音"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "resonate with",
+       "与……产生共鸣",
+       "〜の共感を呼ぶ"
+      ],
+      [
+       "resonance (n.)",
+       "共鸣",
+       "共鳴"
+      ]
+     ],
+     "note": {
+      "zh": "re（回）+ son（声音）：声音“回响”，引申为引起共鸣。",
+      "ja": "re（再び）+ son（音）：音が「響き返す」、転じて共感を呼ぶ。"
+     }
+    },
+    {
+     "w": "resonance",
+     "pos": "n.",
+     "ipa": "/ˈrɛzənəns/",
+     "zh": "共鸣；反响",
+     "ja": "共鳴；反響",
+     "ex": "The campaign had little emotional resonance with older viewers.",
+     "ex_zh": "这场宣传对年长观众几乎没有情感共鸣。",
+     "ex_ja": "そのキャンペーンは年配の視聴者の心にほとんど響かなかった。",
+     "parts": [
+      [
+       "re-",
+       "再；回",
+       "再び"
+      ],
+      [
+       "son",
+       "声音",
+       "音"
+      ],
+      [
+       "-ance",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "resonate (v.)",
+       "引起共鸣",
+       "共鳴する"
+      ],
+      [
+       "emotional resonance",
+       "情感共鸣",
+       "感情的な共鳴"
+      ]
+     ],
+     "note": {
+      "zh": "re（回）+ son（声音）+ -ance：回响的状态。",
+      "ja": "re（再び）+ son（音）+ -ance：響き返す状態。"
+     }
+    },
+    {
+     "w": "resonant",
+     "pos": "adj.",
+     "ipa": "/ˈrɛzənənt/",
+     "zh": "共鸣的；洪亮的；引人共鸣的",
+     "ja": "よく響く；共感を呼ぶ",
+     "ex": "The speaker delivered a resonant message about teamwork.",
+     "ex_zh": "演讲者传达了一个关于团队合作、引人共鸣的信息。",
+     "ex_ja": "講演者はチームワークについて心に響くメッセージを伝えた。",
+     "parts": [
+      [
+       "re-",
+       "再；回",
+       "再び"
+      ],
+      [
+       "son",
+       "声音",
+       "音"
+      ],
+      [
+       "-ant",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "resonant voice",
+       "洪亮的声音",
+       "よく響く声"
+      ],
+      [
+       "resonate (v.)",
+       "共鸣",
+       "共鳴する"
+      ]
+     ],
+     "note": {
+      "zh": "re（回）+ son（声音）+ -ant：会回响的，形容声音洪亮或话语打动人。",
+      "ja": "re（再び）+ son（音）+ -ant：響き返す、声や言葉が胸に響く。"
+     }
+    },
+    {
+     "w": "dissonance",
+     "pos": "n.",
+     "ipa": "/ˈdɪsənəns/",
+     "zh": "不协调；分歧",
+     "ja": "不協和音；食い違い",
+     "ex": "There was clear dissonance between the CEO's words and the company's actions.",
+     "ex_zh": "CEO 的言论与公司的行动明显不一致。",
+     "ex_ja": "CEOの発言と会社の行動には明らかな食い違いがあった。",
+     "parts": [
+      [
+       "dis-",
+       "分开；不",
+       "離れて"
+      ],
+      [
+       "son",
+       "声音",
+       "音"
+      ],
+      [
+       "-ance",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "dissonant (adj.)",
+       "不和谐的",
+       "不協和な"
+      ],
+      [
+       "cognitive dissonance",
+       "认知失调",
+       "認知的不協和"
+      ]
+     ],
+     "note": {
+      "zh": "dis（分开）+ son（声音）：声音彼此不合，引申为不一致。",
+      "ja": "dis（離れて）+ son（音）：音が合わない、転じて不一致。"
+     }
+    },
+    {
+     "w": "consonant",
+     "pos": "adj.",
+     "ipa": "/ˈkɑnsənənt/",
+     "zh": "一致的；协调的",
+     "ja": "調和した；一致する",
+     "ex": "The new policy is consonant with our environmental goals.",
+     "ex_zh": "新政策与我们的环保目标一致。",
+     "ex_ja": "新しい方針は当社の環境目標と合致している。",
+     "parts": [
+      [
+       "con-",
+       "一起",
+       "共に"
+      ],
+      [
+       "son",
+       "声音",
+       "音"
+      ],
+      [
+       "-ant",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "consonant with",
+       "与……一致",
+       "〜と調和して"
+      ],
+      [
+       "consonant (n.)",
+       "辅音",
+       "子音"
+      ]
+     ],
+     "note": {
+      "zh": "con（一起）+ son（声音）：声音一起响，即和谐一致。",
+      "ja": "con（共に）+ son（音）：音が一緒に鳴る、つまり調和する。"
+     }
+    },
+    {
+     "w": "unison",
+     "pos": "n.",
+     "ipa": "/ˈjunəsən/",
+     "zh": "齐声；一致",
+     "ja": "斉唱；一致",
+     "ex": "The staff answered in unison, \"Welcome to Harbor Hotel.\"",
+     "ex_zh": "员工们齐声回答：“欢迎光临海港酒店。”",
+     "ex_ja": "スタッフは声をそろえて「ハーバーホテルへようこそ」と答えた。",
+     "parts": [
+      [
+       "uni-",
+       "一",
+       "一つ"
+      ],
+      [
+       "son",
+       "声音",
+       "音"
+      ]
+     ],
+     "forms": [
+      [
+       "in unison",
+       "齐声；一致",
+       "声をそろえて"
+      ],
+      [
+       "act in unison",
+       "步调一致地行动",
+       "一致して動く"
+      ]
+     ],
+     "note": {
+      "zh": "uni（一）+ son（声音）：同一个声音，即齐声、步调一致。",
+      "ja": "uni（一つ）+ son（音）：一つの音、つまり斉唱・一致。"
+     }
+    },
+    {
+     "w": "sonorous",
+     "pos": "adj.",
+     "ipa": "/ˈsɑnərəs/",
+     "zh": "洪亮的；响亮的",
+     "ja": "朗々とした；響き渡る",
+     "ex": "The host welcomed guests in a sonorous voice.",
+     "ex_zh": "主持人用洪亮的声音欢迎来宾。",
+     "ex_ja": "司会者は朗々とした声で来場者を迎えた。",
+     "parts": [
+      [
+       "son",
+       "声音",
+       "音"
+      ],
+      [
+       "-orous",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "sonorous voice",
+       "洪亮的嗓音",
+       "朗々とした声"
+      ],
+      [
+       "sonority (n.)",
+       "响度",
+       "響きの豊かさ"
+      ]
+     ],
+     "note": {
+      "zh": "son（声音）+ -orous：充满声音的，即响亮的。",
+      "ja": "son（音）+ -orous：音に満ちた、よく響く。"
+     }
+    },
+    {
+     "w": "ultrasonic",
+     "pos": "adj.",
+     "ipa": "/ˌʌltrəˈsɑnɪk/",
+     "zh": "超声波的",
+     "ja": "超音波の",
+     "ex": "The factory uses an ultrasonic sensor to detect leaks.",
+     "ex_zh": "工厂使用超声波传感器检测泄漏。",
+     "ex_ja": "工場は漏れを検知するために超音波センサーを使っている。",
+     "parts": [
+      [
+       "ultra-",
+       "超越",
+       "超えた"
+      ],
+      [
+       "son",
+       "声音",
+       "音"
+      ],
+      [
+       "-ic",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "ultrasonic sensor",
+       "超声波传感器",
+       "超音波センサー"
+      ],
+      [
+       "ultrasound (n.)",
+       "超声波",
+       "超音波"
+      ]
+     ],
+     "note": {
+      "zh": "ultra（超越）+ son（声音）+ -ic：超出人耳可听范围的声音。",
+      "ja": "ultra（超えた）+ son（音）+ -ic：人の耳に聞こえる範囲を超えた音。"
+     }
+    },
+    {
+     "w": "supersonic",
+     "pos": "adj.",
+     "ipa": "/ˌsupɚˈsɑnɪk/",
+     "zh": "超音速的",
+     "ja": "超音速の",
+     "ex": "The airline is studying a supersonic aircraft for transatlantic routes.",
+     "ex_zh": "航空公司正在研究用于跨大西洋航线的超音速飞机。",
+     "ex_ja": "その航空会社は大西洋横断路線向けの超音速機を検討している。",
+     "parts": [
+      [
+       "super-",
+       "超过",
+       "超えた"
+      ],
+      [
+       "son",
+       "声音",
+       "音"
+      ],
+      [
+       "-ic",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "supersonic jet",
+       "超音速喷气机",
+       "超音速ジェット機"
+      ],
+      [
+       "subsonic (adj.)",
+       "亚音速的",
+       "亜音速の"
+      ]
+     ],
+     "note": {
+      "zh": "super（超过）+ son（声音）+ -ic：速度超过声音。",
+      "ja": "super（超えた）+ son（音）+ -ic：音速を超えた。"
+     }
+    },
+    {
+     "w": "sonic",
+     "pos": "adj.",
+     "ipa": "/ˈsɑnɪk/",
+     "zh": "声音的；声波的",
+     "ja": "音の；音響の",
+     "ex": "The brand created a sonic logo for its television ads.",
+     "ex_zh": "该品牌为电视广告制作了一段声音标识。",
+     "ex_ja": "そのブランドはテレビ広告用にサウンドロゴを作った。",
+     "parts": [
+      [
+       "son",
+       "声音",
+       "音"
+      ],
+      [
+       "-ic",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "sonic logo",
+       "声音标识",
+       "サウンドロゴ"
+      ],
+      [
+       "sonically (adv.)",
+       "在声音上",
+       "音響的に"
+      ]
+     ],
+     "note": {
+      "zh": "son（声音）+ -ic：与声音有关的。",
+      "ja": "son（音）+ -ic：音に関する。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sper",
+   "title_zh": "词根 -sper- / -spair-：希望",
+   "title_ja": "語根 -sper- / -spair-：希望",
+   "words": [
+    {
+     "w": "prosper",
+     "pos": "v.",
+     "ipa": "/ˈprɑspɚ/",
+     "zh": "繁荣；兴旺",
+     "ja": "繁栄する；成功する",
+     "ex": "Small businesses prosper when the local economy is strong.",
+     "ex_zh": "当本地经济强劲时，小企业会兴旺。",
+     "ex_ja": "地域経済が強いと、小さな会社は繁栄する。",
+     "parts": [
+      [
+       "pro-",
+       "向前；顺",
+       "前へ"
+      ],
+      [
+       "sper",
+       "希望",
+       "希望"
+      ]
+     ],
+     "forms": [
+      [
+       "prosperity (n.)",
+       "繁荣",
+       "繁栄"
+      ],
+      [
+       "prosperous (adj.)",
+       "繁荣的",
+       "繁栄した"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 prosperus“顺利的”，来自 pro spere“合乎希望”。",
+      "ja": "ラテン語 prosperus「順調な」。pro spere「望みどおりに」から。"
+     }
+    },
+    {
+     "w": "prospering",
+     "pos": "adj.",
+     "ipa": "/ˈprɑspɚɪŋ/",
+     "zh": "兴旺的；蓬勃发展的",
+     "ja": "繁栄している；伸びている",
+     "ex": "Investors are eager to back the prospering software start-up.",
+     "ex_zh": "投资者都想支持这家蓬勃发展的软件初创公司。",
+     "ex_ja": "投資家たちは伸びているソフトウェア新興企業を支援したがっている。",
+     "parts": [
+      [
+       "pro-",
+       "向前；顺",
+       "前へ"
+      ],
+      [
+       "sper",
+       "希望",
+       "希望"
+      ],
+      [
+       "-ing",
+       "现在分词后缀",
+       "〜している"
+      ]
+     ],
+     "forms": [
+      [
+       "prosper (v.)",
+       "繁荣",
+       "繁栄する"
+      ],
+      [
+       "prospering business",
+       "兴旺的生意",
+       "繁盛している事業"
+      ]
+     ],
+     "note": {
+      "zh": "pro（顺）+ sper（希望）+ -ing：正按希望顺利发展的。",
+      "ja": "pro（前へ）+ sper（希望）+ -ing：望みどおり順調に伸びている。"
+     }
+    },
+    {
+     "w": "prosperity",
+     "pos": "n.",
+     "ipa": "/prɑˈspɛrəti/",
+     "zh": "繁荣；昌盛",
+     "ja": "繁栄；豊かさ",
+     "ex": "The new port brought prosperity to the whole region.",
+     "ex_zh": "新港口给整个地区带来了繁荣。",
+     "ex_ja": "新しい港は地域全体に繁栄をもたらした。",
+     "parts": [
+      [
+       "pro-",
+       "向前；顺",
+       "前へ"
+      ],
+      [
+       "sper",
+       "希望",
+       "希望"
+      ],
+      [
+       "-ity",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "economic prosperity",
+       "经济繁荣",
+       "経済的繁栄"
+      ],
+      [
+       "prosper (v.)",
+       "繁荣",
+       "繁栄する"
+      ]
+     ],
+     "note": {
+      "zh": "pro（顺）+ sper（希望）+ -ity：事事顺利的状态。",
+      "ja": "pro（前へ）+ sper（希望）+ -ity：すべて順調な状態。"
+     }
+    },
+    {
+     "w": "prosperous",
+     "pos": "adj.",
+     "ipa": "/ˈprɑspərəs/",
+     "zh": "繁荣的；富裕的",
+     "ja": "繁栄した；裕福な",
+     "ex": "The company expanded into a prosperous coastal market.",
+     "ex_zh": "公司拓展到了一个繁荣的沿海市场。",
+     "ex_ja": "その会社は繁栄している沿岸部の市場へ進出した。",
+     "parts": [
+      [
+       "pro-",
+       "向前；顺",
+       "前へ"
+      ],
+      [
+       "sper",
+       "希望",
+       "希望"
+      ],
+      [
+       "-ous",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "prosperous region",
+       "繁荣地区",
+       "繁栄している地域"
+      ],
+      [
+       "prosperity (n.)",
+       "繁荣",
+       "繁栄"
+      ]
+     ],
+     "note": {
+      "zh": "pro（顺）+ sper（希望）+ -ous：充满顺利的，即繁荣的。",
+      "ja": "pro（前へ）+ sper（希望）+ -ous：順調さに満ちた、繁栄した。"
+     }
+    },
+    {
+     "w": "prosperously",
+     "pos": "adv.",
+     "ipa": "/ˈprɑspərəsli/",
+     "zh": "繁荣地；顺利地",
+     "ja": "繁栄して；順調に",
+     "ex": "The family business has operated prosperously for three generations.",
+     "ex_zh": "这家家族企业已兴旺经营了三代。",
+     "ex_ja": "その家族経営の会社は三世代にわたって順調に営業してきた。",
+     "parts": [
+      [
+       "pro-",
+       "向前；顺",
+       "前へ"
+      ],
+      [
+       "sper",
+       "希望",
+       "希望"
+      ],
+      [
+       "-ous-",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ly",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "prosperous (adj.)",
+       "繁荣的",
+       "繁栄した"
+      ],
+      [
+       "live prosperously",
+       "生活富裕",
+       "裕福に暮らす"
+      ]
+     ],
+     "note": {
+      "zh": "prosperous + -ly：以繁荣的方式。",
+      "ja": "prosperous + -ly：繁栄した形で。"
+     }
+    },
+    {
+     "w": "desperate",
+     "pos": "adj.",
+     "ipa": "/ˈdɛspərət/",
+     "zh": "绝望的；迫切的",
+     "ja": "絶望的な；切実な",
+     "ex": "The retailer made a desperate attempt to avoid bankruptcy.",
+     "ex_zh": "这家零售商为避免破产做了孤注一掷的尝试。",
+     "ex_ja": "その小売業者は倒産を避けようと必死の試みをした。",
+     "parts": [
+      [
+       "de-",
+       "离开；失去",
+       "離れて"
+      ],
+      [
+       "sper",
+       "希望",
+       "希望"
+      ],
+      [
+       "-ate",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "desperate measures",
+       "孤注一掷的措施",
+       "思い切った手段"
+      ],
+      [
+       "be desperate for",
+       "极度需要",
+       "〜が切実に必要だ"
+      ]
+     ],
+     "note": {
+      "zh": "de（失去）+ sper（希望）+ -ate：失去希望的，引申为拼命的。",
+      "ja": "de（失う）+ sper（希望）+ -ate：希望を失った、転じて必死の。"
+     }
+    },
+    {
+     "w": "desperately",
+     "pos": "adv.",
+     "ipa": "/ˈdɛspərətli/",
+     "zh": "拼命地；极度地",
+     "ja": "必死に；ひどく",
+     "ex": "The warehouse is desperately short of qualified drivers.",
+     "ex_zh": "仓库极度缺乏合格的司机。",
+     "ex_ja": "倉庫は有資格のドライバーが深刻に不足している。",
+     "parts": [
+      [
+       "de-",
+       "离开；失去",
+       "離れて"
+      ],
+      [
+       "sper",
+       "希望",
+       "希望"
+      ],
+      [
+       "-ate",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ly",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "desperately need",
+       "迫切需要",
+       "切実に必要とする"
+      ],
+      [
+       "desperately short of",
+       "严重短缺",
+       "深刻に不足している"
+      ]
+     ],
+     "note": {
+      "zh": "desperate + -ly：拼命地，常用来强调“非常缺乏/需要”。",
+      "ja": "desperate + -ly：必死に、「ひどく足りない・必要」と強調する。"
+     }
+    },
+    {
+     "w": "desperation",
+     "pos": "n.",
+     "ipa": "/ˌdɛspəˈreɪʃən/",
+     "zh": "绝望；孤注一掷",
+     "ja": "絶望；やけっぱち",
+     "ex": "Out of desperation, the owner slashed prices by half.",
+     "ex_zh": "出于绝望，店主把价格砍掉了一半。",
+     "ex_ja": "やむにやまれず、店主は価格を半額にした。",
+     "parts": [
+      [
+       "de-",
+       "离开；失去",
+       "離れて"
+      ],
+      [
+       "sper",
+       "希望",
+       "希望"
+      ],
+      [
+       "-ation",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "out of desperation",
+       "出于绝望",
+       "絶望のあまり"
+      ],
+      [
+       "desperate (adj.)",
+       "绝望的",
+       "絶望的な"
+      ]
+     ],
+     "note": {
+      "zh": "de（失去）+ sper（希望）+ -ation：失去希望的状态。",
+      "ja": "de（失う）+ sper（希望）+ -ation：希望を失った状態。"
+     }
+    },
+    {
+     "w": "despair",
+     "pos": "n.",
+     "ipa": "/dɪˈspɛr/",
+     "zh": "绝望；失望",
+     "ja": "絶望",
+     "ex": "Workers felt despair when the plant closure was announced.",
+     "ex_zh": "工厂关闭的消息宣布后，工人们感到绝望。",
+     "ex_ja": "工場閉鎖が発表されると、従業員たちは絶望した。",
+     "parts": [
+      [
+       "de-",
+       "离开；失去",
+       "離れて"
+      ],
+      [
+       "spair",
+       "希望",
+       "希望"
+      ]
+     ],
+     "forms": [
+      [
+       "in despair",
+       "绝望地",
+       "絶望して"
+      ],
+      [
+       "despairing (adj.)",
+       "绝望的",
+       "絶望した"
+      ]
+     ],
+     "note": {
+      "zh": "de（失去）+ spair（希望，同 sper）：失去希望。",
+      "ja": "de（失う）+ spair（希望、sper と同系）：希望を失う。"
+     }
+    },
+    {
+     "w": "despairing",
+     "pos": "adj.",
+     "ipa": "/dɪˈspɛrɪŋ/",
+     "zh": "绝望的；感到绝望的",
+     "ja": "絶望した",
+     "ex": "The despairing farmers asked the government for emergency aid.",
+     "ex_zh": "绝望的农民们向政府请求紧急援助。",
+     "ex_ja": "絶望した農家たちは政府に緊急支援を求めた。",
+     "parts": [
+      [
+       "de-",
+       "离开；失去",
+       "離れて"
+      ],
+      [
+       "spair",
+       "希望",
+       "希望"
+      ],
+      [
+       "-ing",
+       "现在分词后缀",
+       "〜している"
+      ]
+     ],
+     "forms": [
+      [
+       "despair (n./v.)",
+       "绝望",
+       "絶望"
+      ],
+      [
+       "despairing tone",
+       "绝望的语气",
+       "絶望的な口調"
+      ]
+     ],
+     "note": {
+      "zh": "despair + -ing：正处于失去希望状态的。",
+      "ja": "despair + -ing：希望を失っている。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "crit",
+   "title_zh": "词根 -crit-：判断；分辨",
+   "title_ja": "語根 -crit-：判断する・見分ける",
+   "words": [
+    {
+     "w": "critical",
+     "pos": "adj.",
+     "ipa": "/ˈkrɪtɪkəl/",
+     "zh": "关键的；批评的；危急的",
+     "ja": "重大な；批判的；危機的な",
+     "ex": "Meeting the deadline is critical to the success of the project.",
+     "ex_zh": "按期完成对项目成功至关重要。",
+     "ex_ja": "期限を守ることはプロジェクトの成功に不可欠だ。",
+     "parts": [
+      [
+       "crit",
+       "判断；分辨",
+       "判断する"
+      ],
+      [
+       "-ical",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "critical path",
+       "关键路径",
+       "クリティカルパス"
+      ],
+      [
+       "critical of",
+       "批评……",
+       "〜に批判的な"
+      ]
+     ],
+     "note": {
+      "zh": "来自希腊语 krinein“分辨、判断”：到了需要判断的关头，就是“关键”。",
+      "ja": "ギリシャ語 krinein「見分ける・判断する」から。判断が迫られる局面が「重大な」の意。"
+     }
+    },
+    {
+     "w": "critically",
+     "pos": "adv.",
+     "ipa": "/ˈkrɪtɪkli/",
+     "zh": "批判性地；极其；严重地",
+     "ja": "批判的に；極めて",
+     "ex": "The data must be examined critically before the board meeting.",
+     "ex_zh": "董事会会议前必须对数据进行批判性审查。",
+     "ex_ja": "取締役会の前に、データを批判的に検討しなければならない。",
+     "parts": [
+      [
+       "crit",
+       "判断；分辨",
+       "判断する"
+      ],
+      [
+       "-ical",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ly",
+       "副词后缀",
+       "副詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "critically important",
+       "极其重要",
+       "極めて重要な"
+      ],
+      [
+       "think critically",
+       "批判性思考",
+       "批判的に考える"
+      ]
+     ],
+     "note": {
+      "zh": "critical + -ly：以判断、批判的方式；也可表示“极其”。",
+      "ja": "critical + -ly：判断・批判的に。「極めて」の意にもなる。"
+     }
+    },
+    {
+     "w": "criticize",
+     "pos": "v.",
+     "ipa": "/ˈkrɪtəsaɪz/",
+     "zh": "批评；指责",
+     "ja": "批判する；非難する",
+     "ex": "Several analysts criticized the company's pricing strategy.",
+     "ex_zh": "几位分析师批评了该公司的定价策略。",
+     "ex_ja": "数人のアナリストが同社の価格戦略を批判した。",
+     "parts": [
+      [
+       "crit",
+       "判断；分辨",
+       "判断する"
+      ],
+      [
+       "-ic",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ize",
+       "使成为",
+       "〜する"
+      ]
+     ],
+     "forms": [
+      [
+       "criticize for",
+       "因……而批评",
+       "〜のことで批判する"
+      ],
+      [
+       "criticism (n.)",
+       "批评",
+       "批判"
+      ]
+     ],
+     "note": {
+      "zh": "crit（判断）+ -ize：做出判断，通常指指出缺点。",
+      "ja": "crit（判断）+ -ize：判断を下す、多くは欠点を指摘する。"
+     }
+    },
+    {
+     "w": "criticism",
+     "pos": "n.",
+     "ipa": "/ˈkrɪtəsɪzəm/",
+     "zh": "批评；评论",
+     "ja": "批判；批評",
+     "ex": "The manager accepted the criticism and revised the schedule.",
+     "ex_zh": "经理接受了批评并修改了日程。",
+     "ex_ja": "部長は批判を受け入れてスケジュールを修正した。",
+     "parts": [
+      [
+       "crit",
+       "判断；分辨",
+       "判断する"
+      ],
+      [
+       "-ic",
+       "形容词后缀",
+       "形容詞語尾"
+      ],
+      [
+       "-ism",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "constructive criticism",
+       "建设性批评",
+       "建設的な批判"
+      ],
+      [
+       "draw criticism",
+       "招致批评",
+       "批判を招く"
+      ]
+     ],
+     "note": {
+      "zh": "crit（判断）+ -ism：对好坏作判断的行为或内容。",
+      "ja": "crit（判断）+ -ism：良し悪しを判断する行為や内容。"
+     }
+    },
+    {
+     "w": "critique",
+     "pos": "n.",
+     "ipa": "/krɪˈtik/",
+     "zh": "评论；评析",
+     "ja": "批評；論評",
+     "ex": "She wrote a detailed critique of the draft proposal.",
+     "ex_zh": "她对提案草稿写了一份详细的评析。",
+     "ex_ja": "彼女は提案の草案について詳細な論評を書いた。",
+     "parts": [
+      [
+       "crit",
+       "判断；分辨",
+       "判断する"
+      ],
+      [
+       "-ique",
+       "法语名词词尾",
+       "フランス語由来の名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "critique of",
+       "对……的评析",
+       "〜の論評"
+      ],
+      [
+       "critique (v.)",
+       "评析",
+       "論評する"
+      ]
+     ],
+     "note": {
+      "zh": "crit（判断）+ -ique：经过判断后写出的分析，多为中性评析。",
+      "ja": "crit（判断）+ -ique：判断した上で書く分析で、中立的な論評。"
+     }
+    },
+    {
+     "w": "criteria",
+     "pos": "n.",
+     "ipa": "/kraɪˈtɪriə/",
+     "zh": "标准；准则（criterion 的复数）",
+     "ja": "基準（criterion の複数形）",
+     "ex": "All applicants must meet the following criteria.",
+     "ex_zh": "所有申请人都必须符合以下标准。",
+     "ex_ja": "応募者は全員、次の基準を満たさなければならない。",
+     "parts": [
+      [
+       "crit",
+       "判断；分辨",
+       "判断する"
+      ],
+      [
+       "-eria",
+       "希腊语复数词尾",
+       "ギリシャ語の複数語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "selection criteria",
+       "选拔标准",
+       "選考基準"
+      ],
+      [
+       "meet the criteria",
+       "符合标准",
+       "基準を満たす"
+      ]
+     ],
+     "note": {
+      "zh": "来自希腊语 kriterion“判断的标准”，criteria 是复数，单数是 criterion。",
+      "ja": "ギリシャ語 kriterion「判断の基準」から。criteria は複数形、単数形は criterion。"
+     }
+    },
+    {
+     "w": "hypocritical",
+     "pos": "adj.",
+     "ipa": "/ˌhɪpəˈkrɪtɪkəl/",
+     "zh": "虚伪的；伪善的",
+     "ja": "偽善的な",
+     "ex": "It seems hypocritical to demand honesty while hiding the numbers.",
+     "ex_zh": "一边要求诚实一边隐瞒数字，似乎很虚伪。",
+     "ex_ja": "数字を隠しながら誠実さを求めるのは偽善的に思える。",
+     "parts": [
+      [
+       "hypo-",
+       "下面；暗中",
+       "下で"
+      ],
+      [
+       "crit",
+       "判断；分辨",
+       "判断する"
+      ],
+      [
+       "-ical",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "hypocrite (n.)",
+       "伪君子",
+       "偽善者"
+      ],
+      [
+       "hypocrisy (n.)",
+       "虚伪",
+       "偽善"
+      ]
+     ],
+     "note": {
+      "zh": "希腊语 hypokrites 本指“演员”，与 krinein 同族，引申为“装出来的人”；此处仅作词源提示。",
+      "ja": "ギリシャ語 hypokrites は元「役者」で krinein と同系。「装う人」の意に転じた。語源の参考のみ。"
+     }
+    },
+    {
+     "w": "uncritical",
+     "pos": "adj.",
+     "ipa": "/ʌnˈkrɪtɪkəl/",
+     "zh": "不加批判的；盲目的",
+     "ja": "無批判な",
+     "ex": "The article offered uncritical praise of the new software.",
+     "ex_zh": "这篇文章对新软件只有不加批判的赞扬。",
+     "ex_ja": "その記事は新しいソフトを無批判にほめていた。",
+     "parts": [
+      [
+       "un-",
+       "不",
+       "否定"
+      ],
+      [
+       "crit",
+       "判断；分辨",
+       "判断する"
+      ],
+      [
+       "-ical",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "uncritical acceptance",
+       "盲目接受",
+       "無批判な受け入れ"
+      ],
+      [
+       "critical (adj.)",
+       "批判的",
+       "批判的な"
+      ]
+     ],
+     "note": {
+      "zh": "un（不）+ critical：不做判断、全盘接受的。",
+      "ja": "un（否定）+ critical：吟味せず丸ごと受け入れる。"
+     }
+    },
+    {
+     "w": "hypercritical",
+     "pos": "adj.",
+     "ipa": "/ˌhaɪpɚˈkrɪtɪkəl/",
+     "zh": "过分挑剔的",
+     "ja": "過度に批判的な",
+     "ex": "Some staff found the new director hypercritical of small errors.",
+     "ex_zh": "一些员工觉得新主管对小错误过于挑剔。",
+     "ex_ja": "新しい部長は小さなミスに対して過度に批判的だと感じる社員もいた。",
+     "parts": [
+      [
+       "hyper-",
+       "过度",
+       "過度に"
+      ],
+      [
+       "crit",
+       "判断；分辨",
+       "判断する"
+      ],
+      [
+       "-ical",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "hypercritical of",
+       "对……过分挑剔",
+       "〜に対して批判的すぎる"
+      ],
+      [
+       "overly critical",
+       "过于苛刻",
+       "厳しすぎる"
+      ]
+     ],
+     "note": {
+      "zh": "hyper（过度）+ critical：批评得过头。",
+      "ja": "hyper（過度に）+ critical：批判が行き過ぎている。"
+     }
+    },
+    {
+     "w": "noncritical",
+     "pos": "adj.",
+     "ipa": "/ˌnɑnˈkrɪtɪkəl/",
+     "zh": "非关键的；不紧急的",
+     "ja": "重要でない；緊急でない",
+     "ex": "Noncritical repairs can wait until the quarterly shutdown.",
+     "ex_zh": "非关键性的维修可以等到季度停工时再做。",
+     "ex_ja": "緊急でない修理は四半期の操業停止まで待てる。",
+     "parts": [
+      [
+       "non-",
+       "非",
+       "否定"
+      ],
+      [
+       "crit",
+       "判断；分辨",
+       "判断する"
+      ],
+      [
+       "-ical",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "noncritical systems",
+       "非关键系统",
+       "重要度の低いシステム"
+      ],
+      [
+       "critical (adj.)",
+       "关键的",
+       "重大な"
+      ]
+     ],
+     "note": {
+      "zh": "non（非）+ critical：不属于关键、不紧急的。",
+      "ja": "non（否定）+ critical：重大でも緊急でもない。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "service",
+   "title_zh": "主题：客户投诉与服务补救",
+   "title_ja": "テーマ：顧客の苦情とサービスの挽回",
+   "words": [
+    {
+     "w": "pacify",
+     "pos": "v.",
+     "ipa": "/ˈpæsəfaɪ/",
+     "zh": "安抚；平息",
+     "ja": "なだめる；鎮める",
+     "ex": "The agent offered a discount to pacify the angry customer.",
+     "ex_zh": "客服人员提供折扣来安抚愤怒的顾客。",
+     "ex_ja": "担当者は怒った顧客をなだめるために割引を提案した。",
+     "parts": [
+      [
+       "pac",
+       "和平",
+       "平和"
+      ],
+      [
+       "-ify",
+       "使成为",
+       "〜にする"
+      ]
+     ],
+     "forms": [
+      [
+       "pacifier (n.)",
+       "安抚物；奶嘴",
+       "なだめる物；おしゃぶり"
+      ],
+      [
+       "pacify a customer",
+       "安抚顾客",
+       "顧客をなだめる"
+      ]
+     ],
+     "note": {
+      "zh": "pac（和平）+ -ify：使恢复平静。pac 来自拉丁语 pax“和平”。",
+      "ja": "pac（平和）+ -ify：穏やかにする。pac はラテン語 pax「平和」から。"
+     }
+    },
+    {
+     "w": "soothe",
+     "pos": "v.",
+     "ipa": "/suð/",
+     "zh": "安抚；缓和",
+     "ja": "なだめる；和らげる",
+     "ex": "A prompt apology helped soothe the upset guest.",
+     "ex_zh": "及时的道歉让心烦的客人平静下来。",
+     "ex_ja": "迅速な謝罪が動揺した宿泊客をなだめた。",
+     "parts": [],
+     "forms": [
+      [
+       "soothing (adj.)",
+       "抚慰的",
+       "心地よい"
+      ],
+      [
+       "soothe concerns",
+       "缓解担忧",
+       "懸念を和らげる"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，本族词（古英语 sothian“证明是真的”），不做进一步拆分。",
+      "ja": "信頼できる語根分解はない。もともとの英語系の語（古英語 sothian）で、それ以上は分けない。"
+     }
+    },
+    {
+     "w": "defuse",
+     "pos": "v.",
+     "ipa": "/diˈfjuz/",
+     "zh": "化解；缓和（紧张局势）",
+     "ja": "緊張を和らげる；鎮める",
+     "ex": "A quick call from the manager defused the dispute.",
+     "ex_zh": "经理的一通电话迅速化解了纠纷。",
+     "ex_ja": "部長からの電話一本で争いは収まった。",
+     "parts": [],
+     "forms": [
+      [
+       "defuse tension",
+       "缓和紧张",
+       "緊張を和らげる"
+      ],
+      [
+       "defuse a situation",
+       "化解局面",
+       "事態を収拾する"
+      ]
+     ],
+     "note": {
+      "zh": "de（去除）+ fuse（引信）：本义“拆掉引信”，引申为化解危机。没有可靠的词根拆分，fuse 与 fus-（融）无关。",
+      "ja": "de（取り除く）+ fuse（導火線）：「信管を外す」、転じて危機を和らげる。信頼できる語根分解はない。"
+     }
+    },
+    {
+     "w": "indignant",
+     "pos": "adj.",
+     "ipa": "/ɪnˈdɪɡnənt/",
+     "zh": "愤慨的；义愤的",
+     "ja": "憤慨した",
+     "ex": "Customers were indignant about the sudden fee increase.",
+     "ex_zh": "顾客对突然上调费用感到愤慨。",
+     "ex_ja": "顧客は突然の手数料引き上げに憤慨した。",
+     "parts": [
+      [
+       "in-",
+       "不",
+       "否定"
+      ],
+      [
+       "dign",
+       "值得；配得上",
+       "ふさわしい"
+      ],
+      [
+       "-ant",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "indignant at",
+       "对……愤慨",
+       "〜に憤慨して"
+      ],
+      [
+       "indignation (n.)",
+       "愤慨",
+       "憤慨"
+      ]
+     ],
+     "note": {
+      "zh": "in（不）+ dign（配得上）+ -ant：觉得受到了不配得的对待，因而愤慨。",
+      "ja": "in（否定）+ dign（ふさわしい）+ -ant：不当な扱いだと感じて憤る。"
+     }
+    },
+    {
+     "w": "lodge",
+     "pos": "v.",
+     "ipa": "/lɑdʒ/",
+     "zh": "提出（投诉）；住宿；嵌入",
+     "ja": "（苦情を）申し立てる；宿泊する",
+     "ex": "Several guests lodged a complaint about the noise.",
+     "ex_zh": "几位客人就噪音提出了投诉。",
+     "ex_ja": "数人の宿泊客が騒音について苦情を申し立てた。",
+     "parts": [],
+     "forms": [
+      [
+       "lodge a complaint",
+       "提出投诉",
+       "苦情を申し立てる"
+      ],
+      [
+       "lodging (n.)",
+       "住宿",
+       "宿泊"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，借自古法语 loge“小屋”，不做进一步拆分。",
+      "ja": "信頼できる語根分解はない。古フランス語 loge「小屋」から。"
+     }
+    },
+    {
+     "w": "amends",
+     "pos": "n.",
+     "ipa": "/əˈmɛndz/",
+     "zh": "补偿；赔罪",
+     "ja": "償い；埋め合わせ",
+     "ex": "The airline offered free tickets to make amends for the delay.",
+     "ex_zh": "航空公司提供免费机票，以弥补延误造成的不便。",
+     "ex_ja": "航空会社は遅延の埋め合わせに無料航空券を提供した。",
+     "parts": [
+      [
+       "a-",
+       "向",
+       "〜へ"
+      ],
+      [
+       "mend",
+       "改正；修补",
+       "直す"
+      ],
+      [
+       "-s",
+       "复数形式",
+       "複数形"
+      ]
+     ],
+     "forms": [
+      [
+       "make amends",
+       "补偿；赔罪",
+       "償う"
+      ],
+      [
+       "amend (v.)",
+       "修订",
+       "修正する"
+      ]
+     ],
+     "note": {
+      "zh": "a（向）+ mend（修补）：做出修补，常用复数 amends，与 make 搭配。mend 与 -mend- 同源。",
+      "ja": "a（〜へ）+ mend（直す）：埋め合わせをする。多く複数形 amends で make と使う。"
+     }
+    },
+    {
+     "w": "contrite",
+     "pos": "adj.",
+     "ipa": "/kənˈtraɪt/",
+     "zh": "悔悟的；诚恳道歉的",
+     "ja": "深く反省した",
+     "ex": "The contrite manager sent a personal apology to every client.",
+     "ex_zh": "悔悟的经理向每位客户发去了亲笔道歉。",
+     "ex_ja": "反省した部長は一人ひとりの顧客に直筆の謝罪を送った。",
+     "parts": [
+      [
+       "con-",
+       "完全",
+       "すっかり"
+      ],
+      [
+       "trit",
+       "磨；碾",
+       "すりつぶす"
+      ]
+     ],
+     "forms": [
+      [
+       "contrition (n.)",
+       "悔悟",
+       "悔恨"
+      ],
+      [
+       "contrite apology",
+       "诚恳的道歉",
+       "心からの謝罪"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 contritus“被磨碎的”，比喻内心被悔恨“碾碎”。trit 与 trite 同源。",
+      "ja": "ラテン語 contritus「すりつぶされた」。悔いで心が砕かれた様子。"
+     }
+    },
+    {
+     "w": "remorse",
+     "pos": "n.",
+     "ipa": "/rɪˈmɔrs/",
+     "zh": "悔恨；自责",
+     "ja": "良心の呵責；後悔",
+     "ex": "The CEO expressed remorse for the data breach.",
+     "ex_zh": "CEO 对数据泄露表示悔恨。",
+     "ex_ja": "CEOはデータ流出について深い後悔を表明した。",
+     "parts": [
+      [
+       "re-",
+       "再；回",
+       "再び"
+      ],
+      [
+       "mors",
+       "咬",
+       "噛む"
+      ]
+     ],
+     "forms": [
+      [
+       "remorseful (adj.)",
+       "后悔的",
+       "後悔している"
+      ],
+      [
+       "without remorse",
+       "毫无悔意",
+       "悔いなく"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 remordere“反复咬”，良心不断“咬”着人。mors 在此是“咬”，与 mort（死）无关。",
+      "ja": "ラテン語 remordere「繰り返し噛む」。良心が噛みつく。mors は「噛む」で mort（死）とは別。"
+     }
+    },
+    {
+     "w": "mollify",
+     "pos": "v.",
+     "ipa": "/ˈmɑləfaɪ/",
+     "zh": "安抚；使平息",
+     "ja": "なだめる；和らげる",
+     "ex": "A sincere letter helped mollify the dissatisfied client.",
+     "ex_zh": "一封诚恳的信安抚了不满的客户。",
+     "ex_ja": "誠実な手紙が不満を抱く顧客をなだめるのに役立った。",
+     "parts": [
+      [
+       "moll",
+       "柔软",
+       "柔らかい"
+      ],
+      [
+       "-ify",
+       "使成为",
+       "〜にする"
+      ]
+     ],
+     "forms": [
+      [
+       "mollification (n.)",
+       "安抚",
+       "なだめること"
+      ],
+      [
+       "mollify critics",
+       "安抚批评者",
+       "批判者をなだめる"
+      ]
+     ],
+     "note": {
+      "zh": "moll（柔软）+ -ify：使变软，引申为使怒气平息。moll 来自拉丁语 mollis。",
+      "ja": "moll（柔らかい）+ -ify：柔らかくする、転じて怒りを鎮める。moll はラテン語 mollis。"
+     }
+    },
+    {
+     "w": "exasperated",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzæspəreɪtɪd/",
+     "zh": "恼怒的；被激怒的",
+     "ja": "いら立った；激怒した",
+     "ex": "Exasperated customers waited over an hour on the phone.",
+     "ex_zh": "恼怒的顾客在电话上等了一个多小时。",
+     "ex_ja": "いら立った顧客たちは電話で一時間以上待った。",
+     "parts": [
+      [
+       "ex-",
+       "彻底",
+       "すっかり"
+      ],
+      [
+       "asper",
+       "粗糙",
+       "粗い"
+      ],
+      [
+       "-ate",
+       "动词后缀",
+       "動詞語尾"
+      ],
+      [
+       "-ed",
+       "过去分词后缀",
+       "〜された"
+      ]
+     ],
+     "forms": [
+      [
+       "exasperate (v.)",
+       "激怒",
+       "いら立たせる"
+      ],
+      [
+       "exasperation (n.)",
+       "愤怒",
+       "いら立ち"
+      ]
+     ],
+     "note": {
+      "zh": "拉丁语 exasperare“使变粗糙”，引申为激怒。asper 本义“粗糙”。",
+      "ja": "ラテン語 exasperare「ざらざらにする」、転じて激怒させる。asper は「粗い」。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "event",
+   "title_zh": "主题：会议活动与现场安排",
+   "title_ja": "テーマ：会議・イベントと会場運営",
+   "words": [
+    {
+     "w": "forum",
+     "pos": "n.",
+     "ipa": "/ˈfɔrəm/",
+     "zh": "论坛；公开讨论会",
+     "ja": "フォーラム；公開討論会",
+     "ex": "The annual forum draws leaders from across the industry.",
+     "ex_zh": "年度论坛吸引了全行业的领导者。",
+     "ex_ja": "年次フォーラムには業界全体の指導者が集まる。",
+     "parts": [],
+     "forms": [
+      [
+       "online forum",
+       "在线论坛",
+       "オンラインフォーラム"
+      ],
+      [
+       "open forum",
+       "公开讨论",
+       "公開討論"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，来自拉丁语 forum“公共广场”。",
+      "ja": "信頼できる語根分解はない。ラテン語 forum「公共広場」から。"
+     }
+    },
+    {
+     "w": "interpreter",
+     "pos": "n.",
+     "ipa": "/ɪnˈtɜrprətɚ/",
+     "zh": "口译员；翻译",
+     "ja": "通訳者",
+     "ex": "An interpreter will be available for all overseas guests.",
+     "ex_zh": "将为所有海外嘉宾提供口译员。",
+     "ex_ja": "海外からの来賓全員に通訳者が付く。",
+     "parts": [],
+     "forms": [
+      [
+       "interpret (v.)",
+       "口译；解释",
+       "通訳する；解釈する"
+      ],
+      [
+       "interpretation (n.)",
+       "口译；解释",
+       "通訳；解釈"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，来自拉丁语 interpres“中间人；解释者”，不做进一步拆分。",
+      "ja": "信頼できる語根分解はない。ラテン語 interpres「仲介者；解釈者」から。"
+     }
+    },
+    {
+     "w": "simultaneous",
+     "pos": "adj.",
+     "ipa": "/ˌsaɪməlˈteɪniəs/",
+     "zh": "同时的；同步的",
+     "ja": "同時の",
+     "ex": "The conference offers simultaneous interpretation in three languages.",
+     "ex_zh": "会议提供三种语言的同声传译。",
+     "ex_ja": "会議では3言語の同時通訳を提供する。",
+     "parts": [
+      [
+       "simul",
+       "同时；一起",
+       "同時に"
+      ],
+      [
+       "-aneous",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "simultaneously (adv.)",
+       "同时地",
+       "同時に"
+      ],
+      [
+       "simultaneous interpretation",
+       "同声传译",
+       "同時通訳"
+      ]
+     ],
+     "note": {
+      "zh": "simul（同时）+ -aneous：拉丁语 simul“同时”，指同一时间发生的。",
+      "ja": "simul（同時に）+ -aneous：ラテン語 simul「同時に」。同じ時に起こる。"
+     }
+    },
+    {
+     "w": "recess",
+     "pos": "n.",
+     "ipa": "/ˈrisɛs/",
+     "zh": "休会；休息时间",
+     "ja": "休会；休憩",
+     "ex": "The chairperson called a ten-minute recess after the second session.",
+     "ex_zh": "主席在第二场会议后宣布休会十分钟。",
+     "ex_ja": "議長は第2セッションの後で10分間の休憩を宣言した。",
+     "parts": [
+      [
+       "re-",
+       "后；回",
+       "後ろへ"
+      ],
+      [
+       "cess",
+       "走；退",
+       "行く"
+      ]
+     ],
+     "forms": [
+      [
+       "call a recess",
+       "宣布休会",
+       "休会を宣言する"
+      ],
+      [
+       "in recess",
+       "休会中",
+       "休会中で"
+      ]
+     ],
+     "note": {
+      "zh": "re（回）+ cess（走）：退到一边，即暂时离开会场。cess 来自 cedere“走”。",
+      "ja": "re（後ろへ）+ cess（行く）：退く、つまり一時的に会場を離れる。"
+     }
+    },
+    {
+     "w": "overflow",
+     "pos": "n.",
+     "ipa": "/ˈoʊvɚfloʊ/",
+     "zh": "溢出；超出容量的部分",
+     "ja": "あふれ；収容しきれない分",
+     "ex": "An overflow room was set up for the extra attendees.",
+     "ex_zh": "为多出来的参会者设了一间溢出厅。",
+     "ex_ja": "あふれた参加者のために別室が用意された。",
+     "parts": [
+      [
+       "over-",
+       "超过",
+       "超えて"
+      ],
+      [
+       "flow",
+       "流动",
+       "流れる"
+      ]
+     ],
+     "forms": [
+      [
+       "overflow room",
+       "溢出厅",
+       "あふれ用の部屋"
+      ],
+      [
+       "overflow (v.)",
+       "溢出",
+       "あふれる"
+      ]
+     ],
+     "note": {
+      "zh": "over（超过）+ flow（流）：流出容器之外。复合词，flow 不是拉丁词根。",
+      "ja": "over（超えて）+ flow（流れる）：容器の外へあふれ出す。英語系の複合語。"
+     }
+    },
+    {
+     "w": "teardown",
+     "pos": "n.",
+     "ipa": "/ˈtɛrdaʊn/",
+     "zh": "拆除；撤场",
+     "ja": "撤去；撤収",
+     "ex": "Teardown of the exhibition booths begins right after the closing session.",
+     "ex_zh": "闭幕会议一结束就开始拆除展位。",
+     "ex_ja": "閉会セッションの直後に展示ブースの撤収が始まる。",
+     "parts": [],
+     "forms": [
+      [
+       "tear down (v.)",
+       "拆除",
+       "取り壊す"
+      ],
+      [
+       "setup and teardown",
+       "布置与撤场",
+       "設営と撤収"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，是 tear（撕）与 down 组成的复合词。",
+      "ja": "信頼できる語根分解はない。tear（裂く）と down からなる複合語。"
+     }
+    },
+    {
+     "w": "plenary",
+     "pos": "adj.",
+     "ipa": "/ˈplinəri/",
+     "zh": "全体出席的；全体会议的",
+     "ja": "全員出席の；本会議の",
+     "ex": "The plenary session will begin at nine in the main hall.",
+     "ex_zh": "全体会议将于九点在主厅开始。",
+     "ex_ja": "全体会議は9時にメインホールで始まる。",
+     "parts": [
+      [
+       "plen",
+       "满；全",
+       "満ちた"
+      ],
+      [
+       "-ary",
+       "形容词后缀",
+       "形容詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "plenary session",
+       "全体会议",
+       "全体会議"
+      ],
+      [
+       "plenary speaker",
+       "大会发言人",
+       "全体会議の講演者"
+      ]
+     ],
+     "note": {
+      "zh": "plen（满）+ -ary：拉丁语 plenus“满的”，指所有成员都到齐。",
+      "ja": "plen（満ちた）+ -ary：ラテン語 plenus「満ちた」。全員がそろう。"
+     }
+    },
+    {
+     "w": "symposium",
+     "pos": "n.",
+     "ipa": "/sɪmˈpoʊziəm/",
+     "zh": "专题研讨会",
+     "ja": "シンポジウム；専門家会議",
+     "ex": "The university will host a symposium on renewable energy next month.",
+     "ex_zh": "大学下个月将举办一场可再生能源专题研讨会。",
+     "ex_ja": "大学は来月、再生可能エネルギーに関するシンポジウムを開催する。",
+     "parts": [
+      [
+       "sym-",
+       "一起",
+       "共に"
+      ],
+      [
+       "pos",
+       "饮（希腊语 posis）",
+       "飲む"
+      ]
+     ],
+     "forms": [
+      [
+       "hold a symposium",
+       "举办研讨会",
+       "シンポジウムを開く"
+      ],
+      [
+       "symposium on",
+       "关于……的研讨会",
+       "〜に関するシンポジウム"
+      ]
+     ],
+     "note": {
+      "zh": "希腊语 symposion“一起饮酒聚会”，后来变成学术研讨会；此处仅作词源提示。",
+      "ja": "ギリシャ語 symposion「一緒に酒を飲む集まり」。のちに学術会議の意になった。語源の参考のみ。"
+     }
+    },
+    {
+     "w": "rsvp",
+     "pos": "v.",
+     "ipa": "/ˌɑrɛsviˈpi/",
+     "zh": "回复是否出席",
+     "ja": "出欠の返事をする",
+     "ex": "Please RSVP by Friday so we can finalize the catering order.",
+     "ex_zh": "请在周五前回复是否出席，以便我们确定餐饮订单。",
+     "ex_ja": "ケータリングの注文を確定できるよう、金曜日までに出欠をご連絡ください。",
+     "parts": [],
+     "forms": [
+      [
+       "RSVP by",
+       "在……前回复",
+       "〜までに出欠を返す"
+      ],
+      [
+       "RSVP deadline",
+       "回复截止日",
+       "出欠の返信期限"
+      ]
+     ],
+     "note": {
+      "zh": "没有可靠的词根拆分，是法语 répondez s'il vous plaît“请回复”的缩写。",
+      "ja": "信頼できる語根分解はない。フランス語 répondez s'il vous plaît「ご返事ください」の略。"
+     }
+    },
+    {
+     "w": "dignitary",
+     "pos": "n.",
+     "ipa": "/ˈdɪɡnətɛri/",
+     "zh": "贵宾；要人",
+     "ja": "要人；来賓",
+     "ex": "Several dignitaries are expected to attend the opening ceremony.",
+     "ex_zh": "预计有几位贵宾出席开幕仪式。",
+     "ex_ja": "開会式には数人の要人が出席する予定だ。",
+     "parts": [
+      [
+       "dign",
+       "值得；配得上",
+       "ふさわしい"
+      ],
+      [
+       "-itary",
+       "名词后缀",
+       "名詞語尾"
+      ]
+     ],
+     "forms": [
+      [
+       "visiting dignitary",
+       "来访贵宾",
+       "来訪の要人"
+      ],
+      [
+       "dignity (n.)",
+       "尊严",
+       "威厳"
+      ]
+     ],
+     "note": {
+      "zh": "dign（配得上）+ -itary：地位尊贵、受人尊重的人。",
+      "ja": "dign（ふさわしい）+ -itary：地位が高く敬われる人。"
+     }
+    }
+   ]
+  }
+ ]
+}
