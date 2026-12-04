@@ -11683,6 +11683,413 @@
      "src": "ep24"
     }
    ]
+  },
+  "63": {
+   "date": "2026-12-05",
+   "focus_zh": "考后轻复习：Part 5 复习 8 题 + Part 7 两篇",
+   "focus_ja": "試験後の軽い復習：Part 5 復習8問＋Part 7 の2題",
+   "grammar": [
+    {
+     "id": "T2-Q105",
+     "label": "Test 2 · Q105",
+     "test": 2,
+     "no": 105,
+     "part": 5,
+     "q": "Many companies are updating their ------- regarding social media use by employees.",
+     "options": [
+      "supplies",
+      "designs",
+      "policies",
+      "occasions"
+     ],
+     "answer": "C",
+     "topic_zh": "词汇",
+     "topic_ja": "語彙",
+     "tip_zh": "update policies regarding …“更新关于……的政策”",
+     "tip_ja": "update policies regarding …「…に関する方針を更新する」",
+     "src": "ep55",
+     "exp_zh": "第三组，名词词义。Test 2 第105题。Many companies are updating their ------- regarding social media use by employees。update 的宾语是什么？关于员工使用社交媒体的“政策、规定”，选C policies。A supplies“用品、补给”、B designs“设计”、D occasions“场合、时机”，放进去都说不通。regarding 是“关于”，相当于 about，后面接名词。整句意思是：很多公司正在更新关于员工使用社交媒体的政策。social media 是“社交媒体”，employee 是“员工”。",
+     "exp_ja": "3つ目のグループは名詞の意味です。Test 2 第105問。Many companies are updating their ------- regarding social media use by employees。update の目的語は何か。従業員のソーシャルメディア利用についての「方針、規定」なので、正解はC policies です。A supplies「備品、補給」、B designs「デザイン」、D occasions「機会、場合」はどれも意味が通りません。regarding は「…に関して」で about と同じく、後ろに名詞が来ます。文全体の意味は「多くの会社が、従業員のソーシャルメディア利用に関する方針を更新している」です。social media は「ソーシャルメディア」、employee は「従業員」です。"
+    },
+    {
+     "id": "T2-Q109",
+     "label": "Test 2 · Q109",
+     "test": 2,
+     "no": 109,
+     "part": 5,
+     "q": "The Blixian Company's survey ------- that many of its employees have a long commute.",
+     "options": [
+      "looked",
+      "found",
+      "ordered",
+      "chose"
+     ],
+     "answer": "B",
+     "topic_zh": "词汇",
+     "topic_ja": "語彙",
+     "tip_zh": "survey found that …“调查发现……”",
+     "tip_ja": "survey found that …「調査で…が分かった」",
+     "src": "ep55",
+     "exp_zh": "Test 2 第109题。The Blixian Company's survey ------- that many of its employees have a long commute。主语是 survey“调查”，后面接 that 从句“很多员工通勤时间很长”。调查“发现”某事，用 found，survey found that 是常见搭配，选B found。A looked 后面不能直接接 that 从句，要说 looked at / looked like；C ordered“命令、订购”和 D chose“选择”，主语是调查时都说不通。整句意思是：Blixian 公司的调查发现，很多员工通勤时间很长。commute 作名词是“通勤、上下班路程”，long commute 就是“通勤时间长、路途远”。",
+     "exp_ja": "Test 2 第109問。The Blixian Company's survey ------- that many of its employees have a long commute。主語は survey「調査」で、後ろに that 節「多くの従業員の通勤時間が長い」が続きます。調査が何かを「発見する」ときは found を使い、survey found that はよくある組み合わせなので、正解はB found です。A looked の後ろに that 節を直接続けることはできず、looked at や looked like にします。C ordered「命じる、注文する」と D chose「選ぶ」は、主語が調査だと意味が通りません。文全体の意味は「ブリクシアン社の調査で、多くの従業員の通勤時間が長いことが分かった」です。commute は名詞で「通勤」、long commute は「通勤時間が長い、遠い」です。"
+    },
+    {
+     "id": "T1-Q117",
+     "label": "Test 1 · Q117",
+     "test": 1,
+     "no": 117,
+     "part": 5,
+     "q": "Quailux Depot has the right facilities for all your ------- storage needs at affordable rates.",
+     "options": [
+      "residing",
+      "to reside",
+      "residential",
+      "resides"
+     ],
+     "answer": "C",
+     "topic_zh": "综合：介词 · 副词 · 连接",
+     "topic_ja": "総まとめ：前置詞 · 副詞 · つなぎ",
+     "tip_zh": "your + 形容词 + 名词：residential",
+     "tip_ja": "your ＋ 形容詞 ＋ 名詞：residential",
+     "src": "ep57",
+     "exp_zh": "所有格 your 与名词 storage needs 之间需要形容词，residential“住宅的、居家的”，C正确。residing 是现在分词，to reside 是不定式，resides 是动词。",
+     "exp_ja": "所有格 your と名詞 storage needs の間には形容詞が必要。residential「住宅の、家庭の」が正解でC。residing は現在分詞、to reside は不定詞、resides は動詞。",
+     "vocab_zh": "facility 设施；storage 储存；affordable 实惠的；rate 价格",
+     "vocab_ja": "facility 施設；storage 保管；affordable 手頃な；rate 料金"
+    },
+    {
+     "id": "T1-Q118",
+     "label": "Test 1 · Q118",
+     "test": 1,
+     "no": 118,
+     "part": 5,
+     "q": "Following a review of the strongest résumés, Mr. Eiji Arakaki was ------- the most qualified individual for the position.",
+     "options": [
+      "neutrally",
+      "clearly",
+      "usually",
+      "very"
+     ],
+     "answer": "B",
+     "topic_zh": "词汇",
+     "topic_ja": "語彙",
+     "tip_zh": "clearly“显然、明显地”修饰表语",
+     "tip_ja": "clearly「明らかに」で述部を修飾",
+     "src": "ep56",
+     "exp_zh": "“审阅过最强的几份简历后，Arakaki 先生显然是最合格的人选”，clearly“明显地”修饰整个表语，B正确。neutrally“中立地”不通；usually“通常”与一次性的评审结果矛盾；very 不能修饰带 the most 的最高级名词短语。",
+     "exp_ja": "「最有力の履歴書を検討した結果、Arakaki さんが最も適任であることは明らかだった」。clearly「明らかに」が補語全体を修飾するので、Bが正解。neutrally「中立的に」は意味が通らず、usually「普段は」は一度きりの選考結果と矛盾し、very は the most を伴う最上級の名詞句を修飾できない。",
+     "vocab_zh": "review 审查；résumé 简历；qualified 合格的",
+     "vocab_ja": "review 検討する；résumé 履歴書；qualified 適任の"
+    },
+    {
+     "id": "T1-Q119",
+     "label": "Test 1 · Q119",
+     "test": 1,
+     "no": 119,
+     "part": 5,
+     "q": "A motorcycle dealership is opening a few blocks from where the old ------- used to be.",
+     "options": [
+      "me",
+      "us",
+      "one",
+      "other"
+     ],
+     "answer": "C",
+     "topic_zh": "关系词 · 代词",
+     "topic_ja": "関係詞 · 代名詞",
+     "tip_zh": "the old + ___ 代替前面的 dealership → one",
+     "tip_ja": "the old + ___ で前の dealership の代わり → one",
+     "src": "ep54",
+     "exp_zh": "空格代替前面提到的 dealership，“旧的那家店”，代词 one 可被形容词 old 修饰，C正确。me/us 是人称代词宾格，不能被 the old 修饰；other 不能单独作名词这样使用。",
+     "exp_ja": "空所は前に出た dealership の代わりで「古いほうの店」を表す。代名詞 one は形容詞 old で修飾できるので、Cが正解。me/us は人称代名詞の目的格で the old で修飾できない。other はこのように単独で名詞として使えない。",
+     "vocab_zh": "dealership 经销店；block 街区；used to 过去曾经",
+     "vocab_ja": "dealership 販売代理店；block 街区；used to かつて～していた"
+    },
+    {
+     "id": "T1-Q120",
+     "label": "Test 1 · Q120",
+     "test": 1,
+     "no": 120,
+     "part": 5,
+     "q": "Mr. Bajaj, a robotics expert, ------- provides consultation services to companies interested in industrial automation.",
+     "options": [
+      "highly",
+      "comparably",
+      "frequently",
+      "deeply"
+     ],
+     "answer": "C",
+     "topic_zh": "词汇",
+     "topic_ja": "語彙",
+     "tip_zh": "frequently“经常”修饰动词 provides",
+     "tip_ja": "frequently「しばしば」で動詞 provides を修飾",
+     "src": "ep56",
+     "exp_zh": "修饰动词 provides，“经常提供咨询服务”，frequently 正确。highly“高度地”多修饰形容词/过去分词；comparably“相当地”、deeply“深深地”不能修饰提供服务。",
+     "exp_ja": "動詞 provides を修飾して「頻繁にコンサルティングを提供する」となる frequently が正解。highly「高度に」は主に形容詞・過去分詞を修飾し、comparably「同等に」、deeply「深く」はサービスの提供を修飾するのに合わない。",
+     "vocab_zh": "robotics 机器人学；consultation 咨询；industrial automation 工业自动化",
+     "vocab_ja": "robotics ロボット工学；consultation コンサルティング；industrial automation 産業オートメーション"
+    },
+    {
+     "id": "T1-Q122",
+     "label": "Test 1 · Q122",
+     "test": 1,
+     "no": 122,
+     "part": 5,
+     "q": "Each Chefware pan ------- with a twelve-year customer satisfaction guarantee.",
+     "options": [
+      "includes",
+      "serves",
+      "adjusts",
+      "comes"
+     ],
+     "answer": "D",
+     "topic_zh": "词汇",
+     "topic_ja": "語彙",
+     "tip_zh": "come with …“附带、配有”",
+     "tip_ja": "come with …「…が付いている」",
+     "src": "ep55",
+     "exp_zh": "come with“附带、配有”是固定搭配：每只锅附带12年满意保证，D正确。includes 是及物动词，后面不需要 with；serves“供应”、adjusts“调整”与 with 搭配语义不通。",
+     "exp_ja": "come with「～が付いてくる」の決まった表現で、「各鍋には12年間の満足保証が付いている」となる。Dが正解。includes は他動詞で with は不要。serves「提供する」、adjusts「調整する」は with と組み合わせても意味が通らない。",
+     "vocab_zh": "come with 附带；satisfaction guarantee 满意保证",
+     "vocab_ja": "come with ～が付いている；satisfaction guarantee 満足保証"
+    },
+    {
+     "id": "T1-Q125",
+     "label": "Test 1 · Q125",
+     "test": 1,
+     "no": 125,
+     "part": 5,
+     "q": "The operations manual states which equipment parts must be lubricated at the ------- of the shift.",
+     "options": [
+      "start",
+      "day",
+      "place",
+      "side"
+     ],
+     "answer": "A",
+     "topic_zh": "词汇",
+     "topic_ja": "語彙",
+     "tip_zh": "at the start of the shift“在轮班开始时”",
+     "tip_ja": "at the start of the shift「シフトの開始時に」",
+     "src": "ep56",
+     "exp_zh": "at the start of the shift“在轮班开始时”，A正确。the day of the shift 说法不自然，place/side 不表示时间。",
+     "exp_ja": "at the start of the shift「シフトの開始時に」が正解でA。the day of the shift は不自然で、place/side は時を表さない。",
+     "vocab_zh": "operations manual 操作手册；lubricate 润滑；shift 轮班",
+     "vocab_ja": "operations manual 操作マニュアル；lubricate 注油する；shift 勤務シフト"
+    }
+   ],
+   "reading": [
+    {
+     "id": "T3-Q196-200",
+     "label": "Test 3 · Q196–200",
+     "test": 3,
+     "part": 7,
+     "intro": "Questions 196-200 refer to the following articles and e-mail.",
+     "docs": [
+      [
+       {
+        "t": "title",
+        "x": "Hotel Chain Undergoing Changes"
+       },
+       {
+        "t": "p",
+        "x": "NEW YORK (July 6)—Greece-based Ceebeelux Properties continues to expand, redesign, and improve its hotels. Several Ceebeelux hotels are making changes intended to attract conferences and conventions, as well as private events, such as weddings."
+       },
+       {
+        "t": "p",
+        "x": "Angelo Genelis, chief operating officer for Ceebeelux Properties, points to the company's hotel in Kingston, Jamaica, as a model for what the company is doing."
+       },
+       {
+        "t": "p",
+        "x": "\"We have just expanded the space for events,\" said Mr. Genelis. \"In addition, areas can easily be reconfigured for different size groups. We can host a large convention, but we can also provide spaces for weddings or business meetings.\""
+       },
+       {
+        "t": "p",
+        "x": "Ceebeelux hotels in cities around the world, including Sydney, Vancouver, and Miami, have also been recently renovated."
+       }
+      ],
+      [
+       {
+        "t": "title",
+        "x": "Upcoming Events"
+       },
+       {
+        "t": "p",
+        "x": "TORONTO (25 July)—The International Association of Small Business and Entrepreneurship (IASBE), based in Toronto, is holding its tenth annual conference from 17 to 24 November at the Ceebeelux Hotel in Kingston, Jamaica."
+       },
+       {
+        "t": "p",
+        "x": "The IASBE conference attracts participants from all over the world. A keynote speaker will be featured each night, and hundreds of sessions and workshops will be held over the week."
+       },
+       {
+        "t": "p",
+        "x": "Advanced registration is required to attend all convention events. To register, please visit www.iasbe.ca/conference. Discounted rates for conference attendees are available for all rooms booked by 25 September. For additional information about the convention programme and featured speakers, contact Daniel Olnisson at dolnisson@iasbe.ca."
+       }
+      ],
+      [
+       {
+        "t": "meta",
+        "rows": [
+         [
+          "To",
+          "Jee-Wah Song <jwsong@songproducts.kr>"
+         ],
+         [
+          "From",
+          "Martin Nembhard <mnembhard@ceebeelux.com>"
+         ],
+         [
+          "Date",
+          "6 September"
+         ],
+         [
+          "Subject",
+          "Reservation"
+         ],
+         [
+          "Attachment",
+          "IASBE events"
+         ]
+        ]
+       },
+       {
+        "t": "p",
+        "x": "Dear Ms. Song:"
+       },
+       {
+        "t": "p",
+        "x": "This e-mail confirms your hotel booking for 17 to 24 November at our Ceebeelux Hotel in Kingston. As you will be attending the IASBE conference, I have taken the liberty of attaching a copy of the schedule of events."
+       },
+       {
+        "t": "p",
+        "x": "Our hotel offers guests free fitness classes and use of the tennis courts. In addition, we have several shops and a restaurant in the hotel. You are welcome to use all our amenities during your stay."
+       },
+       {
+        "t": "p",
+        "x": "Please have proof of identity with you when you check in. We hope you have a satisfying stay at our hotel."
+       },
+       {
+        "t": "sign",
+        "x": "Sincerely,\nMartin Nembhard, Reservations Manager"
+       }
+      ]
+     ],
+     "questions": [
+      {
+       "no": 196,
+       "label": "Test 3 · Q196",
+       "q": "What is suggested in the first article about Ceebeelux Properties?",
+       "options": [
+        "It is an international business.",
+        "It hired a new chief operating officer.",
+        "It recently moved its headquarters.",
+        "It has merged with another hotel chain."
+       ],
+       "answer": "A",
+       "exp_zh": "第一篇：总部在希腊的 Ceebeelux 在牙买加、悉尼、温哥华、迈阿密等世界各地都有酒店，是跨国企业，选 (A)。",
+       "exp_ja": "1つ目の記事：ギリシャに本拠を置き、ジャマイカ、シドニー、バンクーバー、マイアミなど世界各地にホテルがある国際企業なので (A)。"
+      },
+      {
+       "no": 197,
+       "label": "Test 3 · Q197",
+       "q": "What is suggested about the tenth annual IASBE conference?",
+       "options": [
+        "It will cost more to attend than it did in previous years.",
+        "It will be held at a newly remodeled hotel.",
+        "It will feature Mr. Olnisson as a speaker.",
+        "It will sell out by the end of November."
+       ],
+       "answer": "B",
+       "exp_zh": "多篇联系：会议在牙买加金斯敦的 Ceebeelux 酒店举行；第一篇中这家酒店“刚刚扩建了活动空间”，可重新布置，即新近改造过，选 (B)。Olnisson 只是联系人，(C) 错。",
+       "exp_ja": "複数文書参照：会議はキングストンの Ceebeelux ホテルで開催。1つ目の記事でこのホテルはイベントスペースを拡張したばかりとあるので (B)。Olnisson 氏は問い合わせ先にすぎない。"
+      },
+      {
+       "no": 198,
+       "label": "Test 3 · Q198",
+       "q": "What can be concluded about Ms. Song?",
+       "options": [
+        "She plans to play tennis at the hotel.",
+        "She plans to arrive early for the conference.",
+        "She is eligible for a discounted hotel rate.",
+        "She stayed at the Kingston Ceebeelux Hotel before."
+       ],
+       "answer": "C",
+       "exp_zh": "多篇联系：第二篇说 9 月 25 日前预订的房间享受参会者折扣价；邮件日期 9 月 6 日已确认她的预订，因此她可享折扣，选 (C)。入住日期与会期相同，(B) 错。",
+       "exp_ja": "複数文書参照：9月25日までの予約は参加者割引の対象。メールは9月6日付で予約を確認しているので割引対象となる。(C)。宿泊日は会期と同じなので (B) は誤り。"
+      },
+      {
+       "no": 199,
+       "label": "Test 3 · Q199",
+       "q": "What did Mr. Nembhard send with the e-mail?",
+       "options": [
+        "A schedule of fitness classes",
+        "Menus from local restaurants",
+        "Directions to the Ceebeelux Hotel",
+        "Information about a conference"
+       ],
+       "answer": "D",
+       "exp_zh": "邮件附件为 IASBE events，并说附上了（IASBE 会议的）活动日程，选 (D)。",
+       "exp_ja": "添付は IASBE events で、会議のイベント日程表を添付したと述べているので (D)。"
+      },
+      {
+       "no": 200,
+       "label": "Test 3 · Q200",
+       "q": "What does Mr. Nembhard ask Ms. Song to do?",
+       "options": [
+        "Complete a customer satisfaction survey",
+        "Stop by the hotel desk for a store coupon",
+        "Show identification at check-in",
+        "Confirm her reservation dates"
+       ],
+       "answer": "C",
+       "exp_zh": "邮件：Please have proof of identity with you when you check in——入住时出示身份证明，选 (C)。",
+       "exp_ja": "メール：Please have proof of identity with you when you check in とあり、チェックイン時に身分証明を提示するよう求めているので (C)。"
+      }
+     ],
+     "src": "site+ep33"
+    },
+    {
+     "id": "T2-Q149-150",
+     "label": "Test 2 · Q149–150",
+     "test": 2,
+     "part": 7,
+     "intro": "Questions 149-150 refer to the following advertisement.",
+     "text_docs": [
+      "Simple Bank's Best Offer Yet\nSign up for a credit card with Simple Bank by December 31 and receive a $100 bonus! Simple Bank's credit card received the top ranking this year from Everyday-Consumers.com, and Financial View magazine has named it the best cash-back card for three years in a row. All cardholders enjoy the following benefits.\n• 3% cash back on every in-store and online purchase\n• Up to a 5% discount on hotels and restaurants\n• Up to a 10% discount on bus, train, and light-rail fares\n• No annual fee\nVisit www.simplebank.com/creditcard now to sign up and collect your bonus! You do not need to have a checking or savings account at Simple Bank to become a cardholder."
+     ],
+     "questions": [
+      {
+       "no": 149,
+       "label": "Test 2 · Q149",
+       "q": "What is indicated about the Simple Bank credit card?",
+       "options": [
+        "It is highly rated by financial professionals.",
+        "It must be linked to a bank account.",
+        "It charges cardholders an annual fee.",
+        "It offers both cash-back and gift-card rewards."
+       ],
+       "answer": "A",
+       "exp_zh": "第149题问文中表明了关于这张信用卡的什么。第一段说它今年获得了 Everyday-Consumers.com 的最高排名，《Financial View》杂志连续三年把它评为最佳现金返还卡(the best cash-back card for three years in a row)。被网站和财经杂志评为第一，就是“受到金融专业人士的高度评价”，A正确，received the top ranking 被改写成 highly rated。B要绑定银行账户，正好和最后一句相反：不需要在 Simple Bank 有支票或储蓄账户；C收年费，与 No annual fee 矛盾；D礼品卡奖励没提。in a row 是“连续”，cardholder 是“持卡人”。",
+       "exp_ja": "第149問はこのクレジットカードについて何が述べられているかを問います。第1段落に、今年 Everyday-Consumers.com で最高評価を得て、Financial View 誌が3年連続で最高のキャッシュバックカードに選んだ(the best cash-back card for three years in a row)とあります。ウェブサイトや金融雑誌から1位に選ばれたことは「金融の専門家から高く評価されている」ということなので、正解はA。received the top ranking が highly rated に言い換えられています。B の銀行口座とのひも付けが必要は、最後の文の Simple Bank に当座預金や普通預金の口座がなくてもよいという内容と反対です。C の年会費は No annual fee と矛盾し、D のギフトカードの特典は書かれていません。in a row は「連続で」、cardholder は「カード会員」です。"
+      },
+      {
+       "no": 150,
+       "label": "Test 2 · Q150",
+       "q": "What kind of purchases receive the largest discount?",
+       "options": [
+        "Restaurant meals",
+        "Magazine subscriptions",
+        "Hotel accommodations",
+        "Transportation tickets"
+       ],
+       "answer": "D",
+       "exp_zh": "第150题问哪一类消费折扣最大。比较三个数字：所有消费返现3%，酒店和餐厅最多打5%的折扣，公交、火车和轻轨票价最多10%的折扣。最大的是10%，bus, train, and light-rail fares 被概括成 Transportation tickets“交通票”，D正确。A餐厅和C酒店住宿只有5%；B杂志订阅是陷阱，文中的 magazine 是评选这张卡的《Financial View》杂志。fare 是“车费、票价”，light rail 是“轻轨”，up to 是“最多、高达”。",
+       "exp_ja": "第150問はどの種類の買い物の割引が最も大きいかを問います。3つの数字を比べます。すべての買い物で3%キャッシュバック、ホテルとレストランは最大5%割引、バス、電車、ライトレールの運賃は最大10%割引です。最も大きいのは10%で、bus, train, and light-rail fares が Transportation tickets「交通機関の切符」にまとめられているので、正解はD。A のレストランと C のホテル宿泊は5%です。B の雑誌の定期購読はひっかけで、本文の magazine はこのカードを選んだ Financial View 誌のことです。light rail は「ライトレール、路面電車」、up to は「最大で」です。"
+      }
+     ],
+     "src": "ep18"
+    }
+   ]
   }
  },
  "warmup": {
